@@ -1,0 +1,1172 @@
+{
+ "unit": "toldot-01",
+ "model": "haiku",
+ "segments": [
+  {
+   "ref": "25:19",
+   "english": "These are the generations of Isaac, son of Abraham. Abraham fathered Isaac.",
+   "literal": "and-these generations-of Isaac son-of Abraham; Abraham begot object-marker Isaac",
+   "tokens": [
+    {
+     "id": "25:19.1",
+     "gloss": "these",
+     "sense": "b",
+     "note": "the ו is not rendered; the English opens with the verbless clause 'these are'"
+    },
+    {
+     "id": "25:19.2",
+     "gloss": "generations of",
+     "note": "construct plural of toledot, the heading of a family account"
+    },
+    {
+     "id": "25:19.3",
+     "gloss": "Isaac"
+    },
+    {
+     "id": "25:19.4",
+     "gloss": "son of",
+     "sense": "1"
+    },
+    {
+     "id": "25:19.5",
+     "gloss": "Abraham"
+    },
+    {
+     "id": "25:19.6",
+     "gloss": "Abraham"
+    },
+    {
+     "id": "25:19.7",
+     "gloss": "fathered",
+     "sense": "Hiph 1",
+     "note": "hifil perfect of yalad, 'beget'; the subject is Abraham"
+    },
+    {
+     "id": "25:19.8",
+     "gloss": "(object marker)"
+    },
+    {
+     "id": "25:19.9",
+     "gloss": "Isaac"
+    }
+   ],
+   "phrases": [
+    {
+     "tokens": [
+      "25:19.1",
+      "25:19.2",
+      "25:19.3",
+      "25:19.4",
+      "25:19.5"
+     ],
+     "english": "These are the generations of Isaac, son of Abraham",
+     "literal": "and-these generations-of Isaac son-of Abraham; 'are' is the copula of a verbless clause"
+    },
+    {
+     "tokens": [
+      "25:19.6",
+      "25:19.7",
+      "25:19.8",
+      "25:19.9"
+     ],
+     "english": "Abraham fathered Isaac",
+     "literal": "Abraham begot object-marker Isaac; the object marker has no English counterpart"
+    }
+   ],
+   "grammar": [
+    "The etnaḥta on אַבְרָהָם (25:19.5) divides the verse: the first half names the line, the second states the descent.",
+    "The toledot formula (תּוֹלְדֹת, construct plural) heads an account of a man's line; here it opens the account of Isaac's line, with Esau and Jacob to follow.",
+    "הוֹלִיד is a hifil perfect, 3rd masculine singular, of יָלַד; the name Abraham is repeated so that the descent is stated without a pronoun."
+   ],
+   "note": "The English states the plain sense of the words. Ibn Ezra's two other readings of hôlîd are kept in the readings and the commentary, not in the English line.",
+   "commentary": [
+    {
+     "anchor": "ibn-ezra:25:19:1",
+     "relation": "records",
+     "summary": "Ibn Ezra: after the Ishmael genealogy the verse returns to Isaac's line, Esau and Jacob. Some take hôlîd to mean that Isaac resembled his father, so that all who saw him testify that Abraham begot him (an account of the event, kept in the notes); some take it to mean 'grew and multiplied', as in 'born on Joseph's knees'. The printed text is cut before the rest of the comment. The English keeps the verb's plain sense, 'fathered'."
+    }
+   ],
+   "apparatus": [],
+   "context": [],
+   "readings": [
+    {
+     "tokens": [
+      "25:19.6",
+      "25:19.7",
+      "25:19.8",
+      "25:19.9"
+     ],
+     "english": "Abraham raised Isaac",
+     "source": "ibn-ezra:25:19:1",
+     "note": "Ibn Ezra's 'some say' reading of hôlîd as 'grew and multiplied': the verb as a causative of growth, not begetting."
+    }
+   ]
+  },
+  {
+   "ref": "25:20",
+   "english": "Isaac was forty years old when he took Rebekah, daughter of Bethuel the Aramean, from Paddan-aram, sister of Laban the Aramean, as his wife.",
+   "literal": "and-it-came-to-pass Isaac son-of forty years in-his-taking object-marker Rebekah daughter-of Bethuel the-Aramean from-Paddan-aram sister-of Laban the-Aramean to-him as-wife",
+   "tokens": [
+    {
+     "id": "25:20.1",
+     "gloss": "it came to pass",
+     "sense": "Qal I.2.a.(1)",
+     "note": "wayyiqtol of hayah opening a dated clause; the English states the age"
+    },
+    {
+     "id": "25:20.2",
+     "gloss": "Isaac"
+    },
+    {
+     "id": "25:20.3",
+     "gloss": "son of",
+     "sense": "9",
+     "note": "son in respect of age: 'a son of forty years' is 'forty years old'"
+    },
+    {
+     "id": "25:20.4",
+     "gloss": "forty"
+    },
+    {
+     "id": "25:20.5",
+     "gloss": "years"
+    },
+    {
+     "id": "25:20.6",
+     "gloss": "when he took",
+     "sense": "Qal 3.a",
+     "note": "infinitive construct with the suffix as its subject: 'in his taking'"
+    },
+    {
+     "id": "25:20.7",
+     "gloss": "(object marker)"
+    },
+    {
+     "id": "25:20.8",
+     "gloss": "Rebekah"
+    },
+    {
+     "id": "25:20.9",
+     "gloss": "daughter of",
+     "sense": "1"
+    },
+    {
+     "id": "25:20.10",
+     "gloss": "Bethuel"
+    },
+    {
+     "id": "25:20.11",
+     "gloss": "the Aramean"
+    },
+    {
+     "id": "25:20.12",
+     "gloss": "from Paddan"
+    },
+    {
+     "id": "25:20.13",
+     "gloss": "Aram"
+    },
+    {
+     "id": "25:20.14",
+     "gloss": "sister of",
+     "sense": "1"
+    },
+    {
+     "id": "25:20.15",
+     "gloss": "Laban"
+    },
+    {
+     "id": "25:20.16",
+     "gloss": "the Aramean"
+    },
+    {
+     "id": "25:20.17",
+     "gloss": "for him"
+    },
+    {
+     "id": "25:20.18",
+     "gloss": "as wife",
+     "sense": "2"
+    }
+   ],
+   "phrases": [
+    {
+     "tokens": [
+      "25:20.1",
+      "25:20.2",
+      "25:20.3",
+      "25:20.4",
+      "25:20.5"
+     ],
+     "english": "Isaac was forty years old",
+     "literal": "and-it-came-to-pass Isaac son-of forty years; 'was' is the English of the dated clause"
+    },
+    {
+     "tokens": [
+      "25:20.6",
+      "25:20.7",
+      "25:20.8"
+     ],
+     "english": "when he took Rebekah",
+     "literal": "in-his-taking object-marker Rebekah; the suffix is the subject of the infinitive"
+    },
+    {
+     "tokens": [
+      "25:20.9",
+      "25:20.10",
+      "25:20.11"
+     ],
+     "english": "daughter of Bethuel the Aramean",
+     "literal": "daughter-of Bethuel the-Aramean"
+    },
+    {
+     "tokens": [
+      "25:20.12",
+      "25:20.13"
+     ],
+     "english": "from Paddan-aram",
+     "literal": "from-Paddan Aram; the place name is kept as one name"
+    },
+    {
+     "tokens": [
+      "25:20.14",
+      "25:20.15",
+      "25:20.16"
+     ],
+     "english": "sister of Laban the Aramean",
+     "literal": "sister-of Laban the-Aramean"
+    },
+    {
+     "tokens": [
+      "25:20.17",
+      "25:20.18"
+     ],
+     "english": "as his wife",
+     "literal": "to-him as-wife; ל of the predicate"
+    }
+   ],
+   "grammar": [
+    "The wayyiqtol וַיְהִי opens a dated clause; the verse's point is Isaac's age at his marriage.",
+    "בְּקַחְתּוֹ is an infinitive construct with a suffix; the suffix is the subject, so the clause reads 'when he took Rebekah'.",
+    "The construct chain (בֶּן, בַּת, אֲחוֹת) names Rebekah by her father and her brother; the two 'Aramean' epithets are the ethnic adjective with the article."
+   ],
+   "note": "Paddan-aram is kept as a name, since its meaning is disputed (see the readings for Ibn Ezra's 'field').",
+   "commentary": [
+    {
+     "anchor": "ibn-ezra:25:20:1",
+     "relation": "records",
+     "summary": "Ibn Ezra: מִפַּדַּן is 'field' (שדה), as also in Ishmaelite usage. The English keeps the name Paddan-aram, which is the place name; the field reading is in the readings."
+    },
+    {
+     "anchor": "ibn-ezra:25:20:2",
+     "relation": "not-applicable",
+     "summary": "Ibn Ezra: Laban is better known and more honoured than his father, as Nahshon's sister is named in Exodus 6:23. A cross-reference that explains the naming, not a reading of the words."
+    }
+   ],
+   "apparatus": [],
+   "context": [
+    "Paddan-aram is the name of an Aramean region of northern Mesopotamia; the element paddan is of disputed meaning (the commentators give 'field' and 'yoke of oxen'), so the name is kept as written."
+   ],
+   "readings": [
+    {
+     "tokens": [
+      "25:20.12",
+      "25:20.13"
+     ],
+     "english": "from the field of Aram",
+     "source": "ibn-ezra:25:20:1",
+     "note": "Ibn Ezra reads paddan as 'field' (sadeh); the English keeps the name."
+    }
+   ]
+  },
+  {
+   "ref": "25:21",
+   "english": "Isaac prayed to the LORD opposite his wife, because she was barren; the LORD answered him, and Rebekah his wife conceived.",
+   "literal": "and-prayed Isaac to-the-LORD opposite his-wife, for barren she; and-was-entreated to-him the-LORD, and-conceived Rebekah his-wife",
+   "tokens": [
+    {
+     "id": "25:21.1",
+     "gloss": "prayed",
+     "note": "wayyiqtol of 'atar, the qal of prayer"
+    },
+    {
+     "id": "25:21.2",
+     "gloss": "Isaac"
+    },
+    {
+     "id": "25:21.3",
+     "gloss": "to the LORD",
+     "sense": "I"
+    },
+    {
+     "id": "25:21.4",
+     "gloss": "opposite",
+     "sense": "1"
+    },
+    {
+     "id": "25:21.5",
+     "gloss": "his wife",
+     "sense": "2"
+    },
+    {
+     "id": "25:21.6",
+     "gloss": "because"
+    },
+    {
+     "id": "25:21.7",
+     "gloss": "barren"
+    },
+    {
+     "id": "25:21.8",
+     "gloss": "she",
+     "sense": "1",
+     "note": "the subject of the clause 'she was barren'; the copula is English grammar"
+    },
+    {
+     "id": "25:21.9",
+     "gloss": "was entreated",
+     "note": "niphal, 'was entreated by him'; the English gives the outcome"
+    },
+    {
+     "id": "25:21.10",
+     "gloss": "to him"
+    },
+    {
+     "id": "25:21.11",
+     "gloss": "the LORD",
+     "sense": "I"
+    },
+    {
+     "id": "25:21.12",
+     "gloss": "conceived",
+     "sense": "Qal 1"
+    },
+    {
+     "id": "25:21.13",
+     "gloss": "Rebekah"
+    },
+    {
+     "id": "25:21.14",
+     "gloss": "his wife",
+     "sense": "2"
+    }
+   ],
+   "phrases": [
+    {
+     "tokens": [
+      "25:21.1",
+      "25:21.2",
+      "25:21.3",
+      "25:21.4",
+      "25:21.5"
+     ],
+     "english": "Isaac prayed to the LORD opposite his wife",
+     "literal": "and-prayed Isaac to-the-LORD opposite his-wife"
+    },
+    {
+     "tokens": [
+      "25:21.6",
+      "25:21.7",
+      "25:21.8"
+     ],
+     "english": "because she was barren",
+     "literal": "for barren she; the copula is supplied by English"
+    },
+    {
+     "tokens": [
+      "25:21.9",
+      "25:21.10",
+      "25:21.11"
+     ],
+     "english": "the LORD answered him",
+     "literal": "and-was-entreated to-him the-LORD; niphal, the entreaty was granted"
+    },
+    {
+     "tokens": [
+      "25:21.12",
+      "25:21.13",
+      "25:21.14"
+     ],
+     "english": "and Rebekah his wife conceived",
+     "literal": "and-conceived Rebekah his-wife"
+    }
+   ],
+   "grammar": [
+    "Three wayyiqtol verbs in sequence (prayed, was entreated, conceived) carry the narrative: the prayer, the answer, the conception.",
+    "וַיֵּעָתֶר לוֹ is a niphal with לוֹ: 'was entreated by him'. The English 'answered him' gives the outcome the niphal implies.",
+    "כִּי עֲקָרָה הִוא is a verbless clause with the resumptive pronoun הוּא; 'was' is English copula."
+   ],
+   "note": "The English keeps 'opposite his wife', the lexical sense of נֹכַח; the reading 'for his wife' is in the readings. The etnaḥta on הִוא (21.8) divides the verse before the answer.",
+   "commentary": [
+    {
+     "anchor": "ibn-ezra:25:21:1",
+     "relation": "follows",
+     "summary": "Ibn Ezra: וַיֶּעְתַּר is of the qal conjugation, not the hifil of 'they entreated the LORD' (Exodus 8:4); its sense is that God was pleased with their words. The English 'prayed' is the qal; the note on God's pleasure is kept in the notes."
+    },
+    {
+     "anchor": "ibn-ezra:25:21:2",
+     "relation": "records",
+     "summary": "Ibn Ezra: the niphal וַיֵּעָתֶר (or vayyitratseh) is 'was pleased'. The English gives 'answered him'; the reading 'was pleased with him' is in the readings."
+    },
+    {
+     "anchor": "radak:25:21:2",
+     "relation": "not-applicable",
+     "summary": "Radak's reading of לְנֹכַח is in the readings, not the commentary."
+    }
+   ],
+   "apparatus": [
+    "25:21.3 vowels: WLC reads לַיהוָה; the base text is לַיהֹוָה. No difference in the English."
+   ],
+   "context": [
+    "A childless wife in the ancient Near East was commonly provided for by a second wife or a slave-woman who bore children in her name; the Nuzi tablets record such arrangements. The text names neither, and reports prayer."
+   ],
+   "readings": [
+    {
+     "tokens": [
+      "25:21.4",
+      "25:21.5"
+     ],
+     "english": "for his wife",
+     "source": "radak:25:21:2",
+     "note": "Radak: 'opposite his wife' means on her account, so that he need not take another wife to bear children."
+    },
+    {
+     "tokens": [
+      "25:21.9",
+      "25:21.10",
+      "25:21.11"
+     ],
+     "english": "the LORD was pleased with him",
+     "source": "ibn-ezra:25:21:2",
+     "note": "Ibn Ezra: the niphal means 'was pleased'."
+    }
+   ]
+  },
+  {
+   "ref": "25:22",
+   "english": "The children struggled together within her; and she said, \"If so, why am I thus?\" She went to seek the LORD.",
+   "literal": "and-struggled the-children within-her; and-said if so why this I; and-went to-seek object-marker the-LORD",
+   "tokens": [
+    {
+     "id": "25:22.1",
+     "gloss": "struggled (one another)",
+     "sense": "Hithpō‛",
+     "note": "hitpolel of ratsats: reciprocal; the root is 'crush'"
+    },
+    {
+     "id": "25:22.2",
+     "gloss": "the children",
+     "sense": "2"
+    },
+    {
+     "id": "25:22.3",
+     "gloss": "within her"
+    },
+    {
+     "id": "25:22.4",
+     "gloss": "said",
+     "sense": "Qal 1"
+    },
+    {
+     "id": "25:22.5",
+     "gloss": "if",
+     "sense": "1"
+    },
+    {
+     "id": "25:22.6",
+     "gloss": "so"
+    },
+    {
+     "id": "25:22.7",
+     "gloss": "why",
+     "sense": "4",
+     "note": "lamah, interrogative with the preposition"
+    },
+    {
+     "id": "25:22.8",
+     "gloss": "thus",
+     "sense": "1",
+     "note": "literally 'this'; the adverbial 'thus' keeps the demonstrative"
+    },
+    {
+     "id": "25:22.9",
+     "gloss": "I"
+    },
+    {
+     "id": "25:22.10",
+     "gloss": "went",
+     "sense": "Qal I.1"
+    },
+    {
+     "id": "25:22.11",
+     "gloss": "to seek",
+     "sense": "Qal 3",
+     "note": "infinitive of purpose; 'seek the LORD' in prayer and worship"
+    },
+    {
+     "id": "25:22.12",
+     "gloss": "(object marker)"
+    },
+    {
+     "id": "25:22.13",
+     "gloss": "the LORD",
+     "sense": "I"
+    }
+   ],
+   "phrases": [
+    {
+     "tokens": [
+      "25:22.1",
+      "25:22.2",
+      "25:22.3"
+     ],
+     "english": "The children struggled together within her",
+     "literal": "and-struggled the-children within-her; the reciprocal stem"
+    },
+    {
+     "tokens": [
+      "25:22.4",
+      "25:22.5",
+      "25:22.6"
+     ],
+     "english": "and she said If so",
+     "literal": "and-said if so; the speech opens in this verse"
+    },
+    {
+     "tokens": [
+      "25:22.7",
+      "25:22.8",
+      "25:22.9"
+     ],
+     "english": "why am I thus",
+     "literal": "why this I; the speech closes in this verse"
+    },
+    {
+     "tokens": [
+      "25:22.10",
+      "25:22.11",
+      "25:22.12",
+      "25:22.13"
+     ],
+     "english": "She went to seek the LORD",
+     "literal": "and-went to-seek object-marker the-LORD"
+    }
+   ],
+   "grammar": [
+    "The etnaḥta on אָנֹכִי (22.9) divides the verse: her speech and the children's struggle before, her going after.",
+    "Her speech is a question with the emphatic pronoun אָנֹכִי; 'if so' (אִם כֵּן) refers back to the struggle.",
+    "וַתֵּלֶךְ לִדְרֹשׁ is a wayyiqtol with an infinitive of purpose: she went to seek."
+   ],
+   "note": "Her speech stays in the first verse of the quotation, opening and closing within 25:22. 'Thus' is the English of זֶה in the adverbial sense; the literal line gives 'this I'.",
+   "commentary": [
+    {
+     "anchor": "ibn-ezra:25:22:1",
+     "relation": "declines",
+     "summary": "Ibn Ezra: וַיִּתְרֹצְצוּ is from מְרוֹצָה, running (as in 'like lightnings they run', Nahum 2:5), with the tsade doubled. The lexicon root is רצץ, 'crush'; the English keeps it, and the reading 'ran' is in the readings. The note that the children are called sons after their end is a homily."
+    },
+    {
+     "anchor": "ibn-ezra:25:22:2",
+     "relation": "records",
+     "summary": "Ibn Ezra: 'if so' is 'if the matter and the custom are so', and 'why am I thus' is 'why am I in this unusual pregnancy'. He adds that she asked other women, who said no: an account of the event, kept in the notes. The English keeps 'if so'; the reading is in the readings."
+    },
+    {
+     "anchor": "rashi:25:22:5",
+     "relation": "records",
+     "summary": "Rashi: לִדְרֹשׁ את ה' means to be told by God what would be at the end. The English 'seek the LORD' keeps the wider sense; 'inquire' is in the readings."
+    }
+   ],
+   "apparatus": [
+    "25:22.1 vowels: WLC reads וַיִּתְרֹצֲצ֤וּ; the base text is וַיִּתְרֹֽצְצ֤וּ. No difference in the English."
+   ],
+   "context": [],
+   "readings": [
+    {
+     "tokens": [
+      "25:22.1",
+      "25:22.2",
+      "25:22.3"
+     ],
+     "english": "The children ran within her",
+     "source": "ibn-ezra:25:22:1",
+     "note": "Ibn Ezra's reading of the root as 'run' (merotsah). The lexicon root is 'crush'."
+    },
+    {
+     "tokens": [
+      "25:22.4",
+      "25:22.5",
+      "25:22.6"
+     ],
+     "english": "If the matter and custom are so",
+     "source": "ibn-ezra:25:22:2",
+     "note": "Ibn Ezra: 'if so' refers to the matter and the custom."
+    },
+    {
+     "tokens": [
+      "25:22.10",
+      "25:22.11",
+      "25:22.12",
+      "25:22.13"
+     ],
+     "english": "she went to inquire of the LORD",
+     "source": "rashi:25:22:5",
+     "note": "Rashi: she went to learn what would become of her; the verb here as 'consult'.",
+     "senses": [
+      {
+       "id": "25:22.11",
+       "sense": "Qal 2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "25:23",
+   "english": "The LORD said to her, \"Two nations are in your womb; two peoples will be separated from your body; one people shall be stronger than the other; and the older shall serve the younger.\"",
+   "literal": "and-said the-LORD to-her: two nations in-your-womb, and-two peoples from-your-bowels shall-be-separated; and-one-people from-one-people shall-be-strong, and-great shall-serve small",
+   "tokens": [
+    {
+     "id": "25:23.1",
+     "gloss": "said",
+     "sense": "Qal 1"
+    },
+    {
+     "id": "25:23.2",
+     "gloss": "the LORD",
+     "sense": "I"
+    },
+    {
+     "id": "25:23.3",
+     "gloss": "to her"
+    },
+    {
+     "id": "25:23.4",
+     "gloss": "two"
+    },
+    {
+     "id": "25:23.5",
+     "gloss": "nations",
+     "note": "ketiv גיים; the qere (base) is גוֹיִם"
+    },
+    {
+     "id": "25:23.6",
+     "gloss": "in your womb"
+    },
+    {
+     "id": "25:23.7",
+     "gloss": "two"
+    },
+    {
+     "id": "25:23.8",
+     "gloss": "peoples"
+    },
+    {
+     "id": "25:23.9",
+     "gloss": "from your body",
+     "note": "literal 'from your bowels' (me'eh), the inward parts"
+    },
+    {
+     "id": "25:23.10",
+     "gloss": "will be separated",
+     "sense": "Niph 2"
+    },
+    {
+     "id": "25:23.11",
+     "gloss": "one people"
+    },
+    {
+     "id": "25:23.12",
+     "gloss": "than the other"
+    },
+    {
+     "id": "25:23.13",
+     "gloss": "shall be stronger",
+     "sense": "Qal 1"
+    },
+    {
+     "id": "25:23.14",
+     "gloss": "and the older",
+     "sense": "2",
+     "note": "rav, 'great': the older (great in the time of birth)"
+    },
+    {
+     "id": "25:23.15",
+     "gloss": "shall serve",
+     "sense": "Qal 2"
+    },
+    {
+     "id": "25:23.16",
+     "gloss": "the younger"
+    }
+   ],
+   "phrases": [
+    {
+     "tokens": [
+      "25:23.1",
+      "25:23.2",
+      "25:23.3"
+     ],
+     "english": "The LORD said to her",
+     "literal": "and-said the-LORD to-her; the speaker is named"
+    },
+    {
+     "tokens": [
+      "25:23.4",
+      "25:23.5",
+      "25:23.6"
+     ],
+     "english": "Two nations are in your womb",
+     "literal": "two nations in-your-womb; 'are' is the copula"
+    },
+    {
+     "tokens": [
+      "25:23.7",
+      "25:23.8",
+      "25:23.9",
+      "25:23.10"
+     ],
+     "english": "two peoples will be separated from your body",
+     "literal": "and-two peoples from-your-bowels shall-be-separated"
+    },
+    {
+     "tokens": [
+      "25:23.11",
+      "25:23.12",
+      "25:23.13"
+     ],
+     "english": "one people shall be stronger than the other",
+     "literal": "and-one-people from-one-people shall-be-strong"
+    },
+    {
+     "tokens": [
+      "25:23.14",
+      "25:23.15",
+      "25:23.16"
+     ],
+     "english": "and the older shall serve the younger",
+     "literal": "and-great shall-serve small"
+    }
+   ],
+   "grammar": [
+    "The etnaḥta on יִפָּרֵדוּ (23.10) divides the oracle: the two nations and their separation, then the contest of the two peoples.",
+    "The verse is in parallel pairs: two nations and two peoples; womb and inward parts; the one people against the other; the great and the small.",
+    "The subject of יַעֲבֹד is the great one; the verb is the qal 'serve' with the younger as its object. The verse names no subject for the contest beyond these two."
+   ],
+   "note": "The oracle is one speech, opening and closing in this verse. The English keeps 'peoples' and 'older' in the plain sense; the commentators' readings are in the readings and the commentary.",
+   "commentary": [
+    {
+     "anchor": "ibn-ezra:25:23:1",
+     "relation": "declines",
+     "summary": "Ibn Ezra: the word came 'through a prophet', or from Abraham himself, who did not die until his sons were about fifteen. The text names the LORD as the speaker; the English keeps 'The LORD said', and the means of the word goes in the notes."
+    },
+    {
+     "anchor": "ibn-ezra:25:23:2",
+     "relation": "declines",
+     "summary": "Ibn Ezra: ורב 'is the verb' (הוא הפועל), as in 'a son honours [yikhbad] a father' (Malachi 1:6), and he defers the full explanation. The morphology parses רַב as the adjective, and the English keeps the adjective. The verb reading is in the readings."
+    },
+    {
+     "anchor": "rashi:25:23:3",
+     "relation": "records",
+     "summary": "Rashi: לְאֹם means only 'kingdom' (אֵין לְאֹם אֶלָּא מַלְכוּת). The English keeps 'peoples'; the reading is in the readings."
+    },
+    {
+     "anchor": "radak:25:23:11",
+     "relation": "follows",
+     "summary": "Radak: רַב here is 'great in the time of his coming out', so the first born is the great one even when the interval is short. The English 'the older' follows this sense of the adjective."
+    }
+   ],
+   "apparatus": [
+    "25:23.5 ketiv reads גיים (Radak reads it as gā'im, 'proud'); the base text is גוֹיִם, 'nations', and the English translates the base."
+   ],
+   "context": [],
+   "readings": [
+    {
+     "tokens": [
+      "25:23.7",
+      "25:23.8"
+     ],
+     "english": "two kingdoms",
+     "source": "rashi:25:23:3",
+     "note": "Rashi: le'om means only a kingdom. The English keeps 'peoples', the usual sense of the word."
+    },
+    {
+     "tokens": [
+      "25:23.14"
+     ],
+     "english": "and grow great",
+     "source": "ibn-ezra:25:23:2",
+     "note": "Ibn Ezra reads ורב as a verb; the morphology parses it as an adjective."
+    }
+   ]
+  },
+  {
+   "ref": "25:24",
+   "english": "When her days were complete for her to give birth, and look, there were twins in her womb.",
+   "literal": "and-were-full her-days to-give-birth and-look twins in-her-womb",
+   "tokens": [
+    {
+     "id": "25:24.1",
+     "gloss": "were complete",
+     "sense": "Qal 1",
+     "note": "wayyiqtol of male, 'be full'"
+    },
+    {
+     "id": "25:24.2",
+     "gloss": "her days",
+     "sense": "4"
+    },
+    {
+     "id": "25:24.3",
+     "gloss": "to give birth",
+     "sense": "Qal 1"
+    },
+    {
+     "id": "25:24.4",
+     "gloss": "and look"
+    },
+    {
+     "id": "25:24.5",
+     "gloss": "twins"
+    },
+    {
+     "id": "25:24.6",
+     "gloss": "in her womb"
+    }
+   ],
+   "phrases": [
+    {
+     "tokens": [
+      "25:24.1",
+      "25:24.2",
+      "25:24.3"
+     ],
+     "english": "When her days were complete for her to give birth",
+     "literal": "and-were-full her-days to-give-birth"
+    },
+    {
+     "tokens": [
+      "25:24.4",
+      "25:24.5",
+      "25:24.6"
+     ],
+     "english": "and look there were twins in her womb",
+     "literal": "and-look twins in-her-womb; 'there were' is the existential of look"
+    }
+   ],
+   "grammar": [
+    "The etnaḥta on לָלֶדֶת (24.3) divides the verse: the days, then the discovery.",
+    "וְהִנֵּה introduces a new fact that the speaker sees; it is rendered 'look', not 'behold'.",
+    "תוֹמִם is masculine plural; it is the word for twins, written without the alef of its root."
+   ],
+   "note": "The English keeps 'twins' as the plain word. Ibn Ezra's note on the form is in the commentary.",
+   "commentary": [
+    {
+     "anchor": "ibn-ezra:25:24:1",
+     "relation": "follows",
+     "summary": "Ibn Ezra: תוֹמִם is written without the alef of its root, as in the defective form of Jeremiah 15:11; the meaning is twins. The English 'twins' is that meaning."
+    }
+   ],
+   "apparatus": [],
+   "context": [],
+   "readings": []
+  },
+  {
+   "ref": "25:25",
+   "english": "The first came out red, all over hair like a cloak; and they called his name Esau.",
+   "literal": "and-came-out the-first red all-of-him as-cloak-of hair; and-they-called his-name Esau",
+   "tokens": [
+    {
+     "id": "25:25.1",
+     "gloss": "came out",
+     "sense": "Qal 1"
+    },
+    {
+     "id": "25:25.2",
+     "gloss": "the first"
+    },
+    {
+     "id": "25:25.3",
+     "gloss": "red"
+    },
+    {
+     "id": "25:25.4",
+     "gloss": "all over",
+     "sense": "1",
+     "note": "kullo, 'all of him'"
+    },
+    {
+     "id": "25:25.5",
+     "gloss": "like a cloak",
+     "sense": "2",
+     "note": "ke-adderet, 'as a cloak'"
+    },
+    {
+     "id": "25:25.6",
+     "gloss": "hair"
+    },
+    {
+     "id": "25:25.7",
+     "gloss": "and they called",
+     "sense": "Qal 6",
+     "note": "3rd masculine plural; the subject is not named, 'they' is the verb's own person"
+    },
+    {
+     "id": "25:25.8",
+     "gloss": "his name",
+     "sense": "2.a"
+    },
+    {
+     "id": "25:25.9",
+     "gloss": "Esau"
+    }
+   ],
+   "phrases": [
+    {
+     "tokens": [
+      "25:25.1",
+      "25:25.2",
+      "25:25.3"
+     ],
+     "english": "The first came out red",
+     "literal": "and-came-out the-first red"
+    },
+    {
+     "tokens": [
+      "25:25.4",
+      "25:25.5",
+      "25:25.6"
+     ],
+     "english": "all over hair like a cloak",
+     "literal": "all-of-him as-cloak hair; Ibn Ezra's grouping, the cloak is compared with the hair"
+    },
+    {
+     "tokens": [
+      "25:25.7",
+      "25:25.8",
+      "25:25.9"
+     ],
+     "english": "and they called his name Esau",
+     "literal": "and-they-called his-name Esau"
+    }
+   ],
+   "grammar": [
+    "The ordinal הָרִאשׁוֹן is the subject of וַיֵּצֵא; the verb is third masculine singular.",
+    "The accents divide the verse at the zaqef on אַדְמוֹנִי (25.3): the description of the body, then the naming.",
+    "The plural וַיִּקְרְאוּ has no stated subject; 'they' is the verb's person, and the English does not name the callers."
+   ],
+   "note": "'Esau' is kept as the name. Its meaning is not established by the text; Rashi connects it with a word for 'made, complete' (see the commentary).",
+   "commentary": [
+    {
+     "anchor": "ibn-ezra:25:25:1",
+     "relation": "follows",
+     "summary": "Ibn Ezra: the final yod of אַדְמוֹנִי is an added letter, as in the yod of אַכְזָרִי (cruel). The English 'red' is the word."
+    },
+    {
+     "anchor": "ibn-ezra:25:25:2",
+     "relation": "follows",
+     "summary": "Ibn Ezra: כְּאַדֶּרֶת is not in the construct with שֵׂעָר; the sense is 'all of him, hair, like a cloak'. Others take it as construct, 'a cloak of hair'. The English follows his grouping, hair like a cloak."
+    },
+    {
+     "anchor": "ibn-ezra:25:25:3",
+     "relation": "follows",
+     "summary": "Ibn Ezra: the callers are 'those who saw him' (רואיו), so the subject is the onlookers. His account of the birth, in which both afterbirths opened at one moment, is an account of the event and goes in the notes."
+    },
+    {
+     "anchor": "rashi:25:25:2",
+     "relation": "records",
+     "summary": "Rashi: the whole body was full of hair, 'like a woollen cloak full of hair'. The construct reading is in the readings."
+    }
+   ],
+   "apparatus": [],
+   "context": [],
+   "readings": [
+    {
+     "tokens": [
+      "25:25.4",
+      "25:25.5",
+      "25:25.6"
+     ],
+     "english": "all over like a cloak of hair",
+     "source": "rashi:25:25:2",
+     "note": "Rashi takes שֵׂעָר as the construct of the cloak; the English follows Ibn Ezra's grouping."
+    }
+   ]
+  },
+  {
+   "ref": "25:26",
+   "english": "After that his brother came out, and his hand was grasping at Esau's heel; and he called his name Jacob. Now Isaac was sixty years old when they were born.",
+   "literal": "and-after so came-out his-brother and-his-hand grasping at-heel-of Esau; and-called his-name Jacob; and-Isaac son-of sixty years in-bearing them",
+   "tokens": [
+    {
+     "id": "25:26.1",
+     "gloss": "after",
+     "sense": "3",
+     "note": "and-after; with 'that' (kkn) the phrase is 'after that'"
+    },
+    {
+     "id": "25:26.2",
+     "gloss": "that"
+    },
+    {
+     "id": "25:26.3",
+     "gloss": "came out",
+     "sense": "Qal 1"
+    },
+    {
+     "id": "25:26.4",
+     "gloss": "his brother",
+     "sense": "1"
+    },
+    {
+     "id": "25:26.5",
+     "gloss": "and his hand"
+    },
+    {
+     "id": "25:26.6",
+     "gloss": "grasping",
+     "sense": "Qal",
+     "note": "qal participle, 'taking hold'"
+    },
+    {
+     "id": "25:26.7",
+     "gloss": "at the heel of"
+    },
+    {
+     "id": "25:26.8",
+     "gloss": "Esau"
+    },
+    {
+     "id": "25:26.9",
+     "gloss": "and called",
+     "sense": "Qal 6"
+    },
+    {
+     "id": "25:26.10",
+     "gloss": "his name",
+     "sense": "2.a"
+    },
+    {
+     "id": "25:26.11",
+     "gloss": "Jacob",
+     "sense": "1",
+     "note": "the name; the wordplay with 'heel' (akev) is in the notes"
+    },
+    {
+     "id": "25:26.12",
+     "gloss": "now Isaac"
+    },
+    {
+     "id": "25:26.13",
+     "gloss": "son of",
+     "sense": "9",
+     "note": "son of sixty years: 'sixty years old'"
+    },
+    {
+     "id": "25:26.14",
+     "gloss": "sixty"
+    },
+    {
+     "id": "25:26.15",
+     "gloss": "years"
+    },
+    {
+     "id": "25:26.16",
+     "gloss": "when they were born",
+     "sense": "Qal 1",
+     "note": "infinitive construct without a stated subject, rendered passively"
+    },
+    {
+     "id": "25:26.17",
+     "gloss": "(them)"
+    }
+   ],
+   "phrases": [
+    {
+     "tokens": [
+      "25:26.1",
+      "25:26.2"
+     ],
+     "english": "After that",
+     "literal": "and-after so"
+    },
+    {
+     "tokens": [
+      "25:26.3",
+      "25:26.4"
+     ],
+     "english": "his brother came out",
+     "literal": "came-out his-brother"
+    },
+    {
+     "tokens": [
+      "25:26.5",
+      "25:26.6"
+     ],
+     "english": "and his hand was grasping",
+     "literal": "and-his-hand grasping; the participle takes the English copula"
+    },
+    {
+     "tokens": [
+      "25:26.7",
+      "25:26.8"
+     ],
+     "english": "at Esau's heel",
+     "literal": "at-heel-of Esau"
+    },
+    {
+     "tokens": [
+      "25:26.9",
+      "25:26.10",
+      "25:26.11"
+     ],
+     "english": "and he called his name Jacob",
+     "literal": "and-called his-name Jacob"
+    },
+    {
+     "tokens": [
+      "25:26.12",
+      "25:26.13",
+      "25:26.14",
+      "25:26.15"
+     ],
+     "english": "Now Isaac was sixty years old",
+     "literal": "and-Isaac son-of sixty years; 'was' is the copula"
+    },
+    {
+     "tokens": [
+      "25:26.16",
+      "25:26.17"
+     ],
+     "english": "when they were born",
+     "literal": "in-bearing them; the object is the subject of the English passive"
+    }
+   ],
+   "grammar": [
+    "The participle אֹחֶזֶת gives the continuing state: his hand was holding on to the heel.",
+    "The name Jacob (יַעֲקֹב) is a wordplay on עָקֵב, 'heel', which the text makes in the same verse (the hand on the heel).",
+    "בְּלֶדֶת אֹתָם has an infinitive with the object suffix and no stated subject; the English is passive so as not to name the mother."
+   ],
+   "note": "'Esau' is the name of the first born; the name 'Jacob' is from 'heel'. The English keeps the unnamed subject of the naming ('he'), as in Ibn Ezra's reading in the readings.",
+   "commentary": [
+    {
+     "anchor": "ibn-ezra:25:26:1",
+     "relation": "records",
+     "summary": "Ibn Ezra: the one who called the name is either the caller, left unnamed, or Isaac his father. The English keeps the unnamed 'he'; 'Isaac called his name Jacob' is in the readings."
+    }
+   ],
+   "apparatus": [],
+   "context": [],
+   "readings": [
+    {
+     "tokens": [
+      "25:26.9",
+      "25:26.10",
+      "25:26.11"
+     ],
+     "english": "and Isaac called his name Jacob",
+     "source": "ibn-ezra:25:26:1",
+     "note": "Ibn Ezra's alternative: the father, Isaac, is the one who named him. The English leaves the subject as the verb's third person."
+    }
+   ]
+  }
+ ]
+}
