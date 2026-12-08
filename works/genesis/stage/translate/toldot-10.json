@@ -1,0 +1,1158 @@
+{
+ "unit": "toldot-10",
+ "model": "haiku",
+ "segments": [
+  {
+   "ref": "27:22",
+   "english": "Jacob drew near to Isaac his father, and he felt him, and he said, \"The voice is the voice of Jacob, but the hands are the hands of Esau.\"",
+   "literal": "and-drew-near Jacob to Isaac father-his and-felt-him and-said the-voice voice-of Jacob and-the-hands hands-of Esau",
+   "tokens": [
+    {
+     "id": "27:22.1",
+     "gloss": "drew near",
+     "sense": "Qal",
+     "note": "wayyiqtol: the sequential narrative form, which carries the scene from one verb to the next"
+    },
+    {
+     "id": "27:22.2",
+     "gloss": "Jacob",
+     "sense": "1"
+    },
+    {
+     "id": "27:22.3",
+     "gloss": "to",
+     "sense": "1"
+    },
+    {
+     "id": "27:22.4",
+     "gloss": "Isaac"
+    },
+    {
+     "id": "27:22.5",
+     "gloss": "his father",
+     "sense": "1"
+    },
+    {
+     "id": "27:22.6",
+     "gloss": "and felt him",
+     "sense": "Qal",
+     "note": "The parse is Qal and the pack's data is kept; the subject is not named (see grammar)."
+    },
+    {
+     "id": "27:22.7",
+     "gloss": "and said",
+     "sense": "Qal 1"
+    },
+    {
+     "id": "27:22.8",
+     "gloss": "the voice"
+    },
+    {
+     "id": "27:22.9",
+     "gloss": "voice of"
+    },
+    {
+     "id": "27:22.10",
+     "gloss": "Jacob",
+     "sense": "1"
+    },
+    {
+     "id": "27:22.11",
+     "gloss": "and the hands",
+     "sense": "1",
+     "note": "dual: both hands"
+    },
+    {
+     "id": "27:22.12",
+     "gloss": "hands of",
+     "sense": "1"
+    },
+    {
+     "id": "27:22.13",
+     "gloss": "Esau"
+    }
+   ],
+   "phrases": [
+    {
+     "tokens": [
+      "27:22.1",
+      "27:22.2"
+     ],
+     "english": "Jacob drew near",
+     "literal": "and-drew-near Jacob"
+    },
+    {
+     "tokens": [
+      "27:22.3",
+      "27:22.4",
+      "27:22.5"
+     ],
+     "english": "to Isaac his father",
+     "literal": "to Isaac father-his"
+    },
+    {
+     "tokens": [
+      "27:22.6"
+     ],
+     "english": "and he felt him",
+     "literal": "and-felt-him"
+    },
+    {
+     "tokens": [
+      "27:22.7"
+     ],
+     "english": "and he said",
+     "literal": "and-said"
+    },
+    {
+     "tokens": [
+      "27:22.8",
+      "27:22.9",
+      "27:22.10"
+     ],
+     "english": "The voice is the voice of Jacob",
+     "literal": "the-voice voice-of Jacob; the English supplies the copula of a verbless clause"
+    },
+    {
+     "tokens": [
+      "27:22.11",
+      "27:22.12",
+      "27:22.13"
+     ],
+     "english": "but the hands are the hands of Esau",
+     "literal": "and-the-hands hands-of Esau; the ו is contrastive, so the English is 'but'"
+    }
+   ],
+   "grammar": [
+    "וַיִּגַּשׁ, וַיְמֻשֵּׁהוּ and וַיֹּאמֶר are wayyiqtol forms: the sequence of narrative verbs, each following the last.",
+    "The subject of וַיְמֻשֵּׁהוּ is not named. The English keeps 'he', as the Hebrew does. The one who speaks next, in the same verse, is Isaac.",
+    "קוֹל יַעֲקֹב and יְדֵי עֵשָׂו are construct chains with no verb. The English supplies 'is' and 'are', which English requires.",
+    "יָדַיִם is a dual, 'both hands', in the absolute and the construct (יְדֵי). The contrast of the two clauses is carried by the ו of וְהַיָּדַיִם."
+   ],
+   "note": "The speech of Isaac opens here and ends at the close of this verse. The clause is his judgment on the voice and the hands, and is put in direct speech in the English.",
+   "commentary": [],
+   "apparatus": [],
+   "readings": []
+  },
+  {
+   "ref": "27:23",
+   "english": "So he did not recognize him, for his hands were hairy like the hands of Esau his brother, and he blessed him.",
+   "literal": "and-not recognized-him for were hands-his like-hands-of Esau brother-his hairy and-blessed-him",
+   "tokens": [
+    {
+     "id": "27:23.1",
+     "gloss": "so not"
+    },
+    {
+     "id": "27:23.2",
+     "gloss": "recognized him",
+     "sense": "Hiph 2"
+    },
+    {
+     "id": "27:23.3",
+     "gloss": "for",
+     "sense": "3"
+    },
+    {
+     "id": "27:23.4",
+     "gloss": "were",
+     "sense": "Qal III.4",
+     "note": "copula use of הָיָה"
+    },
+    {
+     "id": "27:23.5",
+     "gloss": "his hands",
+     "sense": "1"
+    },
+    {
+     "id": "27:23.6",
+     "gloss": "like the hands of",
+     "sense": "1"
+    },
+    {
+     "id": "27:23.7",
+     "gloss": "Esau"
+    },
+    {
+     "id": "27:23.8",
+     "gloss": "his brother",
+     "sense": "1"
+    },
+    {
+     "id": "27:23.9",
+     "gloss": "hairy"
+    },
+    {
+     "id": "27:23.10",
+     "gloss": "and blessed him",
+     "sense": "Pi 3",
+     "note": "wayyiqtol: 'he blessed him', with the suffix -הוּ"
+    }
+   ],
+   "phrases": [
+    {
+     "tokens": [
+      "27:23.1",
+      "27:23.2"
+     ],
+     "english": "So he did not recognize him",
+     "literal": "and-not recognized-him; the ו is 'so' here (consequence)"
+    },
+    {
+     "tokens": [
+      "27:23.3",
+      "27:23.4",
+      "27:23.5",
+      "27:23.6",
+      "27:23.7",
+      "27:23.8",
+      "27:23.9"
+     ],
+     "english": "for his hands were hairy like the hands of Esau his brother",
+     "literal": "for were hands-his like-hands-of Esau brother-his hairy; the adjective שְׂעִרֹת is placed before 'like' in English"
+    },
+    {
+     "tokens": [
+      "27:23.10"
+     ],
+     "english": "and he blessed him",
+     "literal": "and-blessed-him"
+    }
+   ],
+   "grammar": [
+    "וְלֹא הִכִּירוֹ is a negated perfect of the Hiphil. The ו gives the consequence of the touch in 27:22.",
+    "כִּי introduces the cause (sense 3): the hands are the reason for the failure to recognize.",
+    "שְׂעִרֹת is a feminine plural adjective agreeing with the dual יָדָיו: the hands are hairy, not the men.",
+    "כִּידֵי is the preposition כְּ, 'like', prefixed to the construct יְדֵי, 'hands of'."
+   ],
+   "note": "The clause of cause is the narrator's explanation of why Isaac did not know Jacob; it is the narrator's, not Isaac's, and is not in quotation marks.",
+   "commentary": [],
+   "apparatus": [],
+   "readings": [
+    {
+     "tokens": [
+      "27:23.3"
+     ],
+     "english": "when",
+     "source": "plain temporal",
+     "note": "כִּי with sense 2.a, 'when', would make the clause temporal: 'when his hands were hairy'. The English takes the causal sense, which the sense of the clause supports.",
+     "senses": [
+      {
+       "id": "27:23.3",
+       "sense": "2.a"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "27:24",
+   "english": "He said, \"Are you my son Esau?\" Then he said, \"I am.\"",
+   "literal": "and-said you this son-my Esau and-said I",
+   "tokens": [
+    {
+     "id": "27:24.1",
+     "gloss": "and he said",
+     "sense": "Qal 1"
+    },
+    {
+     "id": "27:24.2",
+     "gloss": "you"
+    },
+    {
+     "id": "27:24.3",
+     "gloss": "this one",
+     "sense": "3",
+     "note": "the predicative זֶה: 'you are this one, my son Esau'"
+    },
+    {
+     "id": "27:24.4",
+     "gloss": "my son",
+     "sense": "1"
+    },
+    {
+     "id": "27:24.5",
+     "gloss": "Esau"
+    },
+    {
+     "id": "27:24.6",
+     "gloss": "and he said",
+     "sense": "Qal 1"
+    },
+    {
+     "id": "27:24.7",
+     "gloss": "I"
+    }
+   ],
+   "phrases": [
+    {
+     "tokens": [
+      "27:24.1",
+      "27:24.2",
+      "27:24.3",
+      "27:24.4",
+      "27:24.5"
+     ],
+     "english": "He said Are you my son Esau",
+     "literal": "and-said you this son-my Esau; the question is the English's reading (see readings)"
+    },
+    {
+     "tokens": [
+      "27:24.6",
+      "27:24.7"
+     ],
+     "english": "Then he said I am",
+     "literal": "and-said I; the ו is sequential ('then')"
+    }
+   ],
+   "grammar": [
+    "The clause אַתָּה זֶה בְּנִי עֵשָׂו has no interrogative particle. The English takes it as a question, which fits the text's statement that Isaac did not recognize him (27:23). The statement reading is in readings.",
+    "זֶה is predicative, 'this one', and its identity sense is carried by 'my son Esau' in the English question.",
+    "אָנִי is a pronoun used alone as the answer. The English 'I am' supplies the copula, which English requires.",
+    "Neither וַיֹּאמֶר names its subject. The English keeps 'he said' for both, as the Hebrew does; the two speeches are the two parties of the scene."
+   ],
+   "note": "The two speeches are separate quotations within the narrative. Each is in double quotation marks.",
+   "commentary": [
+    {
+     "anchor": "radak:27:24:1",
+     "relation": "follows",
+     "summary": "Radak: the clause is put as a question though no particle marks it, because Isaac still doubted the voice. The English takes it as a question."
+    }
+   ],
+   "apparatus": [],
+   "readings": [
+    {
+     "tokens": [
+      "27:24.2",
+      "27:24.3",
+      "27:24.4",
+      "27:24.5"
+     ],
+     "english": "You are this one, my son Esau",
+     "source": "statement reading",
+     "note": "The Hebrew allows a statement, 'you are my son Esau'. Not taken: the context of 27:23 and Radak's reading make it a question."
+    }
+   ]
+  },
+  {
+   "ref": "27:25",
+   "english": "He said, \"Bring near to me, and let me eat from my son's game, so that I myself may bless you.\" And he brought near to him, and he ate; and brought him wine, and he drank.",
+   "literal": "and-said cause-to-approach to-me and-eat-I from-game-of son-my for-the-sake-of bless-you my-soul and-cause-to-approach to-him and-ate and-cause-to-come to-him wine and-drank",
+   "tokens": [
+    {
+     "id": "27:25.1",
+     "gloss": "He said",
+     "sense": "Qal 1"
+    },
+    {
+     "id": "27:25.2",
+     "gloss": "bring near",
+     "sense": "Hiph",
+     "note": "imperative with the paragogic ה; the object of the causative is not named in the Hebrew, and the English does not name it"
+    },
+    {
+     "id": "27:25.3",
+     "gloss": "to me"
+    },
+    {
+     "id": "27:25.4",
+     "gloss": "and let me eat",
+     "sense": "Qal 1",
+     "note": "cohortative, first person singular"
+    },
+    {
+     "id": "27:25.5",
+     "gloss": "from the game of"
+    },
+    {
+     "id": "27:25.6",
+     "gloss": "my son",
+     "sense": "1"
+    },
+    {
+     "id": "27:25.7",
+     "gloss": "so that"
+    },
+    {
+     "id": "27:25.8",
+     "gloss": "may bless you",
+     "sense": "Pi 3",
+     "note": "yiqtol 3fs, agreeing with the feminine נַפְשִׁי; the suffix is 2ms"
+    },
+    {
+     "id": "27:25.9",
+     "gloss": "myself",
+     "sense": "4",
+     "note": "נֶפֶשׁ in sense 4, 'the man himself'"
+    },
+    {
+     "id": "27:25.10",
+     "gloss": "And he brought near",
+     "sense": "Hiph",
+     "note": "the causative of נגשׁ again, with the object unnamed"
+    },
+    {
+     "id": "27:25.11",
+     "gloss": "to him"
+    },
+    {
+     "id": "27:25.12",
+     "gloss": "and he ate",
+     "sense": "Qal 1"
+    },
+    {
+     "id": "27:25.13",
+     "gloss": "and brought",
+     "sense": "Hiph 2"
+    },
+    {
+     "id": "27:25.14",
+     "gloss": "him"
+    },
+    {
+     "id": "27:25.15",
+     "gloss": "wine"
+    },
+    {
+     "id": "27:25.16",
+     "gloss": "and he drank",
+     "sense": "Qal"
+    }
+   ],
+   "phrases": [
+    {
+     "tokens": [
+      "27:25.1"
+     ],
+     "english": "He said",
+     "literal": "and-said"
+    },
+    {
+     "tokens": [
+      "27:25.2",
+      "27:25.3"
+     ],
+     "english": "Bring near to me",
+     "literal": "cause-to-approach to-me"
+    },
+    {
+     "tokens": [
+      "27:25.4",
+      "27:25.5",
+      "27:25.6"
+     ],
+     "english": "and let me eat from my son's game",
+     "literal": "and-eat-I from-game-of son-my"
+    },
+    {
+     "tokens": [
+      "27:25.7",
+      "27:25.8",
+      "27:25.9"
+     ],
+     "english": "so that I myself may bless you",
+     "literal": "for-the-sake-of bless-you my-soul; נַפְשִׁי is rendered 'I myself', not 'soul'"
+    },
+    {
+     "tokens": [
+      "27:25.10",
+      "27:25.11"
+     ],
+     "english": "And he brought near to him",
+     "literal": "and-cause-to-approach to-him"
+    },
+    {
+     "tokens": [
+      "27:25.12"
+     ],
+     "english": "and he ate",
+     "literal": "and-ate"
+    },
+    {
+     "tokens": [
+      "27:25.13",
+      "27:25.14",
+      "27:25.15"
+     ],
+     "english": "and brought him wine",
+     "literal": "and-cause-to-come to-him wine"
+    },
+    {
+     "tokens": [
+      "27:25.16"
+     ],
+     "english": "and he drank",
+     "literal": "and-drank"
+    }
+   ],
+   "grammar": [
+    "The speech is a purpose clause: 'Bring near to me, and let me eat ..., so that ... may bless you'. The yiqtol of לְמַעַן is feminine singular because it agrees with נַפְשִׁי.",
+    "The Hebrew names no object for the causative הַגִּשָׁה and וַיַּגֶּשׁ. The English keeps the verb without an object rather than supply 'it'.",
+    "מִצֵּיד בְּנִי is a construct chain, 'the game of my son'. The preposition מִ is 'from' and the English reads 'from my son's game'.",
+    "The narrative after the speech is a run of wayyiqtol verbs: brought near, ate, brought, drank."
+   ],
+   "note": "The speech closes after 'bless you'; the narrative resumes. 'Myself' renders נַפְשִׁי in the sense of the man himself (sense 4): the English does not use 'soul'.",
+   "commentary": [
+    {
+     "anchor": "ibn-ezra:27:25:1",
+     "relation": "follows",
+     "summary": "Ibn Ezra: the aleph of וְאֹכְלָה is the sign of the first person, the speaker. The English 'let me eat' takes the first person, as the parse has it."
+    },
+    {
+     "anchor": "ibn-ezra:27:25:2",
+     "relation": "not-applicable",
+     "summary": "Ibn Ezra on the doubled nun of תברכני, a form cited from 27:19: it is a point about that form, because of a missing added nun. It does not bear on תְּבָֽרֶכְךָ here."
+    }
+   ],
+   "apparatus": [],
+   "readings": []
+  },
+  {
+   "ref": "27:26",
+   "english": "Then Isaac his father said to him, \"Come near, please, and kiss me, my son.\"",
+   "literal": "and-said to-him Isaac father-his draw-near please and-kiss to-me son-my",
+   "tokens": [
+    {
+     "id": "27:26.1",
+     "gloss": "and said",
+     "sense": "Qal 1",
+     "note": "wayyiqtol; the ו is 'then' in the English"
+    },
+    {
+     "id": "27:26.2",
+     "gloss": "to him",
+     "sense": "1"
+    },
+    {
+     "id": "27:26.3",
+     "gloss": "Isaac"
+    },
+    {
+     "id": "27:26.4",
+     "gloss": "his father",
+     "sense": "1"
+    },
+    {
+     "id": "27:26.5",
+     "gloss": "come near",
+     "sense": "Qal",
+     "note": "imperative"
+    },
+    {
+     "id": "27:26.6",
+     "gloss": "please"
+    },
+    {
+     "id": "27:26.7",
+     "gloss": "and kiss",
+     "sense": "Qal"
+    },
+    {
+     "id": "27:26.8",
+     "gloss": "me"
+    },
+    {
+     "id": "27:26.9",
+     "gloss": "my son",
+     "sense": "1"
+    }
+   ],
+   "phrases": [
+    {
+     "tokens": [
+      "27:26.1",
+      "27:26.2",
+      "27:26.3",
+      "27:26.4"
+     ],
+     "english": "Then Isaac his father said to him",
+     "literal": "and-said to-him Isaac father-his; the English order puts 'said to him' before the name"
+    },
+    {
+     "tokens": [
+      "27:26.5",
+      "27:26.6"
+     ],
+     "english": "Come near please",
+     "literal": "draw-near please"
+    },
+    {
+     "tokens": [
+      "27:26.7",
+      "27:26.8",
+      "27:26.9"
+     ],
+     "english": "and kiss me my son",
+     "literal": "and-kiss to-me son-my"
+    }
+   ],
+   "grammar": [
+    "גְּשָׁה־נָּא and וּשְׁקָה־לִּי are two imperatives. The particle נָא softens the command to a request, 'please'.",
+    "The lamed of לִּי, with שָׁקָה, makes 'me' the object: 'kiss me'.",
+    "בְּנִי at the end of the request is a direct address: 'my son', the one before him."
+   ],
+   "note": "Isaac's request is in direct speech. The English keeps the particle as 'please' and does not add the object of the touch.",
+   "commentary": [],
+   "apparatus": [],
+   "readings": []
+  },
+  {
+   "ref": "27:27",
+   "english": "He drew near and kissed him, and smelled the smell of his clothes, and blessed him, and said, \"Consider: the smell of my son is like the smell of a field that the LORD has blessed.",
+   "literal": "and-drew-near and-kissed to-him and-smelled [obj] smell-of garments-his and-blessed-him and-said see smell-of son-my like-smell-of field which blessed-it the-LORD",
+   "tokens": [
+    {
+     "id": "27:27.1",
+     "gloss": "He drew near",
+     "sense": "Qal",
+     "note": "wayyiqtol"
+    },
+    {
+     "id": "27:27.2",
+     "gloss": "and kissed",
+     "sense": "Qal"
+    },
+    {
+     "id": "27:27.3",
+     "gloss": "him"
+    },
+    {
+     "id": "27:27.4",
+     "gloss": "and smelled",
+     "note": "denominative verb from רֵיחַ; the lexicon lists no senses"
+    },
+    {
+     "id": "27:27.5",
+     "gloss": "(object marker)",
+     "note": "the object marker, with no English counterpart"
+    },
+    {
+     "id": "27:27.6",
+     "gloss": "the smell of"
+    },
+    {
+     "id": "27:27.7",
+     "gloss": "his clothes"
+    },
+    {
+     "id": "27:27.8",
+     "gloss": "and blessed him",
+     "sense": "Pi 3",
+     "note": "the wayyiqtol: men bless men; the WLC vowels differ (see apparatus)"
+    },
+    {
+     "id": "27:27.9",
+     "gloss": "and said",
+     "sense": "Qal 1"
+    },
+    {
+     "id": "27:27.10",
+     "gloss": "Consider",
+     "sense": "Qal 7",
+     "note": "the imperative of ראה in the sense of mental observation, not visual sight"
+    },
+    {
+     "id": "27:27.11",
+     "gloss": "the smell of"
+    },
+    {
+     "id": "27:27.12",
+     "gloss": "my son",
+     "sense": "1"
+    },
+    {
+     "id": "27:27.13",
+     "gloss": "like the smell of"
+    },
+    {
+     "id": "27:27.14",
+     "gloss": "a field",
+     "sense": "1"
+    },
+    {
+     "id": "27:27.15",
+     "gloss": "that"
+    },
+    {
+     "id": "27:27.16",
+     "gloss": "has blessed it",
+     "sense": "Pi 2",
+     "note": "perfect 3ms, with the suffix -וֹ referring to the masculine שָׂדֶה; WLC vowels differ (see apparatus)"
+    },
+    {
+     "id": "27:27.17",
+     "gloss": "the LORD",
+     "sense": "I",
+     "note": "the divine name, read as אֲדֹנָי; the English gives 'the LORD'"
+    }
+   ],
+   "phrases": [
+    {
+     "tokens": [
+      "27:27.1"
+     ],
+     "english": "He drew near",
+     "literal": "and-drew-near"
+    },
+    {
+     "tokens": [
+      "27:27.2",
+      "27:27.3"
+     ],
+     "english": "and kissed him",
+     "literal": "and-kissed to-him"
+    },
+    {
+     "tokens": [
+      "27:27.4"
+     ],
+     "english": "and smelled",
+     "literal": "and-smelled"
+    },
+    {
+     "tokens": [
+      "27:27.5"
+     ],
+     "english": "-",
+     "literal": "[obj]: the object marker, not rendered"
+    },
+    {
+     "tokens": [
+      "27:27.6",
+      "27:27.7"
+     ],
+     "english": "the smell of his clothes",
+     "literal": "smell-of garments-his"
+    },
+    {
+     "tokens": [
+      "27:27.8"
+     ],
+     "english": "and blessed him",
+     "literal": "and-blessed-him"
+    },
+    {
+     "tokens": [
+      "27:27.9"
+     ],
+     "english": "and said",
+     "literal": "and-said"
+    },
+    {
+     "tokens": [
+      "27:27.10",
+      "27:27.11",
+      "27:27.12"
+     ],
+     "english": "Consider the smell of my son",
+     "literal": "see smell-of son-my"
+    },
+    {
+     "tokens": [
+      "27:27.13",
+      "27:27.14"
+     ],
+     "english": "is like the smell of a field",
+     "literal": "like-smell-of field; the copula is English grammar"
+    },
+    {
+     "tokens": [
+      "27:27.15",
+      "27:27.16",
+      "27:27.17"
+     ],
+     "english": "that the LORD has blessed",
+     "literal": "which blessed-it the-LORD; the object is the relative's gap"
+    }
+   ],
+   "grammar": [
+    "The wayyiqtol chain (drew near, kissed, smelled, blessed, said) narrates the act in sequence, and the speech follows it.",
+    "רְאֵה is the imperative of ראה. Ibn Ezra (27:27:3) reads it as speech with the heart; the lexicon gives 'mental observation' (sense 7). The English takes that sense, and the reading addressed to the heart is in readings.",
+    "רֵיחַ בְּנִי is a construct chain: 'the smell of my son', read as the plain parse. Sforno (27:27:3) takes 'my son' as an address; the English keeps the construct.",
+    "אֲשֶׁר בֵּרְכוֹ יְהוָה is a relative clause with a perfect. The suffix -וֹ is masculine and refers to שָׂדֶה, which the pack parses as masculine; the English has a gap, 'that the LORD has blessed'."
+   ],
+   "note": "The speech opens here and closes at the end of 27:29. 'Consider' follows the mental sense, 'see' the visual one; a smell is perceived by the nose, which is why the mental sense is the plain one here. The English leaves the addressee as the speech gives it. Ibn Ezra's remark that Isaac thought the son was Esau is an explanation of the event and is in the note, not in the English.",
+   "commentary": [
+    {
+     "anchor": "ibn-ezra:27:27:1",
+     "relation": "follows",
+     "summary": "Ibn Ezra: with a lamed the kiss is given on the hand, the shoulder or the neck; without it, on the mouth. The English 'kissed him' takes the lamed as the one kissed. The place of the kiss is an event detail and is in the note."
+    },
+    {
+     "anchor": "ibn-ezra:27:27:2",
+     "relation": "not-applicable",
+     "summary": "Ibn Ezra on the pataḥ under the resh of וַיָּרַח: a point of vocalization. The English is the same on that point."
+    },
+    {
+     "anchor": "ibn-ezra:27:27:3",
+     "relation": "follows",
+     "summary": "Ibn Ezra: רְאֵה is speech with the heart, and Isaac thought that the son was Esau, coming from the field. The English adopts the mental sense ('Consider'). The address to his own heart is recorded in readings."
+    }
+   ],
+   "apparatus": [
+    "27.8 vowels: WLC reads וַֽיְבָרֲכֵ֑הוּ; the base text is וַֽיְבָרְכֵ֑הוּ. The English is the same.",
+    "27.16 vowels: WLC reads בֵּרֲכ֖וֹ; the base text is בֵּרְכ֖וֹ. The English is the same."
+   ],
+   "readings": [
+    {
+     "tokens": [
+      "27:27.9",
+      "27:27.10"
+     ],
+     "english": "he said in his heart, Consider",
+     "source": "ibn-ezra:27:27:3",
+     "note": "Ibn Ezra: speech with the heart. The verb has the sense 'say in the heart' (Qal 2). Not taken: the blessing that follows (27:28–29) is addressed to 'you', and the English keeps the speech addressed to the son.",
+     "senses": [
+      {
+       "id": "27:27.9",
+       "sense": "Qal 2"
+      }
+     ]
+    },
+    {
+     "tokens": [
+      "27:27.10"
+     ],
+     "english": "See",
+     "source": "visual sense",
+     "note": "The visual sense, 'look at'. Not taken: a smell is perceived, not seen, and the mental sense fits the verb here.",
+     "senses": [
+      {
+       "id": "27:27.10",
+       "sense": "Qal 6"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "27:28",
+   "english": "May God give you of the dew of the heavens and of the fat of the earth, and abundance of grain and new wine.",
+   "literal": "and-give to-you the-God from-dew the-heavens and-from-fat-of the-earth and-abundance-of grain and-new-wine",
+   "tokens": [
+    {
+     "id": "27:28.1",
+     "gloss": "may give",
+     "sense": "Qal 1",
+     "note": "jussive, 3ms; the ו continues the blessing"
+    },
+    {
+     "id": "27:28.2",
+     "gloss": "you"
+    },
+    {
+     "id": "27:28.3",
+     "gloss": "God",
+     "sense": "3",
+     "note": "the (true) God, with the article"
+    },
+    {
+     "id": "27:28.4",
+     "gloss": "from the dew of"
+    },
+    {
+     "id": "27:28.5",
+     "gloss": "the heavens",
+     "sense": "1.a"
+    },
+    {
+     "id": "27:28.6",
+     "gloss": "and from the fat of"
+    },
+    {
+     "id": "27:28.7",
+     "gloss": "the earth",
+     "sense": "1.a"
+    },
+    {
+     "id": "27:28.8",
+     "gloss": "and abundance of"
+    },
+    {
+     "id": "27:28.9",
+     "gloss": "grain"
+    },
+    {
+     "id": "27:28.10",
+     "gloss": "and new wine"
+    }
+   ],
+   "phrases": [
+    {
+     "tokens": [
+      "27:28.1",
+      "27:28.2",
+      "27:28.3"
+     ],
+     "english": "May God give you",
+     "literal": "give to-you the-God"
+    },
+    {
+     "tokens": [
+      "27:28.4",
+      "27:28.5"
+     ],
+     "english": "of the dew of the heavens",
+     "literal": "from-dew the-heavens; the mem governs both nouns"
+    },
+    {
+     "tokens": [
+      "27:28.6",
+      "27:28.7"
+     ],
+     "english": "and of the fat of the earth",
+     "literal": "and-from-fat-of the-earth"
+    },
+    {
+     "tokens": [
+      "27:28.8",
+      "27:28.9",
+      "27:28.10"
+     ],
+     "english": "and abundance of grain and new wine",
+     "literal": "and-abundance-of grain and-new-wine"
+    }
+   ],
+   "grammar": [
+    "וְיִתֶּן־לְךָ is a jussive, 'may he give'. The ו continues the speech of 27:27; the Hebrew has no new subject.",
+    "The mem of מִטַּל governs the nouns that follow, both 'the dew of the heavens' and 'the fat of the earth', as Ibn Ezra reads it. The English repeats 'of' for both.",
+    "מִשְׁמַנֵּי is a construct plural, 'fatnesses'. The English 'fat' follows the lexicon's 'fat, fertile'.",
+    "The line is poetic parallelism: dew and fat (heaven and earth), then grain and new wine."
+   ],
+   "note": "The blessing has no explicit subject but God. 'Fat' is the lexicon's 'fat, fertile' (שָׁמָן). Ibn Ezra's remark that the blessing was not given to Esau as a divine gift is an explanation and is in the commentary.",
+   "commentary": [
+    {
+     "anchor": "ibn-ezra:27:28:1",
+     "relation": "follows",
+     "summary": "Ibn Ezra: the mem of מִטַּל draws itself and the following noun with it, so it governs 'the fat of the earth' too. The English repeats 'of' for both nouns. His remark on Esau is an explanation and is not in the English."
+    },
+    {
+     "anchor": "rashi:27:28:3",
+     "relation": "declines",
+     "summary": "Rashi reads הָאֱלֹהִים as din, judgment: God gives if the one blessed deserves it. This is a midrashic reading, not the plain sense; the English keeps 'God'. It is recorded in readings."
+    }
+   ],
+   "apparatus": [],
+   "readings": [
+    {
+     "tokens": [
+      "27:28.3"
+     ],
+     "english": "the judgment",
+     "source": "rashi:27:28:3",
+     "note": "Rashi: the name read as din, judgment (sense 1.a, 'judges'). A midrashic reading, not taken.",
+     "senses": [
+      {
+       "id": "27:28.3",
+       "sense": "1.a"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "27:29",
+   "english": "Let peoples serve you, and let nations bow down to you. Be lord over your brothers, and let your mother's sons bow down to you. Whoever curses you is cursed, and whoever blesses you is blessed.\"",
+   "literal": "serve-you peoples and-bow-down to-you to-nations be lord to-brothers-your and-bow-down to-you sons-of mother-your cursers-of-you cursed and-blessers-of-you blessed",
+   "tokens": [
+    {
+     "id": "27:29.1",
+     "gloss": "serve you",
+     "sense": "Qal 4",
+     "note": "jussive, 3mp, with the suffix 2ms"
+    },
+    {
+     "id": "27:29.2",
+     "gloss": "peoples",
+     "sense": "1"
+    },
+    {
+     "id": "27:29.3",
+     "gloss": "and bow down",
+     "sense": "Hithpa‛lēl 1",
+     "note": "hishtafel jussive; the ketiv lacks the final waw (see apparatus)"
+    },
+    {
+     "id": "27:29.4",
+     "gloss": "to you"
+    },
+    {
+     "id": "27:29.5",
+     "gloss": "nations"
+    },
+    {
+     "id": "27:29.6",
+     "gloss": "be"
+    },
+    {
+     "id": "27:29.7",
+     "gloss": "lord"
+    },
+    {
+     "id": "27:29.8",
+     "gloss": "over your brothers",
+     "sense": "1",
+     "note": "the preposition ל with גבר: rule over"
+    },
+    {
+     "id": "27:29.9",
+     "gloss": "and bow down",
+     "sense": "Hithpa‛lēl 1",
+     "note": "hishtafel jussive"
+    },
+    {
+     "id": "27:29.10",
+     "gloss": "to you"
+    },
+    {
+     "id": "27:29.11",
+     "gloss": "sons of",
+     "sense": "1"
+    },
+    {
+     "id": "27:29.12",
+     "gloss": "your mother",
+     "sense": "1"
+    },
+    {
+     "id": "27:29.13",
+     "gloss": "whoever curses you",
+     "sense": "Qal",
+     "note": "participle, plural construct with 2ms suffix, distributive (Ibn Ezra 27:29:3)"
+    },
+    {
+     "id": "27:29.14",
+     "gloss": "is cursed",
+     "sense": "Qal",
+     "note": "passive participle of Qal in the parse"
+    },
+    {
+     "id": "27:29.15",
+     "gloss": "and whoever blesses you",
+     "sense": "Pi 3",
+     "note": "participle, plural construct, distributive"
+    },
+    {
+     "id": "27:29.16",
+     "gloss": "is blessed",
+     "sense": "Qal 2",
+     "note": "passive participle of Qal"
+    }
+   ],
+   "phrases": [
+    {
+     "tokens": [
+      "27:29.1",
+      "27:29.2"
+     ],
+     "english": "Let peoples serve you",
+     "literal": "serve-you peoples"
+    },
+    {
+     "tokens": [
+      "27:29.3",
+      "27:29.4",
+      "27:29.5"
+     ],
+     "english": "and let nations bow down to you",
+     "literal": "and-bow-down to-you to-nations"
+    },
+    {
+     "tokens": [
+      "27:29.6",
+      "27:29.7",
+      "27:29.8"
+     ],
+     "english": "Be lord over your brothers",
+     "literal": "be lord to-brothers-your"
+    },
+    {
+     "tokens": [
+      "27:29.9",
+      "27:29.10",
+      "27:29.11",
+      "27:29.12"
+     ],
+     "english": "and let your mother's sons bow down to you",
+     "literal": "and-bow-down to-you sons-of mother-your"
+    },
+    {
+     "tokens": [
+      "27:29.13",
+      "27:29.14"
+     ],
+     "english": "Whoever curses you is cursed",
+     "literal": "cursers-of-you cursed"
+    },
+    {
+     "tokens": [
+      "27:29.15",
+      "27:29.16"
+     ],
+     "english": "and whoever blesses you is blessed",
+     "literal": "and-blessers-of-you blessed"
+    }
+   ],
+   "grammar": [
+    "Three jussives (serve, bow down, bow down) and one imperative, הֱוֵה, 'be lord'. The English 'let' renders the jussive.",
+    "The lines are parallel: 'peoples' and 'nations' (27:29.2, .5); 'your brothers' and 'your mother's sons' (.8, .11–.12); 'whoever curses' and 'whoever blesses' (.13–.16).",
+    "אֹרְרֶיךָ and מְבָרְכֶיךָ are plural construct participles with the 2ms suffix. Ibn Ezra reads each as distributive, 'whoever'. אָרוּר and בָּרוּךְ are predicates, 'is cursed', 'is blessed'.",
+    "The Hebrew names the verb's subject only in the parallel: 'peoples', 'nations', 'your mother's sons'. The English keeps these as the subjects of the jussives."
+   ],
+   "note": "The speech closes at the end of this verse. The distributive reading is the one the English takes, following Ibn Ezra; the collective reading is in readings. 'Brothers' is kept as the word, though Ibn Ezra narrows it to the sons of the concubines.",
+   "commentary": [
+    {
+     "anchor": "ibn-ezra:27:29:1",
+     "relation": "records",
+     "summary": "Ibn Ezra: 'your brothers' are the sons of the concubines. The English keeps 'brothers', which the text does not restrict. The narrower reading is recorded in readings."
+    },
+    {
+     "anchor": "ibn-ezra:27:29:2",
+     "relation": "records",
+     "summary": "Ibn Ezra: 'your mother's sons' are Esau and his sons. The English keeps the phrase 'your mother's sons', which covers that reading; it is recorded in readings."
+    },
+    {
+     "anchor": "ibn-ezra:27:29:3",
+     "relation": "follows",
+     "summary": "Ibn Ezra: each participle is distributive, 'every one who curses you' and 'every one who blesses you'. The English takes that reading: 'Whoever curses you is cursed'."
+    }
+   ],
+   "apparatus": [
+    "27.3 ketiv וישתחו has one waw; the qere וְיִשְׁתַּחֲווּ is read here. The English is the same either way.",
+    "27.9 vowels: WLC reads וְיִשְׁתַּחֲוּ֥וּ; the base text is וְיִשְׁתַּחֲו֥וּ. The English is the same.",
+    "27.15 vowels: WLC reads וּֽמְבָרֲכֶ֖יךָ; the base text is וּֽמְבָרְכֶ֖יךָ. The English is the same."
+   ],
+   "readings": [
+    {
+     "tokens": [
+      "27:29.7",
+      "27:29.8"
+     ],
+     "english": "lord over the sons of your concubines",
+     "source": "ibn-ezra:27:29:1",
+     "note": "Ibn Ezra: 'your brothers' are the sons of the concubines. Not taken: the word is wider than that."
+    },
+    {
+     "tokens": [
+      "27:29.11",
+      "27:29.12"
+     ],
+     "english": "Esau and his sons",
+     "source": "ibn-ezra:27:29:2",
+     "note": "Ibn Ezra: 'your mother's sons' are Esau and his sons. The English keeps the wider phrase."
+    },
+    {
+     "tokens": [
+      "27:29.13",
+      "27:29.14",
+      "27:29.15",
+      "27:29.16"
+     ],
+     "english": "those who curse you are cursed, and those who bless you are blessed",
+     "source": "collective reading",
+     "note": "The participles read as a collective: the enemies and the friends as bodies. Not taken; the English takes Ibn Ezra's distributive reading."
+    }
+   ]
+  }
+ ]
+}
