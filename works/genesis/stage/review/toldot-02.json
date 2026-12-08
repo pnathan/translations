@@ -1,0 +1,412 @@
+{
+ "unit": "toldot-02",
+ "model": "sonnet",
+ "summary": "A sound unit, close to the Hebrew, with the verbless clause of 25:28 and 'faint' of 25:29 fairly ruled against Ibn Ezra and his readings recorded. Faults: 25:32 renders the enclitic זֶה as 'this' and has an unidiomatic question; the 25:32 grammar note calls Esau's speech the first, though 25:30 is his; the 25:30 and 25:32 context notes state a dispute as fact or misattribute it; Rashi's and Ibn Ezra's summaries at 25:28, 25:31 and 25:34 are inexact; readings were missing for the tent-dweller (Ibn Ezra), the Esau's-mouth midrash, the gulping verb and כַּיּוֹם.",
+ "patches": [
+  {
+   "ref": "25:27",
+   "path": "commentary:ibn-ezra:25:27:1.summary",
+   "value": "Ibn Ezra reads 'knowing the hunt' as always full of deceits, since most beasts are caught by guile; Jacob is the reverse of Esau, a blameless man, though Esau too is a man of the field. He adds that 'dwelling in tents' may mean what 'dwelling in tents and having livestock' means in 4:20, a herdsman's life. The English keeps the sense of the verb, 'skilled in hunting'; both readings are recorded in readings.",
+   "severity": "error",
+   "reason": "The summary leaves out the second half of the comment (the tent-dweller as herdsman, 4:20), which is a reading of the words."
+  },
+  {
+   "ref": "25:27",
+   "path": "commentary:rashi:25:27:3.summary",
+   "value": "Rashi reads 'a man of the field' plainly: an idle man who hunts beasts and birds with his bow. The English keeps the words 'a man of the field'.",
+   "severity": "style",
+   "reason": "Rashi's בָּטֵל is 'idle', not 'at leisure'."
+  },
+  {
+   "ref": "25:27",
+   "path": "readings",
+   "value": [
+    {
+     "tokens": [
+      "25:27.6",
+      "25:27.7"
+     ],
+     "english": "always full of deceit in hunting",
+     "source": "ibn-ezra:25:27:1",
+     "note": "Ibn Ezra: knowing the hunt means always full of deceits, since most beasts are caught by deceit."
+    },
+    {
+     "tokens": [
+      "25:27.13",
+      "25:27.14"
+     ],
+     "english": "a herdsman living in tents with his livestock",
+     "source": "ibn-ezra:25:27:1",
+     "note": "Ibn Ezra: it may mean the same as 'dwelling in tents and having livestock' (4:20)."
+    },
+    {
+     "tokens": [
+      "25:27.8",
+      "25:27.9"
+     ],
+     "english": "a man who works the land, a farmer",
+     "source": "sforno:25:27:1",
+     "note": "Sforno: knowing the work of the soil; Rashi, by contrast, takes it of the hunter."
+    }
+   ],
+   "severity": "error",
+   "reason": "Ibn Ezra's second reading (the herdsman) and Sforno's reading of 'man of the field' are recorded in the commentary and missing from readings."
+  },
+  {
+   "ref": "25:28",
+   "path": "token:25:28.5.sense",
+   "value": "3",
+   "severity": "style",
+   "reason": "BDB כִּי sense 3, 'because, since', is the sense used; the field was left empty."
+  },
+  {
+   "ref": "25:28",
+   "path": "commentary:ibn-ezra:25:28:1.summary",
+   "value": "Ibn Ezra supplies a verb, 'brings' (מביא ציד בפיו): Esau brings game into his, Isaac's, mouth (so Ramban reports him). The Hebrew has no verb here; the English keeps the verbless clause, and his reading is recorded in readings.",
+   "severity": "style",
+   "reason": "Makes plain whose mouth the supplied verb refers to."
+  },
+  {
+   "ref": "25:28",
+   "path": "commentary:rashi:25:28:1.summary",
+   "value": "Rashi gives the Targum's reading, the game in Isaac's mouth. His midrash takes the mouth as Esau's: Esau hunted his father and deceived him with his words. The English keeps 'his'; both referents are recorded in readings.",
+   "severity": "error",
+   "reason": "Rashi does not set the midrash aside; he gives both, 'as its Targum' and 'its midrash'."
+  },
+  {
+   "ref": "25:28",
+   "path": "note",
+   "value": "The English 'his mouth' keeps the ambiguity of the Hebrew suffix. The readings give Ibn Ezra's supplied verb, the Targum's and Rashi's reading (Isaac's mouth, eating), Rashi's midrash (Esau's mouth) and Ramban's figure.",
+   "severity": "style",
+   "reason": "The note named only some of the readings."
+  },
+  {
+   "ref": "25:28",
+   "path": "readings",
+   "value": [
+    {
+     "tokens": [
+      "25:28.5",
+      "25:28.6",
+      "25:28.7"
+     ],
+     "english": "because he brings game into his (Isaac's) mouth",
+     "source": "ibn-ezra:25:28:1",
+     "note": "Ibn Ezra supplies the verb 'brings' (מביא); Ramban reports him, with Radak, as 'gives or brings game into Isaac's mouth'."
+    },
+    {
+     "tokens": [
+      "25:28.5",
+      "25:28.6",
+      "25:28.7"
+     ],
+     "english": "because game was in Isaac's mouth",
+     "source": "rashi:25:28:1",
+     "note": "Rashi, as his Targum: the game was in Isaac's mouth."
+    },
+    {
+     "tokens": [
+      "25:28.5",
+      "25:28.6",
+      "25:28.7"
+     ],
+     "english": "because Isaac ate of his game",
+     "source": "onkelos:25:28:1",
+     "note": "Targum Onkelos renders the phrase as eating: he ate of his, Esau's, hunting."
+    },
+    {
+     "tokens": [
+      "25:28.5",
+      "25:28.6",
+      "25:28.7"
+     ],
+     "english": "because the hunt was in Esau's mouth, he trapped his father with words",
+     "source": "rashi:25:28:1",
+     "note": "Rashi's midrash takes the suffix as Esau's."
+    },
+    {
+     "tokens": [
+      "25:28.5",
+      "25:28.6",
+      "25:28.7"
+     ],
+     "english": "because Esau was game in his father's mouth, always there",
+     "source": "ramban:25:28:1",
+     "note": "Ramban prefers a figure of speech: the man is called by his constant deed, like 'I am prayer' (Psalm 109:4)."
+    }
+   ],
+   "severity": "error",
+   "reason": "Rashi's midrash reading (the suffix as Esau's) and Ramban's figure are missing; Ibn Ezra's reading as worded ('brought game in his mouth') suggests Esau carrying game in his own mouth, which is not his meaning."
+  },
+  {
+   "ref": "25:29",
+   "path": "readings",
+   "value": [
+    {
+     "tokens": [
+      "25:29.8",
+      "25:29.9"
+     ],
+     "english": "and he was hungry and thirsty",
+     "source": "ibn-ezra:25:29:1",
+     "note": "Ibn Ezra: עָיֵף here is 'hungry and thirsty', as in 'a weary land' (Isaiah 32:2)."
+    }
+   ],
+   "severity": "style",
+   "reason": "Ibn Ezra gives a sense for the adjective: his words are 'hungry and thirsty', not a cause added to 'faint'."
+  },
+  {
+   "ref": "25:30",
+   "path": "readings",
+   "value": [
+    {
+     "tokens": [
+      "25:30.5"
+     ],
+     "english": "let me gulp down",
+     "source": "rashi:25:30:1",
+     "note": "Rashi: 'let me open my mouth and you pour much into it', as one crams a camel; BDB gives 'swallow greedily'. Ibn Ezra takes only the sense 'feed me'."
+    },
+    {
+     "tokens": [
+      "25:30.7",
+      "25:30.8",
+      "25:30.9",
+      "25:30.10"
+     ],
+     "english": "from these red lentils",
+     "source": "rashi:25:30:2",
+     "note": "Rashi takes the repeated red as describing the lentils: red lentils."
+    },
+    {
+     "tokens": [
+      "25:30.7",
+      "25:30.8",
+      "25:30.9",
+      "25:30.10"
+     ],
+     "english": "from this red stuff, the red lentils, peeled",
+     "source": "radak:25:30:2",
+     "note": "Radak: the peeled lentils are red, and the word is doubled for his craving."
+    }
+   ],
+   "severity": "error",
+   "reason": "The word-sense reading of הַלְעִיטֵנִי that Rashi and BDB give is missing, and Radak's reading of the doubled word."
+  },
+  {
+   "ref": "25:30",
+   "path": "context",
+   "value": [
+    "Lentils were a common food in the ancient Near East. The text does not say what made the stew red: Rashi and Radak take it from the red lentils, and Ramban allows that other red ingredients coloured it. The narrator links the name Edom to אָדֹם, 'red', by wordplay."
+   ],
+   "severity": "error",
+   "reason": "The note asserted as fact that the stew's colour is the lentils' colour; Ramban disputes it and nothing fetched settles it."
+  },
+  {
+   "ref": "25:31",
+   "path": "commentary:ibn-ezra:25:31:1.summary",
+   "value": "Ibn Ezra reads the imperative with hireq, like 'send the boy' (43:8) and 'lie with me' (39:7), which the English adopts as 'Sell'. He says the birthright takes a double share of the father's property, and adds that some say the firstborn always has precedence over the younger, to be stood for and served as a son serves a father; that account goes in the notes, not the English.",
+   "severity": "error",
+   "reason": "Precedence is 'some say' (וי\"א), not Ibn Ezra's own statement; the second example is missing."
+  },
+  {
+   "ref": "25:31",
+   "path": "readings",
+   "value": [
+    {
+     "tokens": [
+      "25:31.4"
+     ],
+     "english": "as clear as the day, outright",
+     "source": "rashi:25:31:1",
+     "note": "Rashi, as the Targum: 'as the day that is clear', so sell a clear sale. Radak: the kaf of truth, a complete sale."
+    },
+    {
+     "tokens": [
+      "25:31.4"
+     ],
+     "english": "for whatever day it falls to you",
+     "source": "onkelos:25:31:1",
+     "note": "Ramban's reading of the Targum: since the sale takes effect after their father's death, sell the birthright for the day it comes."
+    }
+   ],
+   "severity": "error",
+   "reason": "Rashi's and the Targum's readings of כַּיּוֹם are recorded in the commentary and missing from readings."
+  },
+  {
+   "ref": "25:32",
+   "path": "english",
+   "value": "Esau said, \"Look, I am going to die; what use is a birthright to me?\"",
+   "severity": "error",
+   "reason": "זֶּה in וְלָמָּה־זֶּה is the enclitic of an interrogative (BDB זֶה 4), 'why then', not 'this'; 'why then is this birthright to me' is not English and adds a demonstrative the Hebrew lacks."
+  },
+  {
+   "ref": "25:32",
+   "path": "token:25:32.7.sense",
+   "value": "4",
+   "severity": "error",
+   "reason": "לָמָּה is מָה with a preposition (BDB מָה 4), not the adverbial use."
+  },
+  {
+   "ref": "25:32",
+   "path": "token:25:32.7.gloss",
+   "value": "why",
+   "severity": "style",
+   "reason": "The 'then' belongs to the following זֶה."
+  },
+  {
+   "ref": "25:32",
+   "path": "token:25:32.8.gloss",
+   "value": "then",
+   "severity": "error",
+   "reason": "זֶה here is enclitic; it is not a demonstrative."
+  },
+  {
+   "ref": "25:32",
+   "path": "token:25:32.8.sense",
+   "value": "4",
+   "severity": "error",
+   "reason": "BDB זֶה 4, attached to an interrogative to give force."
+  },
+  {
+   "ref": "25:32",
+   "path": "token:25:32.8.note",
+   "value": "enclitic זֶה after an interrogative: 'why then', 'what on earth'. Onkelos renders it 'this' (דְּנָן).",
+   "severity": "error",
+   "reason": "The old sense and gloss took it as a demonstrative."
+  },
+  {
+   "ref": "25:32",
+   "path": "phrases",
+   "value": [
+    {
+     "tokens": [
+      "25:32.1",
+      "25:32.2"
+     ],
+     "english": "Esau said",
+     "literal": "and-said Esau"
+    },
+    {
+     "tokens": [
+      "25:32.3",
+      "25:32.4",
+      "25:32.5",
+      "25:32.6"
+     ],
+     "english": "Look, I am going to die",
+     "literal": "look I going to-die"
+    },
+    {
+     "tokens": [
+      "25:32.7",
+      "25:32.8",
+      "25:32.9",
+      "25:32.10"
+     ],
+     "english": "what use is a birthright to me",
+     "literal": "and-why this to-me birthright"
+    }
+   ],
+   "severity": "error",
+   "reason": "The English of the last phrase changed."
+  },
+  {
+   "ref": "25:32",
+   "path": "grammar",
+   "value": [
+    "The participle הוֹלֵךְ with the infinitive לָמוּת is a near future: 'going to die'.",
+    "The question וְלָמָּה־זֶּה לִי בְּכֹרָה has no verb; 'is' is the copula.",
+    "The etnaḥta on לָמוּת (25:32.6) divides the speech in two halves: the danger, then the question.",
+    "This is Esau's second speech in the unit (the first is 25:30); Jacob's speech follows in 25:33."
+   ],
+   "severity": "error",
+   "reason": "Esau already speaks in 25:30; 'first of the unit's speeches' was false."
+  },
+  {
+   "ref": "25:32",
+   "path": "context",
+   "value": [
+    "The birthright (בְּכֹרָה) is the firstborn's standing and share. The text does not say here what it carried. Ibn Ezra gives a double share of the father's property and, as some say, precedence over the younger. Ramban doubts that the double share of the later law (Deuteronomy 21:17) applied at this time and takes the birthright as rank and the first blessing. How far the later law reflects the custom of the patriarchal period is disputed."
+   ],
+   "severity": "error",
+   "reason": "Ibn Ezra gives precedence only as 'some say'; the dispute with Ramban over the double share is not named."
+  },
+  {
+   "ref": "25:33",
+   "path": "readings",
+   "value": [
+    {
+     "tokens": [
+      "25:33.5"
+     ],
+     "english": "as of the day it comes",
+     "source": "onkelos:25:33:1",
+     "note": "The Targum as Ramban reads it: swear to me for the day the birthright falls to you; see 25:31."
+    }
+   ],
+   "severity": "question",
+   "reason": "כַּיּוֹם is read as in 25:31; the Targum's reading belongs here too."
+  },
+  {
+   "ref": "25:33",
+   "path": "grammar",
+   "value": [
+    "Jacob's speech is an imperative in the nifal, 'swear'; the narrative answers with the nifal wayyiqtol, 'he swore'.",
+    "The wayyiqtols give the oath, then the sale, in the order told; Ramban notes that the sale may have been agreed first and the oath confirmed it, as if the text said 'he sold and swore'.",
+    "The price is not stated in the Hebrew, so the English states none."
+   ],
+   "severity": "style",
+   "reason": "The note stated the order as fact; Ramban allows the other order."
+  },
+  {
+   "ref": "25:34",
+   "path": "commentary:ibn-ezra:25:34:1.summary",
+   "value": "Ibn Ezra says Esau despised the birthright because he saw that his father had no wealth; he argues against those who think Abraham left Isaac much: Isaac loved Esau for the game he needed, and a man with plenty of bread would not sell a birthright for stew. The English states what Esau did; the motive goes in the notes.",
+   "severity": "error",
+   "reason": "Isaac's love for Esau is Ibn Ezra's evidence, not part of Esau's reason; the argument was missing."
+  }
+ ],
+ "verdicts": [
+  {
+   "anchor": "ibn-ezra:25:27:1",
+   "verdict": "consistent",
+   "comment": "'Skilled in hunting' agrees with his sense of the verb; the deceit is his gloss on the character, and the tent-dweller reading is now recorded."
+  },
+  {
+   "anchor": "ibn-ezra:25:28:1",
+   "verdict": "consistent",
+   "comment": "A fair ruling. His verb is an ellipsis the Hebrew does not state; the English keeps the verbless clause, which the decisions require, and does not exclude his sense (game for Isaac's mouth). His reading is recorded."
+  },
+  {
+   "anchor": "ibn-ezra:25:29:1",
+   "verdict": "consistent",
+   "comment": "'Faint' is the sense of the adjective; hunger and thirst, his gloss, is clear from 25:30 and is recorded."
+  },
+  {
+   "anchor": "ibn-ezra:25:30:1",
+   "verdict": "consistent",
+   "comment": "'Feed me' adopts his sense."
+  },
+  {
+   "anchor": "ibn-ezra:25:30:2",
+   "verdict": "not-applicable",
+   "comment": "The comment is on נָזִיד and the root of וַיָּזֶד, words of 25:29 and 25:34; 'boiled a stew' there is consistent with it."
+  },
+  {
+   "anchor": "ibn-ezra:25:31:1",
+   "verdict": "consistent",
+   "comment": "'Sell' follows his reading of the form."
+  },
+  {
+   "anchor": "ibn-ezra:25:32:1",
+   "verdict": "consistent",
+   "comment": "'Going to die' is the literal sense; his daily-danger reading is recorded."
+  },
+  {
+   "anchor": "ibn-ezra:25:34:1",
+   "verdict": "consistent",
+   "comment": "The English states the deed and gives no motive; his motive is in the notes."
+  }
+ ]
+}
