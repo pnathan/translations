@@ -1,0 +1,1034 @@
+{
+  "unit": "toldot-07",
+  "model": "haiku",
+  "segments": [
+    {
+      "ref": "26:33",
+      "english": "He called it Shibah; therefore the name of the city is Beersheba to this day.",
+      "literal": "and-called her seven; upon-so name the-city Beer Sheba until the-day this",
+      "tokens": [
+        {
+          "id": "26:33.1",
+          "gloss": "he called",
+          "sense": "Qal 6",
+          "note": "wayyiqtol, the sequential past; the verb 'call' in the sense 'name'."
+        },
+        {
+          "id": "26:33.2",
+          "gloss": "it",
+          "note": "feminine suffix; the antecedent is the place (the well)."
+        },
+        {
+          "id": "26:33.3",
+          "gloss": "Shibah",
+          "note": "The pack gives the lemma as the name Shebah and the morphology as the cardinal 'seven'. The word is both the name and 'seven'; Radak and Sforno read it both ways."
+        },
+        {
+          "id": "26:33.4",
+          "gloss": "on account of"
+        },
+        {
+          "id": "26:33.5",
+          "gloss": "so",
+          "note": "idiom: 'upon this' = 'therefore'."
+        },
+        {
+          "id": "26:33.6",
+          "gloss": "name",
+          "sense": "1"
+        },
+        {
+          "id": "26:33.7",
+          "gloss": "the city",
+          "sense": "1"
+        },
+        {
+          "id": "26:33.8",
+          "gloss": "Beer",
+          "note": "First word of the name Beersheba; tokens 8 and 9 form one name."
+        },
+        {
+          "id": "26:33.9",
+          "gloss": "Sheba",
+          "note": "Second word of the name; the pack lemma covers both words."
+        },
+        {
+          "id": "26:33.10",
+          "gloss": "to",
+          "sense": "I.2",
+          "note": "Of time: 'until this day'."
+        },
+        {
+          "id": "26:33.11",
+          "gloss": "the day",
+          "sense": "1"
+        },
+        {
+          "id": "26:33.12",
+          "gloss": "this",
+          "sense": "2",
+          "note": "In apposition to the noun, after it."
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "26:33.1",
+            "26:33.2",
+            "26:33.3"
+          ],
+          "english": "He called it Shibah",
+          "literal": "and-called her seven"
+        },
+        {
+          "tokens": [
+            "26:33.4",
+            "26:33.5"
+          ],
+          "english": "therefore",
+          "literal": "upon-so"
+        },
+        {
+          "tokens": [
+            "26:33.6",
+            "26:33.7",
+            "26:33.8",
+            "26:33.9"
+          ],
+          "english": "the name of the city is Beersheba",
+          "literal": "name the-city Beer Sheba",
+          "note": "The copula 'is' is English grammar; the name is the pack's proper name."
+        },
+        {
+          "tokens": [
+            "26:33.10",
+            "26:33.11",
+            "26:33.12"
+          ],
+          "english": "to this day",
+          "literal": "until the-day this"
+        }
+      ],
+      "grammar": [
+        "וַיִּקְרָא is a wayyiqtol, the sequential past of the narrative; it carries the story forward from the clause before.",
+        "No subject is named in the Hebrew; English 'he' supplies the third person singular of the verb.",
+        "עַל־כֵּן is a fixed phrase for 'therefore'; שֵׁם־הָעִיר is a construct chain: 'the name of the city'.",
+        "The place-name is two words, בְּאֵר שֶׁבַע, which the pack gives as one name; the English keeps it as one."
+      ],
+      "note": "The English keeps the place-name Shibah for the naming and Beersheba for the city. The explanations of the name (the oath, the number seven, the two reasons Ibn Ezra gives) are not in the English line; they are in the commentary and the notes.",
+      "commentary": [
+        {
+          "anchor": "ibn-ezra:26:33:1",
+          "relation": "records",
+          "summary": "Ibn Ezra: the name is given for two reasons (the oath and the seven), or else the place is another city (נִקְרָא כֵּן עַל שְׁתֵּי דְבָרִים אוֹ הִיא עִיר אַחֶרֶת). The English gives the name without a reason and does not take the other-city reading."
+        }
+      ],
+      "apparatus": [],
+      "context": [
+        "Beersheba is a well and a town in the south of the land; the name is explained by the commentators as an oath, the number seven, or both (Radak, Sforno)."
+      ],
+      "readings": []
+    },
+    {
+      "ref": "26:34",
+      "english": "When Esau was forty years old, he took a wife, Judith daughter of Beeri the Hittite, and Basemath daughter of Elon the Hittite.",
+      "literal": "and-it-came-to-pass Esau son-of forty year and-took woman Judith daughter-of Beeri the-Hittite and-(obj) Basemath daughter-of Elon the-Hittite",
+      "tokens": [
+        {
+          "id": "26:34.1",
+          "gloss": "and it came to pass",
+          "sense": "Qal I.2.a.(1)",
+          "note": "The idiom wayehi introduces a time clause: 'when'."
+        },
+        {
+          "id": "26:34.2",
+          "gloss": "Esau"
+        },
+        {
+          "id": "26:34.3",
+          "gloss": "aged",
+          "sense": "9",
+          "note": "'son of forty years' is the construct idiom for an age: 'forty years old'."
+        },
+        {
+          "id": "26:34.4",
+          "gloss": "forty"
+        },
+        {
+          "id": "26:34.5",
+          "gloss": "years"
+        },
+        {
+          "id": "26:34.6",
+          "gloss": "and he took",
+          "sense": "Qal 4"
+        },
+        {
+          "id": "26:34.7",
+          "gloss": "a wife",
+          "sense": "2"
+        },
+        {
+          "id": "26:34.8",
+          "gloss": "(object marker)",
+          "note": "The object marker precedes the name; it has no English."
+        },
+        {
+          "id": "26:34.9",
+          "gloss": "Judith"
+        },
+        {
+          "id": "26:34.10",
+          "gloss": "daughter",
+          "sense": "1"
+        },
+        {
+          "id": "26:34.11",
+          "gloss": "Beeri",
+          "sense": "1",
+          "note": "A Hittite, Esau's father-in-law; the entry's second sense is another man."
+        },
+        {
+          "id": "26:34.12",
+          "gloss": "the Hittite"
+        },
+        {
+          "id": "26:34.13",
+          "gloss": "and",
+          "note": "The conjunction joins the second wife; the object marker has no English."
+        },
+        {
+          "id": "26:34.14",
+          "gloss": "Basemath",
+          "sense": "1"
+        },
+        {
+          "id": "26:34.15",
+          "gloss": "daughter",
+          "sense": "1"
+        },
+        {
+          "id": "26:34.16",
+          "gloss": "Elon",
+          "sense": "2",
+          "note": "A Hittite, Basemath's father."
+        },
+        {
+          "id": "26:34.17",
+          "gloss": "the Hittite"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "26:34.1",
+            "26:34.2",
+            "26:34.3",
+            "26:34.4",
+            "26:34.5"
+          ],
+          "english": "When Esau was forty years old",
+          "literal": "it-came-to-pass Esau son-of forty year"
+        },
+        {
+          "tokens": [
+            "26:34.6",
+            "26:34.7",
+            "26:34.8",
+            "26:34.9",
+            "26:34.10",
+            "26:34.11",
+            "26:34.12"
+          ],
+          "english": "he took a wife, Judith daughter of Beeri the Hittite",
+          "literal": "and-took woman (obj) Judith daughter-of Beeri the-Hittite"
+        },
+        {
+          "tokens": [
+            "26:34.13",
+            "26:34.14",
+            "26:34.15",
+            "26:34.16",
+            "26:34.17"
+          ],
+          "english": "and Basemath daughter of Elon the Hittite",
+          "literal": "and-(obj) Basemath daughter-of Elon the-Hittite"
+        }
+      ],
+      "grammar": [
+        "וַיְהִי with a time clause: 'it came to pass' is rendered 'when Esau was forty years old'.",
+        "The verb וַיִּקַּח has one singular object, אִשָּׁה, 'a wife'; the two names that follow are given in apposition, each with its father.",
+        "The object marker אֶת comes before each name; the second name is joined by the conjunction and the marker together (וְאֶת).",
+        "חִתִּי (Hittite) is a gentilic; the article on it is the Hebrew definite article."
+      ],
+      "note": "Judith and Basemath are both called daughters of Hittites. Ibn Ezra takes Judith as a name and adds that Esau had no child by her; that statement is an account of events and is not in the English. He also identifies Basemath with Adah; the English keeps the name the verse gives.",
+      "commentary": [
+        {
+          "anchor": "ibn-ezra:26:34:1",
+          "relation": "follows",
+          "summary": "Ibn Ezra takes יְהוּדִית as a proper name (שֵׁם). The English gives the name; his remark that Esau had no child by her is an account of events and is not in the English."
+        },
+        {
+          "anchor": "ibn-ezra:26:34:2",
+          "relation": "records",
+          "summary": "Ibn Ezra identifies Basemath with Adah, and says she has two names, as many women do in Scripture (היא עָדָה וְיֵשׁ לָהּ שְׁנֵי שֵׁמוֹת). The English keeps the name the verse gives; the identification is recorded here and not taken."
+        }
+      ],
+      "apparatus": [],
+      "context": [
+        "The gentilic חִתִּי (Hittite) names a people of the land. Whether these Hittites are the people of the Anatolian kingdom is disputed; the English keeps the word and takes no position."
+      ],
+      "readings": []
+    },
+    {
+      "ref": "26:35",
+      "english": "They were a bitterness of spirit to Isaac and to Rebekah.",
+      "literal": "and-they-became bitterness-of spirit to-Isaac and-to-Rebekah",
+      "tokens": [
+        {
+          "id": "26:35.1",
+          "gloss": "and they became",
+          "sense": "Qal II.2.a",
+          "note": "The feminine plural agrees with the two wives, who are the subject."
+        },
+        {
+          "id": "26:35.2",
+          "gloss": "bitterness",
+          "note": "The pack's lemma is the noun מֹרָה 'bitterness of spirit'; in the construct with 'spirit'."
+        },
+        {
+          "id": "26:35.3",
+          "gloss": "of spirit",
+          "sense": "3"
+        },
+        {
+          "id": "26:35.4",
+          "gloss": "to Isaac"
+        },
+        {
+          "id": "26:35.5",
+          "gloss": "and to Rebekah"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "26:35.1",
+            "26:35.2",
+            "26:35.3"
+          ],
+          "english": "They were a bitterness of spirit",
+          "literal": "and-they-became bitterness-of spirit"
+        },
+        {
+          "tokens": [
+            "26:35.4",
+            "26:35.5"
+          ],
+          "english": "to Isaac and to Rebekah",
+          "literal": "to-Isaac and-to-Rebekah"
+        }
+      ],
+      "grammar": [
+        "וַתִּהְיֶינָה is a feminine plural wayyiqtol: its subject is the two wives named in the verse before.",
+        "מֹרַת רוּחַ is a construct phrase: 'bitterness of spirit'.",
+        "The paragraph mark (ס) after the verse closes the section that opens with 26:33."
+      ],
+      "note": "The English takes מֹרָה as bitterness, the reading of Ibn Ezra; the reading 'stubborn' is kept in readings. Ibn Ezra's view of the purpose of the passage is not the plain sense.",
+      "commentary": [
+        {
+          "anchor": "ibn-ezra:26:35:1",
+          "relation": "follows",
+          "summary": "Ibn Ezra takes מֹרַת from the sense of bitterness, like wormwood, not from 'stubborn and rebellious'; he records that other sense. His reason for the passage (that Israel should beware of Canaanite women) is not the plain sense."
+        }
+      ],
+      "apparatus": [],
+      "context": [],
+      "readings": [
+        {
+          "tokens": [
+            "26:35.2",
+            "26:35.3"
+          ],
+          "english": "a stubbornness of spirit",
+          "source": "ibn-ezra:26:35:1",
+          "note": "The word read as 'stubborn and rebellious', the sense of the root in the phrase for a stubborn son; Ibn Ezra records it and does not take it."
+        }
+      ]
+    },
+    {
+      "ref": "27:1",
+      "english": "When Isaac was old and his eyes grew dim so that he could not see, he called Esau his elder son and said to him, \"My son.\" He said to him, \"Here I am.\"",
+      "literal": "and-it-came-to-pass when Isaac old and-grew-dim his-eyes from-seeing and-called (obj) Esau his-son the-great and-said to-him my-son and-said to-him here-I",
+      "tokens": [
+        {
+          "id": "27:1.1",
+          "gloss": "it came to pass",
+          "sense": "Qal I.2.a.(1)",
+          "note": "The idiom wayehi with ki: 'when'."
+        },
+        {
+          "id": "27:1.2",
+          "gloss": "when",
+          "sense": "2.a"
+        },
+        {
+          "id": "27:1.3",
+          "gloss": "was old",
+          "sense": "Qal"
+        },
+        {
+          "id": "27:1.4",
+          "gloss": "Isaac"
+        },
+        {
+          "id": "27:1.5",
+          "gloss": "and grew dim",
+          "sense": "Qal",
+          "note": "The feminine plural agrees with 'eyes'."
+        },
+        {
+          "id": "27:1.6",
+          "gloss": "his eyes",
+          "sense": "1"
+        },
+        {
+          "id": "27:1.7",
+          "gloss": "from seeing",
+          "sense": "Qal 1.a",
+          "note": "The infinitive construct after מ: 'dim from seeing'."
+        },
+        {
+          "id": "27:1.8",
+          "gloss": "and he called",
+          "sense": "Qal 5"
+        },
+        {
+          "id": "27:1.9",
+          "gloss": "(object marker)"
+        },
+        {
+          "id": "27:1.10",
+          "gloss": "Esau"
+        },
+        {
+          "id": "27:1.11",
+          "gloss": "his son",
+          "sense": "1"
+        },
+        {
+          "id": "27:1.12",
+          "gloss": "elder",
+          "sense": "5",
+          "note": "Great in age: the elder son."
+        },
+        {
+          "id": "27:1.13",
+          "gloss": "and he said",
+          "sense": "Qal 1",
+          "note": "Opens Isaac's words."
+        },
+        {
+          "id": "27:1.14",
+          "gloss": "to him",
+          "sense": "1"
+        },
+        {
+          "id": "27:1.15",
+          "gloss": "my son",
+          "sense": "1",
+          "note": "Vocative: Isaac's words."
+        },
+        {
+          "id": "27:1.16",
+          "gloss": "and he said",
+          "sense": "Qal 1",
+          "note": "Esau's reply, a separate speech."
+        },
+        {
+          "id": "27:1.17",
+          "gloss": "to him",
+          "sense": "1"
+        },
+        {
+          "id": "27:1.18",
+          "gloss": "here I am"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "27:1.1",
+            "27:1.2",
+            "27:1.3",
+            "27:1.4"
+          ],
+          "english": "When Isaac was old",
+          "literal": "it-came-to-pass when old Isaac"
+        },
+        {
+          "tokens": [
+            "27:1.5",
+            "27:1.6",
+            "27:1.7"
+          ],
+          "english": "and his eyes grew dim so that he could not see",
+          "literal": "and-grew-dim his-eyes from-seeing"
+        },
+        {
+          "tokens": [
+            "27:1.8",
+            "27:1.9",
+            "27:1.10",
+            "27:1.11",
+            "27:1.12"
+          ],
+          "english": "he called Esau his elder son",
+          "literal": "and-called (obj) Esau his-son the-great"
+        },
+        {
+          "tokens": [
+            "27:1.13",
+            "27:1.14"
+          ],
+          "english": "and said to him",
+          "literal": "and-said to-him"
+        },
+        {
+          "tokens": [
+            "27:1.15"
+          ],
+          "english": "My son",
+          "literal": "my-son"
+        },
+        {
+          "tokens": [
+            "27:1.16",
+            "27:1.17"
+          ],
+          "english": "He said to him",
+          "literal": "and-said to-him"
+        },
+        {
+          "tokens": [
+            "27:1.18"
+          ],
+          "english": "Here I am",
+          "literal": "here-I"
+        }
+      ],
+      "grammar": [
+        "The clause 'when Isaac was old' is a wayehi time clause; 'was old' is the perfect of the verb 'be old'.",
+        "הַגָּדוֹל, 'the great', means elder in age here (sense 5), so 'elder son' is the English.",
+        "The verb 'said' introduces Isaac's words ('My son'). Esau's reply is a second speech and is closed before Isaac speaks again in 27:2.",
+        "מֵרְאֹת is the infinitive construct with מִן: 'from seeing', rendered 'so that he could not see'."
+      ],
+      "note": "The English gives Esau's reply as a separate speech, so the quotation marks close at 'My son'. The reasons for the dimness of Isaac's eyes (Rashi's tears of the angels, Radak's suffering of the righteous) are commentary and are not in the English.",
+      "commentary": [],
+      "apparatus": [],
+      "context": [],
+      "readings": []
+    },
+    {
+      "ref": "27:2",
+      "english": "He said, \"Now I am old; I do not know the day of my death.",
+      "literal": "and-said lo pray I-grew-old not I-knew day-of my-death",
+      "tokens": [
+        {
+          "id": "27:2.1",
+          "gloss": "he said",
+          "sense": "Qal 1",
+          "note": "wayyiqtol: opens Isaac's words."
+        },
+        {
+          "id": "27:2.2",
+          "gloss": "now",
+          "note": "The particle hinneh; Ibn Ezra reads it as 'now' (like 'atah')."
+        },
+        {
+          "id": "27:2.3",
+          "gloss": "now, pray",
+          "note": "The particle of entreaty (na)."
+        },
+        {
+          "id": "27:2.4",
+          "gloss": "I am old",
+          "sense": "Qal",
+          "note": "The perfect states the condition: 'I have grown old'."
+        },
+        {
+          "id": "27:2.5",
+          "gloss": "not"
+        },
+        {
+          "id": "27:2.6",
+          "gloss": "I do not know",
+          "sense": "Qal 1.h",
+          "note": "'not know, not expect' with the negative."
+        },
+        {
+          "id": "27:2.7",
+          "gloss": "the day of",
+          "sense": "1",
+          "note": "Construct: 'the day of' (of my death)."
+        },
+        {
+          "id": "27:2.8",
+          "gloss": "my death",
+          "sense": "1"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "27:2.1"
+          ],
+          "english": "He said",
+          "literal": "and-said"
+        },
+        {
+          "tokens": [
+            "27:2.2",
+            "27:2.3",
+            "27:2.4"
+          ],
+          "english": "Now I am old",
+          "literal": "lo pray I-grew-old"
+        },
+        {
+          "tokens": [
+            "27:2.5",
+            "27:2.6",
+            "27:2.7",
+            "27:2.8"
+          ],
+          "english": "I do not know the day of my death",
+          "literal": "not I-knew day-of my-death"
+        }
+      ],
+      "grammar": [
+        "הִנֵּה נָא is two particles: 'lo' and the particle of entreaty. Ibn Ezra's reading 'now' is the English.",
+        "זָקַנְתִּי is a perfect in the first person; the verb of the second clause is a negated perfect of 'know'.",
+        "The quotation mark opens here and is not closed until 27:4; Isaac's speech runs across 27:3."
+      ],
+      "note": "Ibn Ezra's 'now' is taken in the English. Rashi's midrash on the ages of Isaac's family (his own age and his mother's) is not the plain sense and is not in the English.",
+      "commentary": [
+        {
+          "anchor": "ibn-ezra:27:2:1",
+          "relation": "follows",
+          "summary": "Ibn Ezra: הִנֵּה נָא means 'now' (כְּמוֹ עַתָּה), and the English takes that reading."
+        }
+      ],
+      "apparatus": [],
+      "context": [],
+      "readings": []
+    },
+    {
+      "ref": "27:3",
+      "english": "Now please take up your gear, your quiver and your bow, and go out to the field and hunt game for me.",
+      "literal": "and-now lift pray your-gear your-quiver and-your-bow and-go-out the-field and-hunt for-me game",
+      "tokens": [
+        {
+          "id": "27:3.1",
+          "gloss": "now",
+          "note": "waʿattah: 'and now', the turn from the past to the request."
+        },
+        {
+          "id": "27:3.2",
+          "gloss": "take up",
+          "sense": "Qal 1",
+          "note": "Imperative of 'lift'."
+        },
+        {
+          "id": "27:3.3",
+          "gloss": "please",
+          "note": "The particle of entreaty with the imperative."
+        },
+        {
+          "id": "27:3.4",
+          "gloss": "your gear",
+          "note": "כֵלִי, a general word for equipment; Ibn Ezra reads the next two as its particulars."
+        },
+        {
+          "id": "27:3.5",
+          "gloss": "your quiver",
+          "note": "תְּלִי is disputed; see readings and context."
+        },
+        {
+          "id": "27:3.6",
+          "gloss": "and your bow",
+          "sense": "1"
+        },
+        {
+          "id": "27:3.7",
+          "gloss": "and go out",
+          "sense": "Qal 1.b",
+          "note": "Imperative."
+        },
+        {
+          "id": "27:3.8",
+          "gloss": "the field",
+          "sense": "1"
+        },
+        {
+          "id": "27:3.9",
+          "gloss": "and hunt",
+          "sense": "Qal",
+          "note": "Imperative of the verb 'hunt'."
+        },
+        {
+          "id": "27:3.10",
+          "gloss": "for me",
+          "note": "The preposition marks the one for whom the hunt is done."
+        },
+        {
+          "id": "27:3.11",
+          "gloss": "game",
+          "note": "Qere צַיִד; the ketiv is צִידָה 'provision' (see apparatus)."
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "27:3.1",
+            "27:3.2",
+            "27:3.3"
+          ],
+          "english": "Now please take up",
+          "literal": "and-now lift pray"
+        },
+        {
+          "tokens": [
+            "27:3.4",
+            "27:3.5",
+            "27:3.6"
+          ],
+          "english": "your gear, your quiver and your bow",
+          "literal": "your-gear your-quiver and-your-bow"
+        },
+        {
+          "tokens": [
+            "27:3.7",
+            "27:3.8",
+            "27:3.9",
+            "27:3.10",
+            "27:3.11"
+          ],
+          "english": "and go out to the field and hunt game for me",
+          "literal": "and-go-out the-field and-hunt for-me game"
+        }
+      ],
+      "grammar": [
+        "The three verbs are imperatives (take up, go out, hunt); the particle נָא gives the request its tone.",
+        "The list runs from the general word (gear) to the particulars (quiver and bow), following Ibn Ezra.",
+        "The verb 'hunt' (צוּד) is used of the game; the noun game (צַיִד) is its object in the qere."
+      ],
+      "note": "תְּלִי (the quiver) is disputed. The English follows Ibn Ezra's quiver and records the sword reading of Rashi and Onkelos in readings. The qere is followed for 'game'; the ketiv is in the apparatus.",
+      "commentary": [
+        {
+          "anchor": "ibn-ezra:27:3:1",
+          "relation": "follows",
+          "summary": "Ibn Ezra: כֵלֶיךָ may be a general term with תְּלִיךָ and קַשְׁתֶּךָ as particulars; תְּלִיךָ is the quiver hung up where the arrows are, or else a 'sword' with a vav dropped. The English takes the quiver; the sword reading is recorded in readings."
+        }
+      ],
+      "apparatus": [
+        "27:3.11: ketiv צידה (tsidah, 'provision'); qere צָֽיִד (tsayid, 'game'). The English translates the qere.",
+        "Radak notes the final he of the ketiv, which the midrash reads as a hint to five laws of slaughter; that is not the plain sense."
+      ],
+      "context": [
+        "The bow and the quiver were the hunter's gear. The word תְּלִי is disputed: Ibn Ezra and Radak take a quiver hung at the belt; Onkelos (סַיְפָךְ, 'your sword') and Rashi take a sword."
+      ],
+      "readings": [
+        {
+          "tokens": [
+            "27:3.5"
+          ],
+          "english": "your sword",
+          "source": "ibn-ezra:27:3:1",
+          "note": "Ibn Ezra's second option: תְּלִי is 'sword' with the vav dropped; he records it."
+        },
+        {
+          "tokens": [
+            "27:3.5"
+          ],
+          "english": "your sword",
+          "source": "rashi:27:3:2",
+          "note": "Rashi: the sword that is customarily hung up."
+        },
+        {
+          "tokens": [
+            "27:3.11"
+          ],
+          "english": "provision",
+          "source": "ketiv",
+          "note": "The ketiv צִידָה, the noun of the lemma: food for a journey. The English takes the qere."
+        }
+      ]
+    },
+    {
+      "ref": "27:4",
+      "english": "Make me savoury food the way I loved, and bring to me, and let me eat, so that I myself may bless you before I die.\"",
+      "literal": "and-make for-me savoury-dishes as I-loved and-bring to-me and-I-eat so-that may-bless-you my-self before I-die",
+      "tokens": [
+        {
+          "id": "27:4.1",
+          "gloss": "and make",
+          "sense": "Qal II.1",
+          "note": "Imperative."
+        },
+        {
+          "id": "27:4.2",
+          "gloss": "for me"
+        },
+        {
+          "id": "27:4.3",
+          "gloss": "savoury food",
+          "note": "Plural: dishes; the entry gives 'tasty food'."
+        },
+        {
+          "id": "27:4.4",
+          "gloss": "the way",
+          "sense": "1",
+          "note": "'as' of manner: 'the way I loved'."
+        },
+        {
+          "id": "27:4.5",
+          "gloss": "I loved",
+          "sense": "Qal 2",
+          "note": "Of appetite: what he likes to eat."
+        },
+        {
+          "id": "27:4.6",
+          "gloss": "and bring",
+          "sense": "Hiph 2",
+          "note": "Imperative of the causative stem."
+        },
+        {
+          "id": "27:4.7",
+          "gloss": "to me"
+        },
+        {
+          "id": "27:4.8",
+          "gloss": "and let me eat",
+          "sense": "Qal 1",
+          "note": "Cohortative."
+        },
+        {
+          "id": "27:4.9",
+          "gloss": "so that",
+          "note": "Purpose: the eating is for the blessing."
+        },
+        {
+          "id": "27:4.10",
+          "gloss": "may bless you",
+          "sense": "Pi 3",
+          "note": "Piel imperfect, 3rd feminine singular, agreeing with נַפְשִׁי."
+        },
+        {
+          "id": "27:4.11",
+          "gloss": "I myself",
+          "sense": "4",
+          "note": "נֶפֶשׁ as the self, 'the man himself'. The English does not render it 'soul'."
+        },
+        {
+          "id": "27:4.12",
+          "gloss": "before",
+          "note": "A time limit."
+        },
+        {
+          "id": "27:4.13",
+          "gloss": "I die",
+          "sense": "Qal 1"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "27:4.1",
+            "27:4.2",
+            "27:4.3"
+          ],
+          "english": "Make me savoury food",
+          "literal": "and-make for-me savoury-dishes"
+        },
+        {
+          "tokens": [
+            "27:4.4",
+            "27:4.5"
+          ],
+          "english": "the way I loved",
+          "literal": "as I-loved"
+        },
+        {
+          "tokens": [
+            "27:4.6",
+            "27:4.7"
+          ],
+          "english": "and bring to me",
+          "literal": "and-bring to-me"
+        },
+        {
+          "tokens": [
+            "27:4.8"
+          ],
+          "english": "and let me eat",
+          "literal": "and-I-eat"
+        },
+        {
+          "tokens": [
+            "27:4.9",
+            "27:4.10",
+            "27:4.11"
+          ],
+          "english": "so that I myself may bless you",
+          "literal": "so-that may-bless-you my-self"
+        },
+        {
+          "tokens": [
+            "27:4.12",
+            "27:4.13"
+          ],
+          "english": "before I die",
+          "literal": "before I-die"
+        }
+      ],
+      "grammar": [
+        "The imperatives (make, bring) and the cohortative (let me eat) set out Isaac's request in order.",
+        "בַּעֲבוּר, 'so that', gives the purpose of the food: the blessing follows the eating.",
+        "תְּבָרֶכְךָ is feminine; its subject is נַפְשִׁי, 'my self', so the English says 'I myself may bless you'.",
+        "The last clause, 'before I die', is a time limit (בְּטֶרֶם, 'before') on the blessing."
+      ],
+      "note": "The quotation mark closes here: Isaac's speech, opened in 27:2, ends with this verse.",
+      "commentary": [],
+      "apparatus": [],
+      "context": [],
+      "readings": []
+    },
+    {
+      "ref": "27:5",
+      "english": "Rebekah was listening when Isaac spoke to Esau his son. Esau went to the field to hunt game to bring.",
+      "literal": "and-Rebekah hearing in-speaking Isaac to Esau his-son and-went Esau the-field to-hunt game to-bring",
+      "tokens": [
+        {
+          "id": "27:5.1",
+          "gloss": "and Rebekah"
+        },
+        {
+          "id": "27:5.2",
+          "gloss": "was listening",
+          "sense": "Qal 1",
+          "note": "A participle: a continuing state."
+        },
+        {
+          "id": "27:5.3",
+          "gloss": "when speaking",
+          "sense": "Pi",
+          "note": "The infinitive with ב: 'in his speaking', rendered 'when Isaac spoke'."
+        },
+        {
+          "id": "27:5.4",
+          "gloss": "Isaac"
+        },
+        {
+          "id": "27:5.5",
+          "gloss": "to",
+          "sense": "1"
+        },
+        {
+          "id": "27:5.6",
+          "gloss": "Esau"
+        },
+        {
+          "id": "27:5.7",
+          "gloss": "his son",
+          "sense": "1"
+        },
+        {
+          "id": "27:5.8",
+          "gloss": "and went",
+          "sense": "Qal I.1"
+        },
+        {
+          "id": "27:5.9",
+          "gloss": "Esau"
+        },
+        {
+          "id": "27:5.10",
+          "gloss": "the field",
+          "sense": "1"
+        },
+        {
+          "id": "27:5.11",
+          "gloss": "to hunt",
+          "sense": "Qal",
+          "note": "Infinitive of purpose."
+        },
+        {
+          "id": "27:5.12",
+          "gloss": "game"
+        },
+        {
+          "id": "27:5.13",
+          "gloss": "to bring",
+          "sense": "Hiph 2",
+          "note": "Infinitive; no object is stated."
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "27:5.1",
+            "27:5.2",
+            "27:5.3",
+            "27:5.4"
+          ],
+          "english": "Rebekah was listening when Isaac spoke",
+          "literal": "and-Rebekah hearing in-speaking Isaac"
+        },
+        {
+          "tokens": [
+            "27:5.5",
+            "27:5.6",
+            "27:5.7"
+          ],
+          "english": "to Esau his son",
+          "literal": "to Esau his-son"
+        },
+        {
+          "tokens": [
+            "27:5.8",
+            "27:5.9",
+            "27:5.10"
+          ],
+          "english": "Esau went to the field",
+          "literal": "and-went Esau the-field"
+        },
+        {
+          "tokens": [
+            "27:5.11",
+            "27:5.12",
+            "27:5.13"
+          ],
+          "english": "to hunt game to bring",
+          "literal": "to-hunt game to-bring"
+        }
+      ],
+      "grammar": [
+        "שֹׁמַעַת is a feminine participle: 'was listening', a state going on at the time of the speech (Ibn Ezra).",
+        "בְּדַבֵּר יִצְחָק is a Piel infinitive with ב: 'when Isaac spoke'.",
+        "לָצוּד and לְהָבִיא are two infinitives of purpose: 'to hunt', 'to bring'; the object of 'bring' is not stated."
+      ],
+      "note": "The English keeps the infinitive 'to bring' without an object, as the Hebrew does. Ibn Ezra's 'was listening' is taken.",
+      "commentary": [
+        {
+          "anchor": "ibn-ezra:27:5:1",
+          "relation": "follows",
+          "summary": "Ibn Ezra: וְרִבְקָה שֹׁמַעַת means 'she was listening' (הָיְתָה שׁוֹמַעַת), and the English takes that reading."
+        }
+      ],
+      "apparatus": [],
+      "context": [],
+      "readings": []
+    }
+  ]
+}
