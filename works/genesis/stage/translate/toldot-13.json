@@ -1,0 +1,1380 @@
+{
+  "unit": "toldot-13",
+  "model": "haiku",
+  "segments": [
+    {
+      "ref": "27:46",
+      "english": "Rebekah said to Isaac, \"I dread my life because of the Hittite women. If Jacob takes a wife from the Hittite women, like these, from the women of the land, what is life to me?\"",
+      "literal": "and-said Rebekah to Isaac, I-dread in-my-life from-faces-of daughters-of Heth; if taking Jacob wife from-daughters-of Heth like-these from-daughters-of the-land, why to-me life?",
+      "tokens": [
+        {
+          "id": "27:46.1",
+          "gloss": "and said",
+          "sense": "Qal 1",
+          "note": "wayyiqtol of אמר: the narrative goes on with the speech"
+        },
+        {
+          "id": "27:46.2",
+          "gloss": "Rebekah"
+        },
+        {
+          "id": "27:46.3",
+          "gloss": "to"
+        },
+        {
+          "id": "27:46.4",
+          "gloss": "Isaac"
+        },
+        {
+          "id": "27:46.5",
+          "gloss": "I dread",
+          "sense": "Qal 2",
+          "note": "Qal 2 of קוץ (sickening dread), the sense Ibn Ezra gives; the other Qal 1 (loathe) is in readings"
+        },
+        {
+          "id": "27:46.6",
+          "gloss": "in my life",
+          "sense": "1"
+        },
+        {
+          "id": "27:46.7",
+          "gloss": "because of",
+          "sense": "II",
+          "note": "מִפְּנֵי: 'from the faces of', an idiom of cause"
+        },
+        {
+          "id": "27:46.8",
+          "gloss": "women",
+          "sense": "2",
+          "note": "בַּת in the plural: 'women' as well as 'daughters'"
+        },
+        {
+          "id": "27:46.9",
+          "gloss": "Hittite",
+          "note": "the name Heth, as a people; see context"
+        },
+        {
+          "id": "27:46.10",
+          "gloss": "if"
+        },
+        {
+          "id": "27:46.11",
+          "gloss": "takes",
+          "sense": "Qal 1",
+          "note": "participle: a condition in progress"
+        },
+        {
+          "id": "27:46.12",
+          "gloss": "Jacob"
+        },
+        {
+          "id": "27:46.13",
+          "gloss": "a wife",
+          "sense": "2"
+        },
+        {
+          "id": "27:46.14",
+          "gloss": "from the women of",
+          "sense": "2",
+          "note": "מִבְּנוֹת: מִ + construct plural of בַּת"
+        },
+        {
+          "id": "27:46.15",
+          "gloss": "Hittite"
+        },
+        {
+          "id": "27:46.16",
+          "gloss": "like these",
+          "sense": "d",
+          "note": "כָּאֵלֶּה: כְּ 'like' + demonstrative with preposition"
+        },
+        {
+          "id": "27:46.17",
+          "gloss": "from the women of",
+          "sense": "2"
+        },
+        {
+          "id": "27:46.18",
+          "gloss": "the land",
+          "sense": "2.a",
+          "note": "הָאָרֶץ with the article: 'the land', as the country"
+        },
+        {
+          "id": "27:46.19",
+          "gloss": "why",
+          "sense": "2",
+          "note": "לָמָּה: interrogative used adverbially; see the reading in the English"
+        },
+        {
+          "id": "27:46.20",
+          "gloss": "to me"
+        },
+        {
+          "id": "27:46.21",
+          "gloss": "life",
+          "sense": "1"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "27:46.1",
+            "27:46.2",
+            "27:46.3",
+            "27:46.4"
+          ],
+          "english": "Rebekah said to Isaac,",
+          "literal": "'and-said Rebekah to Isaac'; the wayyiqtol continues the narrative and opens the speech"
+        },
+        {
+          "tokens": [
+            "27:46.5",
+            "27:46.6"
+          ],
+          "english": "\"I dread my life",
+          "literal": "'I-dread in-my-life'; the verb as Ibn Ezra reads it, the dread of the Qal 2 sense"
+        },
+        {
+          "tokens": [
+            "27:46.7",
+            "27:46.8",
+            "27:46.9"
+          ],
+          "english": "because of the Hittite women.",
+          "literal": "'from-faces-of daughters-of Heth'; the preposition is the idiom of cause, not a face"
+        },
+        {
+          "tokens": [
+            "27:46.10",
+            "27:46.11",
+            "27:46.12",
+            "27:46.13",
+            "27:46.14",
+            "27:46.15",
+            "27:46.16",
+            "27:46.17",
+            "27:46.18"
+          ],
+          "english": "If Jacob takes a wife from the Hittite women, like these, from the women of the land,",
+          "literal": "'if taking Jacob wife from-daughters-of Heth like-these from-daughters-of the-land'; the participle is the condition in progress"
+        },
+        {
+          "tokens": [
+            "27:46.19",
+            "27:46.20",
+            "27:46.21"
+          ],
+          "english": "what is life to me?\"",
+          "literal": "'why to-me life'; the question is of purpose, and the English states it as a question about life's worth"
+        }
+      ],
+      "grammar": [
+        "The verse is Rebekah's speech, opening and closing within 27:46: a verb of speaking, then the quoted words, then no further speech.",
+        "The qatal קַצְתִּי states a condition that holds now, so 'I dread' is in the present tense.",
+        "The conditional clause opens with אִם and a participle: 'if Jacob takes', the condition she fears in progress.",
+        "The repeated 'daughters' (בְּנוֹת) are the women of the Hittites and then of the land; the English keeps the same word for both.",
+        "The question closes the speech; it is her reason for the complaint, and it is a question, not a statement."
+      ],
+      "commentary": [
+        {
+          "anchor": "ibn-ezra:27:46:1",
+          "relation": "follows",
+          "summary": "Ibn Ezra reads קצתי as the verb of dread, citing 'let us make a breach in it' (Isaiah 7:6) and 'the land you dread' (Isaiah 7:16); the English takes the sense of dread, as he does."
+        },
+        {
+          "anchor": "rashi:27:46:1",
+          "relation": "records",
+          "summary": "Rashi glosses קצתי as מָאַסְתִּי, 'I rejected' (I loathed) my life; the English does not take the sense of loathing, and the other sense is in readings."
+        },
+        {
+          "anchor": "radak:27:46:1",
+          "relation": "records",
+          "summary": "Radak identifies the Hittite women as Esau's wives and reads the speech as Rebekah's reason for sending Jacob to Laban; the English does not name them as Esau's wives."
+        }
+      ],
+      "readings": [
+        {
+          "tokens": [
+            "27:46.5",
+            "27:46.6"
+          ],
+          "english": "I loathe my life",
+          "source": "onkelos:27:46:1",
+          "note": "Onkelos renders the verb (Aramaic עָקִית) as loathing; the lexicon's Qal 1 sense.",
+          "senses": [
+            {
+              "id": "27:46.5",
+              "sense": "Qal 1"
+            }
+          ]
+        },
+        {
+          "tokens": [
+            "27:46.5",
+            "27:46.6"
+          ],
+          "english": "I despise my life",
+          "source": "rashi:27:46:1",
+          "note": "Rashi's מָאַסְתִּי, 'I rejected'; the same verb in its sense of loathing.",
+          "senses": [
+            {
+              "id": "27:46.5",
+              "sense": "Qal 1"
+            }
+          ]
+        }
+      ],
+      "context": [
+        "The Hittites of this chapter are named as בְּנֵי־חֵת in the Hebrew; whether they are the Hittites of Anatolia is disputed, so the English keeps the name 'Hittite' and does not settle the question."
+      ],
+      "apparatus": [
+        "27:46.5: the verb is Qal 1 (loathe) in Rashi and Onkelos and Qal 2 (dread) in Ibn Ezra; the English follows Ibn Ezra, and the other reading is in readings."
+      ]
+    },
+    {
+      "ref": "28:1",
+      "english": "Isaac called to Jacob, blessed him, charged him, and said to him, \"You shall not take a wife from the Canaanite women.",
+      "literal": "and-called Isaac to Jacob and-blessed him and-charged him and-said to-him not you-shall-take wife from-daughters-of Canaan.",
+      "tokens": [
+        {
+          "id": "28:1.1",
+          "gloss": "called to",
+          "sense": "Qal 2.a",
+          "note": "קָרָא אֶל: 'call to', with the wayyiqtol"
+        },
+        {
+          "id": "28:1.2",
+          "gloss": "Isaac"
+        },
+        {
+          "id": "28:1.3",
+          "gloss": "to"
+        },
+        {
+          "id": "28:1.4",
+          "gloss": "Jacob"
+        },
+        {
+          "id": "28:1.5",
+          "gloss": "blessed",
+          "sense": "Pi 3",
+          "note": "Piel wayyiqtol: a blessing between people, not from God"
+        },
+        {
+          "id": "28:1.6",
+          "gloss": "him"
+        },
+        {
+          "id": "28:1.7",
+          "gloss": "charged",
+          "note": "צָוָה: a command given to him"
+        },
+        {
+          "id": "28:1.8",
+          "gloss": "and said",
+          "sense": "Qal 1"
+        },
+        {
+          "id": "28:1.9",
+          "gloss": "to him"
+        },
+        {
+          "id": "28:1.10",
+          "gloss": "not"
+        },
+        {
+          "id": "28:1.11",
+          "gloss": "shall take",
+          "sense": "Qal 1",
+          "note": "yiqtol after לֹא: a prohibition"
+        },
+        {
+          "id": "28:1.12",
+          "gloss": "a wife",
+          "sense": "2"
+        },
+        {
+          "id": "28:1.13",
+          "gloss": "from the women of",
+          "sense": "2"
+        },
+        {
+          "id": "28:1.14",
+          "gloss": "Canaanite",
+          "sense": "2.a",
+          "note": "כְּנַעַן as the land: the women of Canaan"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "28:1.1",
+            "28:1.2",
+            "28:1.3",
+            "28:1.4"
+          ],
+          "english": "Isaac called to Jacob,",
+          "literal": "'and-called Isaac to Jacob'; the wayyiqtol begins the narrative"
+        },
+        {
+          "tokens": [
+            "28:1.5",
+            "28:1.6"
+          ],
+          "english": "blessed him,",
+          "literal": "'and-blessed him'; the Piel verb of blessing between people"
+        },
+        {
+          "tokens": [
+            "28:1.7"
+          ],
+          "english": "charged him,",
+          "literal": "'and-charged him'"
+        },
+        {
+          "tokens": [
+            "28:1.8",
+            "28:1.9"
+          ],
+          "english": "and said to him,",
+          "literal": "'and-said to-him'; the speech follows"
+        },
+        {
+          "tokens": [
+            "28:1.10",
+            "28:1.11",
+            "28:1.12",
+            "28:1.13",
+            "28:1.14"
+          ],
+          "english": "\"You shall not take a wife from the Canaanite women.",
+          "literal": "'not you-shall-take wife from-daughters-of Canaan'; a prohibition in the yiqtol"
+        }
+      ],
+      "grammar": [
+        "The four wayyiqtol verbs (called, blessed, charged, said) form one chain of narrative before the speech.",
+        "The speech is not closed here: it runs through 28:2–4 and closes at the end of 28:4.",
+        "The etnaḥta on אֹתוֹ (28:1.6) divides the verse: the blessing first, then the charge and the speech.",
+        "The negative with the yiqtol is a prohibition: 'you shall not take', not a plain future."
+      ],
+      "commentary": [
+        {
+          "anchor": "radak:28:1:1",
+          "relation": "not-applicable",
+          "summary": "Radak identifies the blessing with the words 'and El Shaddai will bless you' (28:3); this is what the blessing was, not a reading of the verb."
+        }
+      ],
+      "readings": []
+    },
+    {
+      "ref": "28:2",
+      "english": "Up, go to Paddan-aram, to the house of Bethuel, your mother's father, and take for yourself from there a wife, from the daughters of Laban, your mother's brother.",
+      "literal": "Up go to-Paddan-Aram to-house-of Bethuel father-of mother-of-you and-take for-you from-there wife from-daughters-of Laban brother-of mother-of-you.",
+      "tokens": [
+        {
+          "id": "28:2.1",
+          "gloss": "up",
+          "sense": "Qal 1",
+          "note": "imperative of קום, used as an urging"
+        },
+        {
+          "id": "28:2.2",
+          "gloss": "go",
+          "sense": "Qal I.1",
+          "note": "imperative"
+        },
+        {
+          "id": "28:2.3",
+          "gloss": "to Paddan",
+          "note": "the directional ה on פַּדָּן"
+        },
+        {
+          "id": "28:2.4",
+          "gloss": "Aram"
+        },
+        {
+          "id": "28:2.5",
+          "gloss": "to the house of",
+          "sense": "1",
+          "note": "the directional ה on בַּיִת, with the construct"
+        },
+        {
+          "id": "28:2.6",
+          "gloss": "Bethuel"
+        },
+        {
+          "id": "28:2.7",
+          "gloss": "father of",
+          "sense": "1",
+          "note": "construct: father of"
+        },
+        {
+          "id": "28:2.8",
+          "gloss": "your mother",
+          "sense": "1"
+        },
+        {
+          "id": "28:2.9",
+          "gloss": "and take",
+          "sense": "Qal 1",
+          "note": "imperative with ו"
+        },
+        {
+          "id": "28:2.10",
+          "gloss": "for yourself",
+          "note": "לְךָ: the ethical dative, 'for yourself'"
+        },
+        {
+          "id": "28:2.11",
+          "gloss": "from there",
+          "note": "adverb of place"
+        },
+        {
+          "id": "28:2.12",
+          "gloss": "a wife",
+          "sense": "2"
+        },
+        {
+          "id": "28:2.13",
+          "gloss": "from the daughters of",
+          "sense": "2"
+        },
+        {
+          "id": "28:2.14",
+          "gloss": "Laban"
+        },
+        {
+          "id": "28:2.15",
+          "gloss": "brother of",
+          "sense": "1"
+        },
+        {
+          "id": "28:2.16",
+          "gloss": "your mother",
+          "sense": "1"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "28:2.1",
+            "28:2.2"
+          ],
+          "english": "Up, go",
+          "literal": "'up go'; two imperatives, the first an urging"
+        },
+        {
+          "tokens": [
+            "28:2.3",
+            "28:2.4"
+          ],
+          "english": "to Paddan-aram,",
+          "literal": "'to-Paddan Aram'; the ה marks direction"
+        },
+        {
+          "tokens": [
+            "28:2.5",
+            "28:2.6"
+          ],
+          "english": "to the house of Bethuel,",
+          "literal": "'to-house-of Bethuel'; the ה marks direction on the construct"
+        },
+        {
+          "tokens": [
+            "28:2.7",
+            "28:2.8"
+          ],
+          "english": "your mother's father,",
+          "literal": "'father-of your-mother'; the construct chain, with the mother as the link"
+        },
+        {
+          "tokens": [
+            "28:2.9",
+            "28:2.10",
+            "28:2.11",
+            "28:2.12"
+          ],
+          "english": "and take for yourself from there a wife,",
+          "literal": "'and-take for-you from-there wife'"
+        },
+        {
+          "tokens": [
+            "28:2.13",
+            "28:2.14"
+          ],
+          "english": "from the daughters of Laban,",
+          "literal": "'from-daughters-of Laban'"
+        },
+        {
+          "tokens": [
+            "28:2.15",
+            "28:2.16"
+          ],
+          "english": "your mother's brother.",
+          "literal": "'brother-of your-mother'"
+        }
+      ],
+      "grammar": [
+        "The two imperatives (קוּם לֵךְ) are an urging, not a sequence: 'up, go'.",
+        "The directional ה appears twice (פַּדֶּנָה, בֵּיתָה); the English 'to Paddan-aram' and 'to the house of' render it.",
+        "The construct chains name Bethuel as the father of Rebekah, so Laban is her brother and Jacob's mother's kin.",
+        "The verse continues Isaac's speech from 28:1; the speech closes at 28:4."
+      ],
+      "commentary": [
+        {
+          "anchor": "rashi:28:2:1",
+          "relation": "follows",
+          "summary": "Rashi reads פַּדֶּנָה as 'as to Paddan' (כְּמוֹ לְפַדָּן), the directional ה on the name."
+        },
+        {
+          "anchor": "rashi:28:2:2",
+          "relation": "follows",
+          "summary": "Rashi: בֵּיתָה is לְבֵית, 'to the house of': a word that takes lamed at its start has the ה added at its end."
+        },
+        {
+          "anchor": "radak:28:2:1",
+          "relation": "follows",
+          "summary": "Radak: קוּם is a word of urging, 'from now, go'; the English 'Up, go' carries the urging."
+        }
+      ],
+      "readings": []
+    },
+    {
+      "ref": "28:3",
+      "english": "May El Shaddai bless you, make you fruitful and multiply you, and you shall become an assembly of peoples.",
+      "literal": "and-El Shaddai may-bless you may-make-fruitful-you and-may-multiply-you and-you-shall-become to-assembly-of peoples.",
+      "tokens": [
+        {
+          "id": "28:3.1",
+          "gloss": "El",
+          "sense": "4",
+          "note": "the name Ēl as the first part of the epithet El Shaddai; transliterated in the English"
+        },
+        {
+          "id": "28:3.2",
+          "gloss": "Shaddai",
+          "note": "the epithet is transliterated (decisions); its meaning is in the notes"
+        },
+        {
+          "id": "28:3.3",
+          "gloss": "may bless",
+          "sense": "Pi 2",
+          "note": "jussive Piel with God as subject"
+        },
+        {
+          "id": "28:3.4",
+          "gloss": "you"
+        },
+        {
+          "id": "28:3.5",
+          "gloss": "make you fruitful",
+          "sense": "Hiph 2",
+          "note": "jussive Hiphil"
+        },
+        {
+          "id": "28:3.6",
+          "gloss": "and multiply you",
+          "sense": "Hiph 1",
+          "note": "jussive Hiphil, 'make much, many'"
+        },
+        {
+          "id": "28:3.7",
+          "gloss": "and you shall become",
+          "sense": "Qal II.2.a",
+          "note": "weqatal: continues the blessing forward"
+        },
+        {
+          "id": "28:3.8",
+          "gloss": "to an assembly of",
+          "note": "לִקְהַל: 'to an assembly', construct"
+        },
+        {
+          "id": "28:3.9",
+          "gloss": "peoples",
+          "sense": "1"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "28:3.1",
+            "28:3.2",
+            "28:3.3",
+            "28:3.4"
+          ],
+          "english": "May El Shaddai bless you,",
+          "literal": "'and-El Shaddai may-bless you'; the ו is rendered by its sense in the opening of the blessing"
+        },
+        {
+          "tokens": [
+            "28:3.5",
+            "28:3.6"
+          ],
+          "english": "make you fruitful and multiply you,",
+          "literal": "'may-make-fruitful-you and-may-multiply-you'"
+        },
+        {
+          "tokens": [
+            "28:3.7",
+            "28:3.8",
+            "28:3.9"
+          ],
+          "english": "and you shall become an assembly of peoples.",
+          "literal": "'and-you-shall-become to-assembly-of peoples'; the weqatal carries the blessing forward"
+        }
+      ],
+      "grammar": [
+        "The three jussives (may bless, make fruitful, multiply) are the form of a wish; the English uses 'May' for the first and 'make' for the rest.",
+        "The weqatal in 28:3.7 continues the wish; 'you shall become' follows the jussives in the same sentence.",
+        "The etnaḥta on וְיַרְבֶּךָ (28:3.6) divides the verse at the end of the second blessing.",
+        "The name אֵל שַׁדַּי is treated by the decisions as an epithet: 'El Shaddai' in the English; Rashi reads the second word as 'sufficient' (in the notes)."
+      ],
+      "commentary": [
+        {
+          "anchor": "rashi:28:3:1",
+          "relation": "records",
+          "summary": "Rashi reads שַׁדַּי as 'who is sufficient' (מִי שֶׁדַּי) in his blessings to those who are blessed from his mouth; the English transliterates the name and gives the meaning in the notes."
+        },
+        {
+          "anchor": "rashi:28:3:2",
+          "relation": "not-applicable",
+          "summary": "The pack gives no text for this Rashi comment."
+        },
+        {
+          "anchor": "onkelos:28:3:1",
+          "relation": "follows",
+          "summary": "Onkelos keeps El Shaddai as the name, as the English does."
+        },
+        {
+          "anchor": "sforno:28:3:1",
+          "relation": "records",
+          "summary": "Sforno takes the blessing as 'in wealth' (בַּמָּמוֹן)."
+        },
+        {
+          "anchor": "sforno:28:3:2",
+          "relation": "records",
+          "summary": "Sforno takes 'make you fruitful' as 'with children' (בְּבָנִים)."
+        },
+        {
+          "anchor": "sforno:28:3:3",
+          "relation": "records",
+          "summary": "Sforno takes 'multiply you' as 'in rank' (בְּמַעֲלָה)."
+        }
+      ],
+      "readings": [
+        {
+          "tokens": [
+            "28:3.1",
+            "28:3.2"
+          ],
+          "english": "El, who is sufficient",
+          "source": "rashi:28:3:1",
+          "note": "Rashi's reading of the second word as 'who is sufficient' (dai); the name is kept in the English, the reading in the notes."
+        },
+        {
+          "tokens": [
+            "28:3.3",
+            "28:3.4"
+          ],
+          "english": "bless you in wealth",
+          "source": "sforno:28:3:1",
+          "note": "Sforno's reading of the blessing as material."
+        },
+        {
+          "tokens": [
+            "28:3.5"
+          ],
+          "english": "make you fruitful with children",
+          "source": "sforno:28:3:2",
+          "note": "Sforno's reading of 'fruitful' as children."
+        },
+        {
+          "tokens": [
+            "28:3.6"
+          ],
+          "english": "multiply you in rank",
+          "source": "sforno:28:3:3",
+          "note": "Sforno's reading of 'multiply' as rank."
+        },
+        {
+          "tokens": [
+            "28:3.6"
+          ],
+          "english": "make you great",
+          "source": "onkelos:28:3:1",
+          "note": "Onkelos renders the verb with a word of greatness; the lexicon's Hiph 2 sense.",
+          "senses": [
+            {
+              "id": "28:3.6",
+              "sense": "Hiph 2"
+            }
+          ]
+        }
+      ],
+      "context": [
+        "El Shaddai is a divine epithet in the patriarchal narratives; Rashi reads its second part as 'sufficient'; the meaning is uncertain and the English keeps the name."
+      ]
+    },
+    {
+      "ref": "28:4",
+      "english": "May he give you the blessing of Abraham, to you and to your offspring with you, to possess the land of your sojournings, which God gave to Abraham.\"",
+      "literal": "and-may-give to-you [object] blessing-of Abraham to-you and-to-seed-of-you with-you to-possess [object] land-of sojournings-of-you which gave God to-Abraham.",
+      "tokens": [
+        {
+          "id": "28:4.1",
+          "gloss": "may give",
+          "sense": "Qal 1",
+          "note": "jussive of נתן"
+        },
+        {
+          "id": "28:4.2",
+          "gloss": "to you"
+        },
+        {
+          "id": "28:4.3",
+          "gloss": "-",
+          "note": "object marker, no English"
+        },
+        {
+          "id": "28:4.4",
+          "gloss": "the blessing of",
+          "sense": "1",
+          "note": "construct"
+        },
+        {
+          "id": "28:4.5",
+          "gloss": "Abraham"
+        },
+        {
+          "id": "28:4.6",
+          "gloss": "to you"
+        },
+        {
+          "id": "28:4.7",
+          "gloss": "and to your offspring",
+          "sense": "4"
+        },
+        {
+          "id": "28:4.8",
+          "gloss": "with you",
+          "note": "the suffix is feminine in form; the English 'you' is neutral"
+        },
+        {
+          "id": "28:4.9",
+          "gloss": "to possess",
+          "sense": "Qal 1",
+          "note": "infinitive construct: the purpose of the giving"
+        },
+        {
+          "id": "28:4.10",
+          "gloss": "-",
+          "note": "object marker, no English"
+        },
+        {
+          "id": "28:4.11",
+          "gloss": "the land of",
+          "sense": "2.a",
+          "note": "construct: 'land of', as country"
+        },
+        {
+          "id": "28:4.12",
+          "gloss": "your sojournings",
+          "note": "מָגוֹר: a place of sojourning"
+        },
+        {
+          "id": "28:4.13",
+          "gloss": "which",
+          "note": "relative"
+        },
+        {
+          "id": "28:4.14",
+          "gloss": "gave",
+          "sense": "Qal 1"
+        },
+        {
+          "id": "28:4.15",
+          "gloss": "God",
+          "sense": "3",
+          "note": "the (true) God, as the subject of the relative clause"
+        },
+        {
+          "id": "28:4.16",
+          "gloss": "to Abraham"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "28:4.1",
+            "28:4.2",
+            "28:4.3",
+            "28:4.4",
+            "28:4.5"
+          ],
+          "english": "May he give you the blessing of Abraham,",
+          "literal": "'may-give to-you [object] blessing-of Abraham'"
+        },
+        {
+          "tokens": [
+            "28:4.6",
+            "28:4.7",
+            "28:4.8"
+          ],
+          "english": "to you and to your offspring with you,",
+          "literal": "'to-you and-to-seed-of-you with-you'"
+        },
+        {
+          "tokens": [
+            "28:4.9",
+            "28:4.10",
+            "28:4.11",
+            "28:4.12"
+          ],
+          "english": "to possess the land of your sojournings,",
+          "literal": "'to-possess [object] land-of sojournings-of-you'"
+        },
+        {
+          "tokens": [
+            "28:4.13",
+            "28:4.14",
+            "28:4.15",
+            "28:4.16"
+          ],
+          "english": "which God gave to Abraham.\"",
+          "literal": "'which gave God to-Abraham'; the relative clause ends the speech"
+        }
+      ],
+      "grammar": [
+        "The jussive 'may give' continues Isaac's wish; the infinitive construct לְרִשְׁתְּךָ gives the purpose of the giving.",
+        "The relative clause אֲשֶׁר נָתַן is a perfect of past fact: God gave the land to Abraham.",
+        "The tipḥa on לְךָ (28:4.6) and the silluq at the end divide the verse; the speech closes at the end of the verse.",
+        "The blessing of Abraham (בִּרְכַּת אַבְרָהָם) is the one God gave him, and Isaac hands it on to Jacob and his seed."
+      ],
+      "commentary": [
+        {
+          "anchor": "rashi:28:4:1",
+          "relation": "not-applicable",
+          "summary": "Rashi explains that the blessing is the one God spoke to Abraham: from him will come that nation and that blessed seed."
+        },
+        {
+          "anchor": "radak:28:4:1",
+          "relation": "not-applicable",
+          "summary": "Radak explains the blessing as the one God gave Abraham, said of Jacob as the unique seed, as Isaac was to Abraham."
+        },
+        {
+          "anchor": "sforno:28:4:1",
+          "relation": "not-applicable",
+          "summary": "Sforno links the blessing with 'and you shall be a blessing' (12:2) and says it teaches the people knowledge."
+        },
+        {
+          "anchor": "sforno:28:4:2",
+          "relation": "not-applicable",
+          "summary": "Sforno gives a homily: the seed inherits only if it teaches righteousness; not the plain sense."
+        },
+        {
+          "anchor": "sforno:28:4:3",
+          "relation": "records",
+          "summary": "Sforno identifies 'the land of your sojournings' as the land of Canaan where you now dwell; the English does not name the land."
+        }
+      ],
+      "readings": []
+    },
+    {
+      "ref": "28:5",
+      "english": "Then Isaac sent Jacob, and he went to Paddan-aram, to Laban son of Bethuel the Aramean, brother of Rebekah, mother of Jacob and Esau.",
+      "literal": "and-sent Isaac [object] Jacob and-went Paddan-aram Aram to Laban son-of Bethuel the-Aramean brother-of Rebekah mother-of Jacob and-Esau.",
+      "tokens": [
+        {
+          "id": "28:5.1",
+          "gloss": "then sent",
+          "sense": "Qal 1",
+          "note": "wayyiqtol of שלח"
+        },
+        {
+          "id": "28:5.2",
+          "gloss": "Isaac"
+        },
+        {
+          "id": "28:5.3",
+          "gloss": "-",
+          "note": "object marker, no English"
+        },
+        {
+          "id": "28:5.4",
+          "gloss": "Jacob"
+        },
+        {
+          "id": "28:5.5",
+          "gloss": "and went",
+          "sense": "Qal I.1",
+          "note": "wayyiqtol of הלך"
+        },
+        {
+          "id": "28:5.6",
+          "gloss": "Paddan"
+        },
+        {
+          "id": "28:5.7",
+          "gloss": "Aram"
+        },
+        {
+          "id": "28:5.8",
+          "gloss": "to",
+          "note": "אֶל: 'to' before the name"
+        },
+        {
+          "id": "28:5.9",
+          "gloss": "Laban"
+        },
+        {
+          "id": "28:5.10",
+          "gloss": "son of",
+          "sense": "1",
+          "note": "construct"
+        },
+        {
+          "id": "28:5.11",
+          "gloss": "Bethuel"
+        },
+        {
+          "id": "28:5.12",
+          "gloss": "the Aramean",
+          "note": "gentilic, with the article"
+        },
+        {
+          "id": "28:5.13",
+          "gloss": "brother of",
+          "sense": "1"
+        },
+        {
+          "id": "28:5.14",
+          "gloss": "Rebekah"
+        },
+        {
+          "id": "28:5.15",
+          "gloss": "mother of",
+          "sense": "1"
+        },
+        {
+          "id": "28:5.16",
+          "gloss": "Jacob"
+        },
+        {
+          "id": "28:5.17",
+          "gloss": "and Esau"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "28:5.1",
+            "28:5.2",
+            "28:5.3",
+            "28:5.4"
+          ],
+          "english": "Then Isaac sent Jacob,",
+          "literal": "'then Isaac sent [object] Jacob'; the wayyiqtol moves the narrative on"
+        },
+        {
+          "tokens": [
+            "28:5.5",
+            "28:5.6",
+            "28:5.7"
+          ],
+          "english": "and he went to Paddan-aram,",
+          "literal": "'and-went Paddan-aram Aram'"
+        },
+        {
+          "tokens": [
+            "28:5.8",
+            "28:5.9",
+            "28:5.10",
+            "28:5.11",
+            "28:5.12",
+            "28:5.13",
+            "28:5.14",
+            "28:5.15",
+            "28:5.16",
+            "28:5.17"
+          ],
+          "english": "to Laban son of Bethuel the Aramean, brother of Rebekah, mother of Jacob and Esau.",
+          "literal": "'to Laban son-of Bethuel the-Aramean brother-of Rebekah mother-of Jacob and-Esau'; a chain of appositions to Laban"
+        }
+      ],
+      "grammar": [
+        "The two wayyiqtol verbs (sent, went) continue the narrative; the subject of the second is Jacob, as the sense requires.",
+        "The chain of constructs and appositions (son of, brother of, mother of) identifies Laban, Rebekah and her sons; the English keeps the order.",
+        "Rebekah is named as the mother of Jacob and Esau after Jacob; the order is the text's and the English keeps it.",
+        "Paddan-aram and Aram are named together; the English keeps both words."
+      ],
+      "commentary": [
+        {
+          "anchor": "radak:28:5:1",
+          "relation": "follows",
+          "summary": "Radak: Isaac sent him from himself to go to where he was commanded, and so he did."
+        },
+        {
+          "anchor": "ramban:28:5:1",
+          "relation": "not-applicable",
+          "summary": "Ramban explains the mention of Rebekah as Esau's mother by Esau's having heard the command about Canaanite women and not taken a wife from Laban's daughters; it is about Esau's conduct."
+        },
+        {
+          "anchor": "rashi:28:5:1",
+          "relation": "not-applicable",
+          "summary": "Rashi says he does not know what the phrase teaches."
+        },
+        {
+          "anchor": "radak:28:5:2",
+          "relation": "not-applicable",
+          "summary": "Radak: Jacob took provision with him for the journey to Haran, knowing that nothing would be lacking with Laban."
+        },
+        {
+          "anchor": "radak:28:5:3",
+          "relation": "not-applicable",
+          "summary": "Radak: since Laban is her brother, Jacob had a strong claim to go to him for refuge."
+        },
+        {
+          "anchor": "radak:28:5:4",
+          "relation": "not-applicable",
+          "summary": "Radak: Jacob is named first because Rebekah was truly his mother and loved him more."
+        }
+      ],
+      "readings": [],
+      "context": [
+        "Paddan-aram is where the text places Bethuel's family and Laban, and Laban is called the Aramean; the lexicon glosses פַּדָּן as 'field', and the place is not identified further here."
+      ]
+    },
+    {
+      "ref": "28:6",
+      "english": "Esau saw that Isaac had blessed Jacob and had sent him to Paddan-aram to take a wife for himself from there, when he blessed him, and he charged him, saying, \"You shall not take a wife from the Canaanite women.\"",
+      "literal": "and-saw Esau that blessed Isaac [object] Jacob and-sent-him [object] Paddan-aram to-take for-him from-there wife in-blessing-him [object] and-charged upon-him saying not you-take wife from-daughters-of Canaan.",
+      "tokens": [
+        {
+          "id": "28:6.1",
+          "gloss": "saw",
+          "sense": "Qal 1.a",
+          "note": "wayyiqtol of ראה"
+        },
+        {
+          "id": "28:6.2",
+          "gloss": "Esau"
+        },
+        {
+          "id": "28:6.3",
+          "gloss": "that",
+          "note": "conjunction"
+        },
+        {
+          "id": "28:6.4",
+          "gloss": "had blessed",
+          "sense": "Pi 3",
+          "note": "Piel qatal"
+        },
+        {
+          "id": "28:6.5",
+          "gloss": "Isaac"
+        },
+        {
+          "id": "28:6.6",
+          "gloss": "-",
+          "note": "object marker, no English"
+        },
+        {
+          "id": "28:6.7",
+          "gloss": "Jacob"
+        },
+        {
+          "id": "28:6.8",
+          "gloss": "and had sent",
+          "sense": "Pi 1",
+          "note": "Piel qatal of שלח: send off, away"
+        },
+        {
+          "id": "28:6.9",
+          "gloss": "him"
+        },
+        {
+          "id": "28:6.10",
+          "gloss": "to Paddan"
+        },
+        {
+          "id": "28:6.11",
+          "gloss": "Aram"
+        },
+        {
+          "id": "28:6.12",
+          "gloss": "to take",
+          "sense": "Qal 1",
+          "note": "infinitive construct"
+        },
+        {
+          "id": "28:6.13",
+          "gloss": "for himself",
+          "note": "לוֹ: the dative of interest"
+        },
+        {
+          "id": "28:6.14",
+          "gloss": "from there",
+          "note": "adverb"
+        },
+        {
+          "id": "28:6.15",
+          "gloss": "a wife",
+          "sense": "2"
+        },
+        {
+          "id": "28:6.16",
+          "gloss": "when he blessed",
+          "sense": "Pi 3",
+          "note": "infinitive construct with ב: a temporal clause"
+        },
+        {
+          "id": "28:6.17",
+          "gloss": "him"
+        },
+        {
+          "id": "28:6.18",
+          "gloss": "and charged",
+          "note": "wayyiqtol of צוה"
+        },
+        {
+          "id": "28:6.19",
+          "gloss": "upon him",
+          "note": "עָלָיו: 'upon him', of a charge"
+        },
+        {
+          "id": "28:6.20",
+          "gloss": "saying",
+          "note": "לֵאמֹר: introduces the speech"
+        },
+        {
+          "id": "28:6.21",
+          "gloss": "not",
+          "note": "negative"
+        },
+        {
+          "id": "28:6.22",
+          "gloss": "you shall take",
+          "sense": "Qal 1",
+          "note": "yiqtol: the words of Isaac as reported; 'you' is Jacob"
+        },
+        {
+          "id": "28:6.23",
+          "gloss": "a wife",
+          "sense": "2"
+        },
+        {
+          "id": "28:6.24",
+          "gloss": "from the women of",
+          "sense": "2"
+        },
+        {
+          "id": "28:6.25",
+          "gloss": "Canaanite",
+          "sense": "2.a"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "28:6.1",
+            "28:6.2"
+          ],
+          "english": "Esau saw",
+          "literal": "'and-saw Esau'; the wayyiqtol opens the verse"
+        },
+        {
+          "tokens": [
+            "28:6.3",
+            "28:6.4",
+            "28:6.5",
+            "28:6.6",
+            "28:6.7"
+          ],
+          "english": "that Isaac had blessed Jacob",
+          "literal": "'that blessed Isaac [object] Jacob'; the qatal is past"
+        },
+        {
+          "tokens": [
+            "28:6.8",
+            "28:6.9",
+            "28:6.10",
+            "28:6.11",
+            "28:6.12",
+            "28:6.13",
+            "28:6.14",
+            "28:6.15"
+          ],
+          "english": "and had sent him to Paddan-aram to take a wife for himself from there,",
+          "literal": "'and-sent-him [object] to-Paddan Aram to-take for-him from-there wife'; the infinitive gives the purpose"
+        },
+        {
+          "tokens": [
+            "28:6.16",
+            "28:6.17"
+          ],
+          "english": "when he blessed him,",
+          "literal": "'in-blessing-him [object]'; the infinitive with ב gives the time of the charge"
+        },
+        {
+          "tokens": [
+            "28:6.18",
+            "28:6.19",
+            "28:6.20"
+          ],
+          "english": "and he charged him, saying,",
+          "literal": "'and-charged upon-him saying'"
+        },
+        {
+          "tokens": [
+            "28:6.21",
+            "28:6.22",
+            "28:6.23",
+            "28:6.24",
+            "28:6.25"
+          ],
+          "english": "\"You shall not take a wife from the Canaanite women.\"",
+          "literal": "'not you-take wife from-daughters-of Canaan'; the words are Isaac's, quoted by the narrator"
+        }
+      ],
+      "grammar": [
+        "The verse is narrative, so the quoted words are in double quotation marks; the words are Isaac's, given to Jacob, and 'you' is Jacob.",
+        "The infinitive לָקַחַת gives the purpose of the sending; the English 'to take' keeps the purpose.",
+        "The infinitive with בְּ (בְּבָרְכוֹ) is a temporal clause: the charge came as Isaac blessed.",
+        "The etnaḥta on אִשָּׁה (28:6.15) closes the first part of the verse, before the time clause and the charge."
+      ],
+      "commentary": [
+        {
+          "anchor": "radak:28:6:1",
+          "relation": "not-applicable",
+          "summary": "Radak: sight is the chief of the senses, so the other perceptions are asked of it; a remark on the verb's place among the senses, not a reading of the words."
+        },
+        {
+          "anchor": "radak:28:6:2",
+          "relation": "not-applicable",
+          "summary": "Radak: Jacob was not sent away to flee Esau; he was sent to take a wife there."
+        },
+        {
+          "anchor": "sforno:28:6:1",
+          "relation": "not-applicable",
+          "summary": "Sforno: Esau saw that when Isaac blessed Jacob he also charged him; the pack's text for this comment is cut off."
+        },
+        {
+          "anchor": "sforno:28:6:2",
+          "relation": "not-applicable",
+          "summary": "Sforno glosses לֹא with the verb it governs (יִקַּח); no reading of the words differs."
+        },
+        {
+          "anchor": "sforno:28:6:3",
+          "relation": "not-applicable",
+          "summary": "Sforno: the command was against Isaac's blessing; the pack's text for this comment is cut off."
+        }
+      ],
+      "readings": [],
+      "apparatus": [
+        "28:6.16: the WLC vocalizes בְּבָרֲכוֹ; the base text has בְּבָרְכוֹ. The English is the same either way."
+      ]
+    },
+    {
+      "ref": "28:7",
+      "english": "Jacob obeyed his father and his mother and went to Paddan-aram.",
+      "literal": "and-heard Jacob to his-father and to his-mother and-went Paddan-aram Aram.",
+      "tokens": [
+        {
+          "id": "28:7.1",
+          "gloss": "obeyed",
+          "sense": "Qal 1",
+          "note": "wayyiqtol of שמע with אֶל: 'hear to', 'obey'"
+        },
+        {
+          "id": "28:7.2",
+          "gloss": "Jacob"
+        },
+        {
+          "id": "28:7.3",
+          "gloss": "-",
+          "note": "the preposition אֶל with the verb: 'to'"
+        },
+        {
+          "id": "28:7.4",
+          "gloss": "his father",
+          "sense": "1"
+        },
+        {
+          "id": "28:7.5",
+          "gloss": "and",
+          "note": "and to"
+        },
+        {
+          "id": "28:7.6",
+          "gloss": "his mother",
+          "sense": "1"
+        },
+        {
+          "id": "28:7.7",
+          "gloss": "and went",
+          "sense": "Qal I.1",
+          "note": "wayyiqtol of הלך"
+        },
+        {
+          "id": "28:7.8",
+          "gloss": "Paddan"
+        },
+        {
+          "id": "28:7.9",
+          "gloss": "Aram"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "28:7.1",
+            "28:7.2",
+            "28:7.3",
+            "28:7.4",
+            "28:7.5",
+            "28:7.6"
+          ],
+          "english": "Jacob obeyed his father and his mother",
+          "literal": "'and-heard Jacob to his-father and to his-mother'; the idiom of hearing as obeying"
+        },
+        {
+          "tokens": [
+            "28:7.7",
+            "28:7.8",
+            "28:7.9"
+          ],
+          "english": "and went to Paddan-aram.",
+          "literal": "'and-went Paddan-aram Aram'"
+        }
+      ],
+      "grammar": [
+        "The idiom שָׁמַע אֶל is 'to hear to', which the English renders as 'obeyed' (the lexicon's Qal 1 sense).",
+        "The verse closes the section: Jacob's obedience and his going are the result of the sending in 28:5.",
+        "The wayyiqtol chain (heard, went) matches the chain of 28:5."
+      ],
+      "commentary": [
+        {
+          "anchor": "rashi:28:7:1",
+          "relation": "not-applicable",
+          "summary": "Rashi connects 28:7 with 28:6 and adds that the daughters of Canaan are evil and Esau then went to Ishmael; the second part is not the plain sense."
+        }
+      ],
+      "readings": [
+        {
+          "tokens": [
+            "28:7.1",
+            "28:7.2",
+            "28:7.3",
+            "28:7.4",
+            "28:7.5",
+            "28:7.6"
+          ],
+          "english": "Jacob accepted from his father and his mother",
+          "source": "onkelos:28:7:1",
+          "note": "Onkelos renders the verb as 'accepted' (וְקַבִּיל), the reception of his parents' word."
+        }
+      ]
+    }
+  ]
+}

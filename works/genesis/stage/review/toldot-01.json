@@ -1,0 +1,627 @@
+{
+ "unit": "toldot-01",
+ "model": "sonnet",
+ "summary": "The unit is sound in sense. The worst fault is a misreading of Ibn Ezra at 25:23 (ורב 'is the agent', not a verb): the summary, the relation and the reading 'and grow great' were wrong and are replaced by the readings the grammar allows. Several Ibn Ezra summaries misplaced his remarks (25:21, 25:22), the sense of זֶה at 25:22 was wrong, the Radak report on the ketiv at 25:23 was wrong, and 25:24, 25:25 and 25:26 had stilted English. Readings were added at 25:22, 25:23 and 25:26, and a context note at 25:23.",
+ "patches": [
+  {
+   "ref": "25:19",
+   "path": "grammar",
+   "value": [
+    "The etnaḥta on אַבְרָהָם (25:19.5) divides the verse: the first half names the line, the second states the descent.",
+    "The toledot formula (תּוֹלְדֹת, construct plural) heads an account of a man's line; here it opens the account of Isaac's line, with Esau and Jacob to follow.",
+    "הוֹלִיד is a hifil perfect, 3rd masculine singular, of יָלַד; the name Abraham is repeated in the second half, where a pronoun could have stood."
+   ],
+   "severity": "style",
+   "reason": "The note gave a purpose ('so that the descent is stated without a pronoun') that the text does not state; Ramban gives a different reason for the repetition."
+  },
+  {
+   "ref": "25:19",
+   "path": "commentary:ibn-ezra:25:19:1.summary",
+   "value": "Ibn Ezra: after the Ishmael genealogy the verse returns to Isaac's line, Esau and Jacob. Some say hôlîd means that Isaac resembled his father, so that all who saw him would testify that Abraham begot him (an account of the event, kept in the notes); some say it means 'grew and multiplied', as in 'were born on Joseph's knees' (Genesis 50:23), and the witness is 'he sent them away from Isaac his son' (25:6). The English keeps the verb's plain sense, 'fathered'.",
+   "severity": "style",
+   "reason": "The summary left out the proof Ibn Ezra prints and said the printed text was cut off, though the printed comment ends with that proof."
+  },
+  {
+   "ref": "25:19",
+   "path": "readings",
+   "value": [
+    {
+     "tokens": [
+      "25:19.6",
+      "25:19.7",
+      "25:19.8",
+      "25:19.9"
+     ],
+     "english": "Abraham raised Isaac",
+     "source": "ibn-ezra:25:19:1",
+     "note": "Ibn Ezra's second 'some say': hôlîd as 'made grow and increase' (cf. Genesis 50:23); his witness is 25:6, where Isaac is already called Abraham's son. The first 'some say' (Isaac resembled his father) explains the event, not the word."
+    }
+   ],
+   "severity": "style",
+   "reason": "The note now carries Ibn Ezra's witness and why the resemblance explanation is not a reading."
+  },
+  {
+   "ref": "25:21",
+   "path": "commentary:ibn-ezra:25:21:1.summary",
+   "value": "Ibn Ezra: וַיֶּעְתַּר is from the qal, since 'Entreat the LORD' (Exodus 8:4, הַעְתִּירוּ) is the hifil; he adds that its sense is that the LORD was pleased with their words, which goes with the hifil he has just cited. The English 'prayed' is the qal.",
+   "severity": "error",
+   "reason": "The summary attached the sense 'God was pleased' to the qal וַיֶּעְתַּר; in the comment it comes after the hifil of Exodus 8:4, and Ibn Ezra's own word for the niphal is in the next comment."
+  },
+  {
+   "ref": "25:21",
+   "path": "commentary:ibn-ezra:25:21:2.summary",
+   "value": "Ibn Ezra: וַיֵּעָתֶר is from the niphal and means 'and he was appeased' (וְיִתְרַצֶּה). The English 'answered him' gives the outcome; 'was pleased with him' is in the readings.",
+   "severity": "style",
+   "reason": "'(or vayyitratseh)' read as if it were a variant spelling; it is Ibn Ezra's Hebrew gloss of the word."
+  },
+  {
+   "ref": "25:21",
+   "path": "commentary:radak:25:21:2.summary",
+   "value": "Radak: לְנֹכַח אִשְׁתּוֹ is 'on account of his wife', so that he need not take another wife to bear him a child. The English keeps 'opposite'; the reading is in the readings.",
+   "severity": "style",
+   "reason": "The ruling stated no content of the comment."
+  },
+  {
+   "ref": "25:22",
+   "path": "token:25:22.8.sense",
+   "value": "4",
+   "severity": "error",
+   "reason": "After an interrogative (לָמָּה) זֶה is the enclitic of BDB sense 4, not the demonstrative standing alone (sense 1)."
+  },
+  {
+   "ref": "25:22",
+   "path": "token:25:22.8.gloss",
+   "value": "like this",
+   "severity": "style",
+   "reason": "Plain English for Ibn Ezra's 'in this unusual pregnancy'; 'thus' is stilted."
+  },
+  {
+   "ref": "25:22",
+   "path": "token:25:22.8.note",
+   "value": "Literally 'this'; after the question word זֶה is enclitic and gives the question force (BDB sense 4). Ibn Ezra takes it as pointing to the pregnancy: 'why am I in this state'.",
+   "severity": "style",
+   "reason": "Note matches the sense."
+  },
+  {
+   "ref": "25:22",
+   "path": "english",
+   "value": "The children struggled together within her; and she said, \"If so, why am I like this?\" She went to seek the LORD.",
+   "severity": "style",
+   "reason": "'why am I thus' is archaic; the sense is Ibn Ezra's."
+  },
+  {
+   "ref": "25:22",
+   "path": "phrases",
+   "value": [
+    {
+     "tokens": [
+      "25:22.1",
+      "25:22.2",
+      "25:22.3"
+     ],
+     "english": "The children struggled together within her",
+     "literal": "and-struggled the-children within-her; the reciprocal stem"
+    },
+    {
+     "tokens": [
+      "25:22.4",
+      "25:22.5",
+      "25:22.6"
+     ],
+     "english": "and she said If so",
+     "literal": "and-said if so; the speech opens in this verse"
+    },
+    {
+     "tokens": [
+      "25:22.7",
+      "25:22.8",
+      "25:22.9"
+     ],
+     "english": "why am I like this",
+     "literal": "why this I; the speech closes in this verse"
+    },
+    {
+     "tokens": [
+      "25:22.10",
+      "25:22.11",
+      "25:22.12",
+      "25:22.13"
+     ],
+     "english": "She went to seek the LORD",
+     "literal": "and-went to-seek object-marker the-LORD"
+    }
+   ],
+   "severity": "style",
+   "reason": "The new English changed the third phrase."
+  },
+  {
+   "ref": "25:22",
+   "path": "note",
+   "value": "Her speech opens and closes within this verse. 'Like this' is the English of זֶה after the question word; the literal line gives 'this I'.",
+   "severity": "style",
+   "reason": "The old note spoke of 'the first verse of the quotation', which is not the case here."
+  },
+  {
+   "ref": "25:22",
+   "path": "commentary:ibn-ezra:25:22:1.summary",
+   "value": "Ibn Ezra: וַיִּתְרֹצְצוּ is from מְרוּצָה, running, with the tsade doubled, as in 'like lightnings they run' (Nahum 2:5). The children are called 'sons' for what they were to become, as 'you strip the clothes of the naked' (Job 22:6). She asked women who had given birth whether this had happened to them, and they said no. The English keeps the lexicon's root רצץ in 'struggled together'; the reading 'ran' is in the readings. The questioning of the women is an account of the event and goes in the notes.",
+   "severity": "error",
+   "reason": "The summary called the remark on 'sons' a homily, which it is not (it is a remark on the word), and it left out the women, who are in this comment and not in the next."
+  },
+  {
+   "ref": "25:22",
+   "path": "commentary:ibn-ezra:25:22:2.summary",
+   "value": "Ibn Ezra: 'if so' means 'if the matter and the custom are so'; 'why am I thus' means 'why am I in an unusual pregnancy'. The English 'If so, why am I like this?' carries his sense; the reading is in the readings.",
+   "severity": "error",
+   "reason": "The women are in the first comment (25:22:1), not this one."
+  },
+  {
+   "ref": "25:22",
+   "path": "readings",
+   "value": [
+    {
+     "tokens": [
+      "25:22.1",
+      "25:22.2",
+      "25:22.3"
+     ],
+     "english": "The children ran within her",
+     "source": "ibn-ezra:25:22:1",
+     "note": "Ibn Ezra's reading of the root as 'run' (merotsah). The lexicon root is 'crush'."
+    },
+    {
+     "tokens": [
+      "25:22.4",
+      "25:22.5",
+      "25:22.6"
+     ],
+     "english": "If the matter and custom are so",
+     "source": "ibn-ezra:25:22:2",
+     "note": "Ibn Ezra: 'if so' refers to the matter and the custom."
+    },
+    {
+     "tokens": [
+      "25:22.10",
+      "25:22.11",
+      "25:22.12",
+      "25:22.13"
+     ],
+     "english": "she went to inquire of the LORD",
+     "source": "rashi:25:22:5",
+     "note": "Rashi: she went to learn what would become of her; the verb here as 'consult'.",
+     "senses": [
+      {
+       "id": "25:22.11",
+       "sense": "Qal 2"
+      }
+     ]
+    },
+    {
+     "tokens": [
+      "25:22.7",
+      "25:22.8",
+      "25:22.9"
+     ],
+     "english": "why do I live?",
+     "source": "ramban:25:22:1",
+     "note": "Ramban's own reading: 'if it is to be so for me, why am I in the world?' (compare Job 10:19). He rejects Rashi and Ibn Ezra here."
+    },
+    {
+     "tokens": [
+      "25:22.7",
+      "25:22.8",
+      "25:22.9"
+     ],
+     "english": "why do I long and pray for this?",
+     "source": "rashi:25:22:3",
+     "note": "Rashi supplies a verb: 'the pain of pregnancy is great; why do I long and pray for it?' Ramban rejects it."
+    }
+   ],
+   "severity": "question",
+   "reason": "Ramban and Rashi read the words of her question differently from the English; both are readings of אָנֹכִי with an understood predicate and were missing."
+  },
+  {
+   "ref": "25:23",
+   "path": "commentary:ibn-ezra:25:23:1.summary",
+   "value": "Ibn Ezra: the word came through a prophet, or from Abraham himself, who did not die until her sons were fifteen. The text names the LORD as the speaker; the English keeps 'The LORD said', and the means of the word goes in the notes.",
+   "severity": "error",
+   "reason": "The sons were Rebekah's and Abraham's grandsons, not 'his sons'; 'about' is not in the text."
+  },
+  {
+   "ref": "25:23",
+   "path": "commentary:ibn-ezra:25:23:2.relation",
+   "value": "follows",
+   "severity": "error",
+   "reason": "Ibn Ezra's הוא הפועל means that רַב is the agent (the subject), with 'a son honours a father' (Malachi 1:6) as the model; he does not call it a verb. That is the English's reading."
+  },
+  {
+   "ref": "25:23",
+   "path": "commentary:ibn-ezra:25:23:2.summary",
+   "value": "Ibn Ezra: ורב is the agent (הוא הפועל), the one who serves, as in 'a son honours a father' (Malachi 1:6), where the subject comes first and there is no object marker; he promises to explain the verse further. So the older serves the younger. The morphology parses רַב as an adjective, and the English 'the older shall serve the younger' follows him.",
+   "severity": "error",
+   "reason": "The summary said Ibn Ezra reads רַב as a verb. הפועל is the agent of the clause; Radak uses the same term for the subject."
+  },
+  {
+   "ref": "25:23",
+   "path": "readings",
+   "value": [
+    {
+     "tokens": [
+      "25:23.7",
+      "25:23.8"
+     ],
+     "english": "two kingdoms",
+     "source": "rashi:25:23:3",
+     "note": "Rashi: le'om means only a kingdom. The English keeps 'peoples', the usual sense of the word."
+    },
+    {
+     "tokens": [
+      "25:23.14",
+      "25:23.15",
+      "25:23.16"
+     ],
+     "english": "the younger shall serve the older",
+     "source": "radak:25:23:10",
+     "note": "Radak: with no object marker the grammar does not say who serves whom; the agent usually comes first, which gives the English, but he notes that the order does not settle it."
+    },
+    {
+     "tokens": [
+      "25:23.14",
+      "25:23.15",
+      "25:23.16"
+     ],
+     "english": "the greater shall serve the lesser",
+     "source": "radak:25:23:11",
+     "note": "רַב is 'great' and צָעִיר 'small'; Radak takes רַב as great in the time of coming out, that is, older."
+    }
+   ],
+   "severity": "error",
+   "reason": "The reading 'and grow great' rested on a misreading of Ibn Ezra's הפועל and is removed. The readings the grammar allows are the reverse order and 'great' against 'small'."
+  },
+  {
+   "ref": "25:23",
+   "path": "apparatus",
+   "value": [
+    "25:23.5 ketiv reads גיים; the qere, the base text, is גוֹיִם, 'nations', and the English translates it. Rashi and Radak report the rabbinic reading of the ketiv (Avodah Zarah 11a), taking it as 'proud ones' (גֵּאִים) and applying it to Rabbi and Antoninus; Radak takes the qere as the plain sense."
+   ],
+   "severity": "error",
+   "reason": "Radak does not himself read the ketiv as 'proud'; he reports the rabbis' derash."
+  },
+  {
+   "ref": "25:23",
+   "path": "context",
+   "value": [
+    "The two nations are taken in the following text to be Edom, descended from Esau, and Israel, descended from Jacob (see 25:30 and chapter 36); the oracle speaks of peoples, not only of two men."
+   ],
+   "severity": "question",
+   "reason": "A reader needs to know who the two nations are; the text itself says so."
+  },
+  {
+   "ref": "25:24",
+   "path": "english",
+   "value": "Her days to give birth were complete, and look, there were twins in her womb.",
+   "severity": "style",
+   "reason": "The old English was a broken sentence ('When ..., and look, there were ...')."
+  },
+  {
+   "ref": "25:24",
+   "path": "phrases",
+   "value": [
+    {
+     "tokens": [
+      "25:24.1",
+      "25:24.2",
+      "25:24.3"
+     ],
+     "english": "Her days to give birth were complete",
+     "literal": "and-were-full her-days to-give-birth"
+    },
+    {
+     "tokens": [
+      "25:24.4",
+      "25:24.5",
+      "25:24.6"
+     ],
+     "english": "and look, there were twins in her womb",
+     "literal": "and-look twins in-her-womb; 'there were' is the existential of look"
+    }
+   ],
+   "severity": "style",
+   "reason": "The new English changed the phrases."
+  },
+  {
+   "ref": "25:24",
+   "path": "commentary:ibn-ezra:25:24:1.summary",
+   "value": "Ibn Ezra: תוֹמִם lacks the alef of its root (תְּאוֹמִים), as the alef is missing in שֵׁרִיתִךְ in Jeremiah 15:11, which he explains as 'I set your remnant (שְׁאֵרִיתֵךְ) for good'. The English 'twins' is the word.",
+   "severity": "style",
+   "reason": "The old summary added 'the meaning is twins', which the comment does not say, and left the Jeremiah example unexplained."
+  },
+  {
+   "ref": "25:25",
+   "path": "token:25:25.4.gloss",
+   "value": "all of him",
+   "severity": "style",
+   "reason": "Matches the new English."
+  },
+  {
+   "ref": "25:25",
+   "path": "english",
+   "value": "The first came out red, all of him hair, like a cloak; and they called his name Esau.",
+   "severity": "error",
+   "reason": "'all over hair like a cloak' is not English for Ibn Ezra's grouping, 'all of him hair, like a cloak'."
+  },
+  {
+   "ref": "25:25",
+   "path": "phrases",
+   "value": [
+    {
+     "tokens": [
+      "25:25.1",
+      "25:25.2",
+      "25:25.3"
+     ],
+     "english": "The first came out red",
+     "literal": "and-came-out the-first red"
+    },
+    {
+     "tokens": [
+      "25:25.4",
+      "25:25.5",
+      "25:25.6"
+     ],
+     "english": "all of him hair, like a cloak",
+     "literal": "all-of-him as-cloak hair; Ibn Ezra's grouping, the cloak is the comparison for 'all of him hair'"
+    },
+    {
+     "tokens": [
+      "25:25.7",
+      "25:25.8",
+      "25:25.9"
+     ],
+     "english": "and they called his name Esau",
+     "literal": "and-they-called his-name Esau"
+    }
+   ],
+   "severity": "error",
+   "reason": "The new English changed the phrase."
+  },
+  {
+   "ref": "25:25",
+   "path": "readings",
+   "value": [
+    {
+     "tokens": [
+      "25:25.4",
+      "25:25.5",
+      "25:25.6"
+     ],
+     "english": "all of him like a cloak of hair",
+     "source": "rashi:25:25:2",
+     "note": "Rashi (and the 'others' of Ibn Ezra) takes כְּאַדֶּרֶת as the construct of שֵׂעָר, as the vowels allow: 'a hairy cloak'."
+    }
+   ],
+   "severity": "style",
+   "reason": "Matches the English line."
+  },
+  {
+   "ref": "25:25",
+   "path": "grammar",
+   "value": [
+    "The ordinal הָרִאשׁוֹן is the subject of וַיֵּצֵא; the verb is third masculine singular.",
+    "The etnaḥta on שֵׂעָר (25.6) divides the verse: the description of the body, then the naming; the zaqef on אַדְמוֹנִי (25.3) sets off 'red'.",
+    "The plural וַיִּקְרְאוּ has no stated subject; 'they' is the verb's person, and the English does not name the callers."
+   ],
+   "severity": "error",
+   "reason": "The main division of the verse is the etnaḥta on שֵׂעָר, not the zaqef on אַדְמוֹנִי."
+  },
+  {
+   "ref": "25:25",
+   "path": "commentary:ibn-ezra:25:25:3.summary",
+   "value": "Ibn Ezra: the callers are 'those who saw him' (רואיו), so the subject is the onlookers; he adds that perhaps the sense is an act in itself (מעשה בפני עצמו). He calls the birth a great wonder, because every child comes out in the afterbirth that covers him, and here both afterbirths opened at one moment: an account of the event, kept in the notes.",
+   "severity": "style",
+   "reason": "The summary left out his 'perhaps its meaning is a separate act'."
+  },
+  {
+   "ref": "25:26",
+   "path": "english",
+   "value": "After that his brother came out, and his hand was holding on to Esau's heel; and he called his name Jacob. Now Isaac was sixty years old when they were born.",
+   "severity": "style",
+   "reason": "'grasping at' suggests a reach that missed; אָחַז with בְּ is take hold of."
+  },
+  {
+   "ref": "25:26",
+   "path": "token:25:26.6.gloss",
+   "value": "holding on",
+   "severity": "style",
+   "reason": "Matches the new English."
+  },
+  {
+   "ref": "25:26",
+   "path": "token:25:26.7.gloss",
+   "value": "to the heel of",
+   "severity": "style",
+   "reason": "Matches the new English."
+  },
+  {
+   "ref": "25:26",
+   "path": "token:25:26.1.note",
+   "value": "'and-after'; with כֵּן ('so') the phrase is 'after that'.",
+   "severity": "style",
+   "reason": "The note had a stray 'kkn'."
+  },
+  {
+   "ref": "25:26",
+   "path": "phrases",
+   "value": [
+    {
+     "tokens": [
+      "25:26.1",
+      "25:26.2"
+     ],
+     "english": "After that",
+     "literal": "and-after so"
+    },
+    {
+     "tokens": [
+      "25:26.3",
+      "25:26.4"
+     ],
+     "english": "his brother came out",
+     "literal": "came-out his-brother"
+    },
+    {
+     "tokens": [
+      "25:26.5",
+      "25:26.6"
+     ],
+     "english": "and his hand was holding on",
+     "literal": "and-his-hand grasping; the participle takes the English copula"
+    },
+    {
+     "tokens": [
+      "25:26.7",
+      "25:26.8"
+     ],
+     "english": "to Esau's heel",
+     "literal": "at-heel-of Esau"
+    },
+    {
+     "tokens": [
+      "25:26.9",
+      "25:26.10",
+      "25:26.11"
+     ],
+     "english": "and he called his name Jacob",
+     "literal": "and-called his-name Jacob"
+    },
+    {
+     "tokens": [
+      "25:26.12",
+      "25:26.13",
+      "25:26.14",
+      "25:26.15"
+     ],
+     "english": "Now Isaac was sixty years old",
+     "literal": "and-Isaac son-of sixty years; 'was' is the copula"
+    },
+    {
+     "tokens": [
+      "25:26.16",
+      "25:26.17"
+     ],
+     "english": "when they were born",
+     "literal": "in-bearing them; the object is the subject of the English passive"
+    }
+   ],
+   "severity": "style",
+   "reason": "The new English changed the phrases."
+  },
+  {
+   "ref": "25:26",
+   "path": "commentary:ibn-ezra:25:26:1.summary",
+   "value": "Ibn Ezra: the one who called his name was 'the caller' (an unnamed person), or Isaac his father. The English keeps the unnamed 'he'; 'Isaac called his name Jacob' is in the readings.",
+   "severity": "style",
+   "reason": "'The caller, left unnamed' was unclear."
+  },
+  {
+   "ref": "25:26",
+   "path": "readings",
+   "value": [
+    {
+     "tokens": [
+      "25:26.9",
+      "25:26.10",
+      "25:26.11"
+     ],
+     "english": "and Isaac called his name Jacob",
+     "source": "ibn-ezra:25:26:1",
+     "note": "Ibn Ezra's alternative: the father, Isaac, is the one who named him. The English leaves the subject as the verb's third person."
+    },
+    {
+     "tokens": [
+      "25:26.9",
+      "25:26.10",
+      "25:26.11"
+     ],
+     "english": "and God called his name Jacob",
+     "source": "rashi:25:26:3",
+     "note": "Rashi's first reading takes the unnamed subject to be the Holy One; his second is the father (Ibn Ezra's, too)."
+    }
+   ],
+   "severity": "style",
+   "reason": "Rashi names a second subject the verb allows."
+  }
+ ],
+ "verdicts": [
+  {
+   "anchor": "ibn-ezra:25:19:1",
+   "verdict": "consistent",
+   "comment": "fathered is the plain sense; the other readings are recorded"
+  },
+  {
+   "anchor": "ibn-ezra:25:20:1",
+   "verdict": "consistent",
+   "comment": "Paddan-aram as a place name does not deny 'field'; the reading is recorded"
+  },
+  {
+   "anchor": "ibn-ezra:25:20:2",
+   "verdict": "not-applicable",
+   "comment": "a remark on why Laban is named"
+  },
+  {
+   "anchor": "ibn-ezra:25:21:1",
+   "verdict": "consistent",
+   "comment": "prayed is the qal"
+  },
+  {
+   "anchor": "ibn-ezra:25:21:2",
+   "verdict": "consistent",
+   "comment": "answered him gives the niphal's outcome; 'was pleased' is recorded"
+  },
+  {
+   "anchor": "ibn-ezra:25:22:1",
+   "verdict": "consistent",
+   "comment": "struggled together does not decide between crush and run; the reading is recorded"
+  },
+  {
+   "anchor": "ibn-ezra:25:22:2",
+   "verdict": "consistent",
+   "comment": "like this carries his sense of the pregnancy"
+  },
+  {
+   "anchor": "ibn-ezra:25:23:1",
+   "verdict": "consistent",
+   "comment": "the English names the LORD as the text does; the prophet is a note"
+  },
+  {
+   "anchor": "ibn-ezra:25:23:2",
+   "verdict": "consistent",
+   "comment": "he takes רב as the agent, 'the older serves the younger', as the English does; he does not call it a verb"
+  },
+  {
+   "anchor": "ibn-ezra:25:24:1",
+   "verdict": "consistent",
+   "comment": ""
+  },
+  {
+   "anchor": "ibn-ezra:25:25:1",
+   "verdict": "consistent",
+   "comment": ""
+  },
+  {
+   "anchor": "ibn-ezra:25:25:2",
+   "verdict": "consistent",
+   "comment": "the new English follows his grouping more exactly"
+  },
+  {
+   "anchor": "ibn-ezra:25:25:3",
+   "verdict": "consistent",
+   "comment": "they called: the onlookers"
+  },
+  {
+   "anchor": "ibn-ezra:25:26:1",
+   "verdict": "consistent",
+   "comment": "the unnamed he allows both"
+  }
+ ]
+}
