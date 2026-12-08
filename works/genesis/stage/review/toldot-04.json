@@ -1,0 +1,284 @@
+{
+ "unit": "toldot-04",
+ "model": "sonnet",
+ "summary": "A careful unit: the glosses, literal lines and Ibn Ezra rulings stand, and the English is sound. The faults are in the summaries and notes: Radak's 26:15 comment (Abimelech's death omitted), Ramban's list of animals (donkey named twice), Radak's 'plays' given as 'mocks', and a false note on 26:15 about a construct. One sense is wrong (26:15.5 עבד). 'A hundred measures' (26:12) is the plain rendering of the word in Ibn Ezra's sense, with 'hundredfold' added to readings; the Philistines and camels are added to context at 26:14.",
+ "patches": [
+  {
+   "ref": "26:9",
+   "path": "note",
+   "value": "Both speeches are complete inside this verse, so the quotation marks close here. The Hebrew's 'surely' (אַךְ) is kept as 'Surely' in the English; Radak's contrast 'but' is in readings.",
+   "severity": "style",
+   "reason": "The note said Radak's 'surely'; Radak reads אַךְ as 'but' (אֲבָל)."
+  },
+  {
+   "ref": "26:9",
+   "path": "commentary:radak:26:9:1.summary",
+   "value": "Radak: אַךְ here means 'but' (אֲבָל), as in 'But keep my sabbaths' (Exodus 31:13) and 'But if a day or two' (Exodus 21:21): she is not your sister as you said, since you were playing (מְצַחֵק) with her, and no man plays with his sister.",
+   "severity": "error",
+   "reason": "The summary has 'mocks' for מְצַחֵק; Radak's word is playing, and the Hebrew gives the two proof verses."
+  },
+  {
+   "ref": "26:10",
+   "path": "english",
+   "value": "Then Abimelech said, \"What is this you have done to us? One of the people almost lay with your wife, and you would have brought guilt upon us.\"",
+   "severity": "style",
+   "reason": "'Almost one of the people lay' puts the adverb on the noun; the Hebrew כִּמְעַט belongs to the verb: one of the people almost lay."
+  },
+  {
+   "ref": "26:10",
+   "path": "phrases",
+   "value": [
+    {
+     "tokens": [
+      "26:10.1",
+      "26:10.2"
+     ],
+     "english": "Then Abimelech said",
+     "literal": "and-said Abimelech"
+    },
+    {
+     "tokens": [
+      "26:10.3",
+      "26:10.4",
+      "26:10.5",
+      "26:10.6"
+     ],
+     "english": "What is this you have done to us?",
+     "literal": "what this you-did to-us"
+    },
+    {
+     "tokens": [
+      "26:10.7",
+      "26:10.8",
+      "26:10.9",
+      "26:10.10"
+     ],
+     "english": "One of the people almost lay",
+     "literal": "almost lay one of-the-people"
+    },
+    {
+     "tokens": [
+      "26:10.11",
+      "26:10.12"
+     ],
+     "english": "with your wife",
+     "literal": "[object] your-wife"
+    },
+    {
+     "tokens": [
+      "26:10.13",
+      "26:10.14",
+      "26:10.15"
+     ],
+     "english": "and you would have brought guilt upon us",
+     "literal": "and-you-brought upon-us guilt"
+    }
+   ],
+   "severity": "style",
+   "reason": "The English changed, so the fragment changes with it."
+  },
+  {
+   "ref": "26:11",
+   "path": "literal",
+   "value": "and-commanded Abimelech [object] all the-people to-say the-one-touching in-the-man the-this and-in-his-wife die-surely he-shall-be-put-to-death",
+   "severity": "style",
+   "reason": "ובאשתו is וּ + בְּ: 'and-in', as בָּאִישׁ is 'in-the-man'; the literal had 'and-with'."
+  },
+  {
+   "ref": "26:11",
+   "path": "token:26:11.8.gloss",
+   "value": "the man",
+   "severity": "style",
+   "reason": "The gloss 'this man' repeats the 'this' of 26:11.9 (הַזֶּה)."
+  },
+  {
+   "ref": "26:12",
+   "path": "readings",
+   "value": [
+    {
+     "tokens": [
+      "26:12.8",
+      "26:12.9"
+     ],
+     "english": "a hundred for the one they estimated",
+     "source": "rashi:26:12:4",
+     "senses": [],
+     "note": "Rashi: the word is an estimate; the field gave a hundred for the one estimated."
+    },
+    {
+     "tokens": [
+      "26:12.8",
+      "26:12.9"
+     ],
+     "english": "a hundred parts more than they had estimated",
+     "source": "radak:26:12:1",
+     "senses": [],
+     "note": "Radak: the yield exceeded the estimate by a hundred parts."
+    },
+    {
+     "tokens": [
+      "26:12.8",
+      "26:12.9"
+     ],
+     "english": "a hundredfold, a hundred times the measure of the seed",
+     "source": "ibn-ezra:26:12:1",
+     "senses": [],
+     "note": "Ibn Ezra, following the sages: שְׁעָרִים is measure (שִׁיעוּר), and Isaac found a hundred of the measure of the seed. Onkelos has 'one to a hundred'. The English 'a hundred measures' keeps the word and leaves open what was measured; this is the same word, read as a ratio to the seed."
+    }
+   ],
+   "severity": "question",
+   "reason": "'Hundredfold' is how Ibn Ezra and Onkelos take the measure; a reader of 'a hundred measures' needs it beside the English."
+  },
+  {
+   "ref": "26:13",
+   "path": "commentary:ibn-ezra:26:13:1.summary",
+   "value": "Ibn Ezra: וְגָדֵל is a past verb (פועל עבר), 'and he grew'.",
+   "severity": "style",
+   "reason": "Ibn Ezra's comment is two words; 'not a participle' is the summary's inference."
+  },
+  {
+   "ref": "26:13",
+   "path": "commentary:radak:26:13:3.summary",
+   "value": "Radak: וְגָדֵל is an adjective or an infinitive (תֹּאַר אוֹ מָקוֹר), like וּבָשֵׁל מְבֻשָּׁל (Exodus 12:9): he kept on increasing in his wealth every day until he was very great.",
+   "severity": "style",
+   "reason": "'Not a past verb' is not in Radak's words; the proof verse is."
+  },
+  {
+   "ref": "26:14",
+   "path": "commentary:ramban:26:14:1.summary",
+   "value": "Ramban: מִקְנֶה includes she-donkeys, camels and donkeys, and עֲבֻדָּה is male and female servants. The verse names no silver or gold, unlike the account of Abraham, because his greatness in the land of the Philistines lay in livestock and servants; the Philistines envied him for that.",
+   "severity": "error",
+   "reason": "'Donkeys, camels and asses' names the donkey twice; Ramban has אֲתוֹנוֹת (she-donkeys) and חֲמוֹרִים (donkeys). The reason he gives for the omission was missing."
+  },
+  {
+   "ref": "26:14",
+   "path": "readings",
+   "value": [
+    {
+     "tokens": [
+      "26:14.7",
+      "26:14.8"
+     ],
+     "english": "a great work",
+     "source": "rashi:26:14:1",
+     "senses": [],
+     "note": "Rashi: a great work (פְּעֻלָּה רַבָּה), not servants."
+    },
+    {
+     "tokens": [
+      "26:14.7",
+      "26:14.8"
+     ],
+     "english": "great work on the land",
+     "source": "radak:26:14:2",
+     "senses": [],
+     "note": "Radak: great labour on the land."
+    },
+    {
+     "tokens": [
+      "26:14.7"
+     ],
+     "english": "ground made ready to be worked",
+     "source": "sforno:26:14:1",
+     "senses": [],
+     "note": "Sforno: the land prepared for tilling."
+    },
+    {
+     "tokens": [
+      "26:14.3",
+      "26:14.4",
+      "26:14.5",
+      "26:14.6"
+     ],
+     "english": "flocks of sheep and goats, and herds of cattle, and also she-donkeys, camels and donkeys",
+     "source": "ramban:26:14:1",
+     "senses": [],
+     "note": "Ramban: the livestock also includes she-donkeys, camels and donkeys."
+    }
+   ],
+   "severity": "error",
+   "reason": "The Ramban reading repeated 'donkeys' and 'asses'."
+  },
+  {
+   "ref": "26:14",
+   "path": "context",
+   "value": [
+    "The verse counts Isaac's wealth in livestock and servants and names no silver or gold, unlike the account of Abraham.",
+    "The Philistines of the coast are generally dated to a settlement about the twelfth century BCE, later than the usual date of the patriarchs. Whether Genesis uses the name for an earlier people of the coast or in the form of a later time is disputed; the English renders the text's word.",
+    "Ramban's list includes camels. Whether camels were kept as livestock in the patriarchal period is disputed; the verse itself does not name them."
+   ],
+   "severity": "question",
+   "reason": "The Philistines and the camels are matters in dispute that a reader needs named."
+  },
+  {
+   "ref": "26:15",
+   "path": "token:26:15.5.sense",
+   "value": "1",
+   "severity": "error",
+   "reason": "'the servants of his father' are slaves or servants of a man (sense 1); sense 3 is 'servants, worshippers' of God."
+  },
+  {
+   "ref": "26:15",
+   "path": "note",
+   "value": "Ibn Ezra's comment on this verse, as the pack gives it, stops after its heading, so it gives no reading of the words to follow or decline. The English follows the plain syntax: the object 'all the wells' stands first, resumed by the suffix on both verbs. Rashi's reason for the stopping is not in the English.",
+   "severity": "error",
+   "reason": "The note said the English 'reads the plain construct of the wells'; הַבְּאֵרוֹת is plural with the article, not a construct."
+  },
+  {
+   "ref": "26:15",
+   "path": "commentary:rashi:26:15:1.summary",
+   "value": "Rashi: סִתְּמוּם means 'stopped up' (as the Targum has it, טַמּוֹנוּן, a word of stopping; in the Talmud 'it stops up the heart'). He gives the cause: they said, 'the wells are a stumbling-block for us because of the armies that come against us'. The English does not state it.",
+   "severity": "style",
+   "reason": "The cause is that the wells are an obstacle to them against invading armies, not only that they feared the armies."
+  },
+  {
+   "ref": "26:15",
+   "path": "commentary:radak:26:15:1.summary",
+   "value": "Radak: after Abraham died they no longer feared Isaac, and Abimelech, who had a covenant with Abraham and had given back the wells to him, had died. Why did they stop them up? They said: perhaps today or tomorrow Isaac's strength will grow like his father's and he will take them, so they stopped them: neither for him nor for us.",
+   "severity": "error",
+   "reason": "The summary made Abimelech the one who gave back the wells and left out that Radak says he had died, and the Philistines' reason in their own words."
+  },
+  {
+   "ref": "26:15",
+   "path": "commentary:ibn-ezra:26:15:1.summary",
+   "value": "The pack's text of Ibn Ezra's comment stops after its heading, 'smikhut (construct or adjacency) of wells in two ways'. It gives no reading of the words that the English could follow or decline.",
+   "severity": "style",
+   "reason": "סמיכות is not settled as 'construct' in a heading with no body; the summary should not decide it."
+  },
+  {
+   "ref": "26:16",
+   "path": "grammar",
+   "value": [
+    "לֵךְ is the imperative of הָלַךְ, 'go'. מֵעִמָּנוּ is 'from with us', rendered 'away from us'.",
+    "כִּי introduces the reason for the command: the perfect עָצַמְתָּ, 'you have become mighty', gives the cause.",
+    "Hebrew has no comparative form: מִמֶּנּוּ 'from us' after the verb gives 'mightier than we are'; 'are' is English grammar.",
+    "The etnaḥta on יִצְחָ֑ק (26:16.4) divides the verse: the narrative introduction | Abimelech's speech.",
+    "The speech is complete in this verse; the next verse (26:17) is narrative."
+   ],
+   "severity": "style",
+   "reason": "The note called the part before the etnaḥta 'the words to Isaac'; it is the narrative introduction, and the speech follows."
+  }
+ ],
+ "verdicts": [
+  {
+   "anchor": "ibn-ezra:26:12:1",
+   "verdict": "consistent",
+   "comment": "שְׁעָרִים as measure (שִׁיעוּר): 'a hundred measures' keeps it. 'A hundredfold' is his sense of the measure, now in readings."
+  },
+  {
+   "anchor": "ibn-ezra:26:13:1",
+   "verdict": "consistent",
+   "comment": "וְגָדֵל a past verb: 'and grew'."
+  },
+  {
+   "anchor": "ibn-ezra:26:14:1",
+   "verdict": "consistent",
+   "comment": "עֲבֻדָּה as servants, male and female: 'many servants'."
+  },
+  {
+   "anchor": "ibn-ezra:26:15:1",
+   "verdict": "not-applicable",
+   "comment": "The printed comment is a heading only and gives no reading of the words."
+  }
+ ]
+}
