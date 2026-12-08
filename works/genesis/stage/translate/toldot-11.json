@@ -1,0 +1,1584 @@
+{
+  "unit": "toldot-11",
+  "model": "haiku",
+  "segments": [
+    {
+      "ref": "27:30",
+      "english": "And it came about when Isaac had finished blessing Jacob, and it came about that Jacob had only just gone out from the presence of Isaac his father, and Esau his brother came in from his hunting.",
+      "literal": "and-it-was as-when finished Isaac to-bless [OBJ] Jacob, and-it-was only going-out went-out Jacob from-with face-of Isaac his-father, and-Esau his-brother came from-his-hunting",
+      "note": "Two wayyiqtol clauses carry the narrative. The infinitive absolute before the qatal is rendered 'only just gone out'.",
+      "tokens": [
+        {
+          "id": "27:30.1",
+          "gloss": "and it came about",
+          "sense": "Qal I.2.a.(1)",
+          "note": "wayyiqtol of הָיָה: 'it came about'"
+        },
+        {
+          "id": "27:30.2",
+          "gloss": "when",
+          "sense": "3"
+        },
+        {
+          "id": "27:30.3",
+          "gloss": "had finished",
+          "sense": "Pi 1.c"
+        },
+        {
+          "id": "27:30.4",
+          "gloss": "Isaac"
+        },
+        {
+          "id": "27:30.5",
+          "gloss": "blessing",
+          "sense": "Pi 3"
+        },
+        {
+          "id": "27:30.6",
+          "gloss": "-"
+        },
+        {
+          "id": "27:30.7",
+          "gloss": "Jacob",
+          "sense": "1"
+        },
+        {
+          "id": "27:30.8",
+          "gloss": "and it came about that",
+          "sense": "Qal I.2.a.(1)"
+        },
+        {
+          "id": "27:30.9",
+          "gloss": "only"
+        },
+        {
+          "id": "27:30.10",
+          "gloss": "just",
+          "sense": "Qal 1.a",
+          "note": "infinitive absolute before the qatal of the same verb: emphasis"
+        },
+        {
+          "id": "27:30.11",
+          "gloss": "had gone out",
+          "sense": "Qal 1.a"
+        },
+        {
+          "id": "27:30.12",
+          "gloss": "Jacob",
+          "sense": "1"
+        },
+        {
+          "id": "27:30.13",
+          "gloss": "from",
+          "sense": "4"
+        },
+        {
+          "id": "27:30.14",
+          "gloss": "the presence of",
+          "sense": "I.2.a"
+        },
+        {
+          "id": "27:30.15",
+          "gloss": "Isaac"
+        },
+        {
+          "id": "27:30.16",
+          "gloss": "his father",
+          "sense": "1"
+        },
+        {
+          "id": "27:30.17",
+          "gloss": "and Esau"
+        },
+        {
+          "id": "27:30.18",
+          "gloss": "his brother",
+          "sense": "1"
+        },
+        {
+          "id": "27:30.19",
+          "gloss": "came in",
+          "sense": "Qal 1"
+        },
+        {
+          "id": "27:30.20",
+          "gloss": "from his hunting"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "27:30.1",
+            "27:30.2",
+            "27:30.3",
+            "27:30.4",
+            "27:30.5",
+            "27:30.6",
+            "27:30.7"
+          ],
+          "english": "And it came about when Isaac had finished blessing Jacob",
+          "literal": "and-it-was as-when finished Isaac to-bless [OBJ] Jacob; the temporal clause of the narrative"
+        },
+        {
+          "tokens": [
+            "27:30.8",
+            "27:30.9",
+            "27:30.10",
+            "27:30.11",
+            "27:30.12",
+            "27:30.13",
+            "27:30.14",
+            "27:30.15",
+            "27:30.16"
+          ],
+          "english": "and it came about that Jacob had only just gone out from the presence of Isaac his father",
+          "literal": "and-it-was only going-out went-out Jacob from-with face-of Isaac his-father; the infinitive absolute stresses the verb"
+        },
+        {
+          "tokens": [
+            "27:30.17",
+            "27:30.18",
+            "27:30.19",
+            "27:30.20"
+          ],
+          "english": "and Esau his brother came in from his hunting",
+          "literal": "and-Esau his-brother came from-his-hunting"
+        }
+      ],
+      "grammar": [
+        "Two wayyiqtol clauses open the verse: וַיְהִי כַּאֲשֶׁר כִּלָּה is a temporal clause ('when he had finished'), and the second וַיְהִי begins the main clause.",
+        "The infinitive absolute יָצֹא before the qatal יָצָא repeats the verb for emphasis: 'had only just gone out'.",
+        "The second clause puts the verb before its subject (יָצָא יַעֲקֹב); the clause with וְעֵשָׂו introduces a new actor.",
+        "The etnaḥta on אָבִיו (27:30.16) divides the verse: Jacob's leaving, then Esau's arrival."
+      ],
+      "commentary": [
+        {
+          "anchor": "rashi:27:30:1",
+          "relation": "follows",
+          "summary": "Rashi: 'this one goes out and this one comes in'. The English keeps both movements: Jacob had just gone out, and Esau came in."
+        },
+        {
+          "anchor": "radak:27:30:1",
+          "relation": "follows",
+          "summary": "Radak: מִצֵּידוֹ stands for מִצּוּדוֹ, a noun in place of an infinitive, 'his hunting'. The English reads it so."
+        }
+      ],
+      "apparatus": [],
+      "context": [],
+      "readings": []
+    },
+    {
+      "ref": "27:31",
+      "english": "He too made savoury food and brought it to his father, and he said to his father, \"Let my father arise and eat from his son's game, so that you yourself may bless me.\"",
+      "literal": "and-he-made also he savoury-food and-he-brought to-his-father and-he-said to-his-father let-arise my-father and-let-eat from-game his-son for-the-sake-of will-bless-me your-nefesh",
+      "note": "Esau's speech in this verse is Jacob's request in the text: the subject of the yiqtol and the jussive is the father.",
+      "tokens": [
+        {
+          "id": "27:31.1",
+          "gloss": "made",
+          "sense": "Qal II.1"
+        },
+        {
+          "id": "27:31.2",
+          "gloss": "too"
+        },
+        {
+          "id": "27:31.3",
+          "gloss": "he",
+          "sense": "2"
+        },
+        {
+          "id": "27:31.4",
+          "gloss": "savoury food"
+        },
+        {
+          "id": "27:31.5",
+          "gloss": "and brought",
+          "sense": "Hiph 2"
+        },
+        {
+          "id": "27:31.6",
+          "gloss": "to his father",
+          "sense": "1"
+        },
+        {
+          "id": "27:31.7",
+          "gloss": "and he said",
+          "sense": "Qal 1"
+        },
+        {
+          "id": "27:31.8",
+          "gloss": "to his father",
+          "sense": "1"
+        },
+        {
+          "id": "27:31.9",
+          "gloss": "let arise",
+          "sense": "Qal 1",
+          "note": "jussive"
+        },
+        {
+          "id": "27:31.10",
+          "gloss": "my father",
+          "sense": "1"
+        },
+        {
+          "id": "27:31.11",
+          "gloss": "and eat",
+          "sense": "Qal 1",
+          "note": "yiqtol after the jussive; its subject is 'my father'"
+        },
+        {
+          "id": "27:31.12",
+          "gloss": "from the game"
+        },
+        {
+          "id": "27:31.13",
+          "gloss": "his son",
+          "sense": "1"
+        },
+        {
+          "id": "27:31.14",
+          "gloss": "so that"
+        },
+        {
+          "id": "27:31.15",
+          "gloss": "may bless me",
+          "sense": "Pi 3",
+          "note": "yiqtol of purpose with the feminine subject נַפְשְׁךָ"
+        },
+        {
+          "id": "27:31.16",
+          "gloss": "you yourself",
+          "sense": "4"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "27:31.1",
+            "27:31.2",
+            "27:31.3"
+          ],
+          "english": "He too made",
+          "literal": "and-made also he; the subject is the one of 27:30"
+        },
+        {
+          "tokens": [
+            "27:31.4",
+            "27:31.5",
+            "27:31.6"
+          ],
+          "english": "savoury food and brought it to his father",
+          "literal": "savoury-food and-brought to-his-father"
+        },
+        {
+          "tokens": [
+            "27:31.7",
+            "27:31.8"
+          ],
+          "english": "and he said to his father",
+          "literal": "and-said to-his-father"
+        },
+        {
+          "tokens": [
+            "27:31.9",
+            "27:31.10"
+          ],
+          "english": "Let my father arise",
+          "literal": "let-arise my-father; jussive"
+        },
+        {
+          "tokens": [
+            "27:31.11",
+            "27:31.12",
+            "27:31.13"
+          ],
+          "english": "and eat from his son's game",
+          "literal": "and-eat from-game his-son"
+        },
+        {
+          "tokens": [
+            "27:31.14",
+            "27:31.15",
+            "27:31.16"
+          ],
+          "english": "so that you yourself may bless me",
+          "literal": "for-the-sake-of will-bless-me your-nefesh; נֶפֶשׁ here is the man himself"
+        }
+      ],
+      "grammar": [
+        "The jussive יָקֻם and the yiqtol וְיֹאכַל give Esau's request: 'let my father arise and eat'. The subject of the yiqtol is the father.",
+        "בַּעֲבוּר (27:31.14), 'so that', opens a purpose clause. Its verb has the feminine subject נַפְשְׁךָ, so the English reads 'you yourself may bless me'.",
+        "The etnaḥta on לְאָבִיו (27:31.6) divides the verse: the act, then the speech.",
+        "מִצֵּיד בְּנוֹ is a genitive phrase: 'from his son's game', the game the son took."
+      ],
+      "commentary": [
+        {
+          "anchor": "radak:27:31:1",
+          "relation": "not-applicable",
+          "summary": "Radak: the two verbs are plain (מְבֹאָר) and need no comment."
+        }
+      ],
+      "apparatus": [
+        "27:31.14: the base text has בַּעֲבֻר; WLC has בַּעֲבוּר. The English is the same, 'so that'.",
+        "27:31.15: the base text has תְּבָרְכַנִּי; WLC has תְּבָרֲכַנִּי. Both are 'may bless'; the English does not change."
+      ],
+      "context": [],
+      "readings": []
+    },
+    {
+      "ref": "27:32",
+      "english": "Isaac his father said to him, \"Who are you?\" He said, \"I am your son, your firstborn, Esau.\"",
+      "literal": "and-said to-him Isaac his-father who you and-said I your-son your-firstborn Esau",
+      "note": "Isaac's question and Esau's reply are direct speech; the reply gives the name in apposition.",
+      "tokens": [
+        {
+          "id": "27:32.1",
+          "gloss": "said",
+          "sense": "Qal 1"
+        },
+        {
+          "id": "27:32.2",
+          "gloss": "to him"
+        },
+        {
+          "id": "27:32.3",
+          "gloss": "Isaac"
+        },
+        {
+          "id": "27:32.4",
+          "gloss": "his father",
+          "sense": "1"
+        },
+        {
+          "id": "27:32.5",
+          "gloss": "who",
+          "sense": "a"
+        },
+        {
+          "id": "27:32.6",
+          "gloss": "you"
+        },
+        {
+          "id": "27:32.7",
+          "gloss": "he said",
+          "sense": "Qal 1"
+        },
+        {
+          "id": "27:32.8",
+          "gloss": "I am"
+        },
+        {
+          "id": "27:32.9",
+          "gloss": "your son",
+          "sense": "1"
+        },
+        {
+          "id": "27:32.10",
+          "gloss": "your firstborn",
+          "sense": "1"
+        },
+        {
+          "id": "27:32.11",
+          "gloss": "Esau"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "27:32.1",
+            "27:32.2",
+            "27:32.3",
+            "27:32.4"
+          ],
+          "english": "Isaac his father said to him",
+          "literal": "and-said to-him Isaac his-father"
+        },
+        {
+          "tokens": [
+            "27:32.5",
+            "27:32.6"
+          ],
+          "english": "Who are you",
+          "literal": "who you; 'are' is the copula of the question"
+        },
+        {
+          "tokens": [
+            "27:32.7"
+          ],
+          "english": "He said",
+          "literal": "and-said"
+        },
+        {
+          "tokens": [
+            "27:32.8",
+            "27:32.9",
+            "27:32.10",
+            "27:32.11"
+          ],
+          "english": "I am your son, your firstborn, Esau",
+          "literal": "I your-son your-firstborn Esau; 'am' is the copula of a verbless clause"
+        }
+      ],
+      "grammar": [
+        "מִי אַתָּה is a direct question of identity; the reply names the speaker in apposition: 'I, your son, your firstborn, Esau'.",
+        "The verbless clause אֲנִי בִּנְךָ has no verb; the English 'I am' supplies the copula.",
+        "בְכֹרְךָ is the noun בְּכוֹר with the 2ms suffix, in apposition to בִּנְךָ.",
+        "The etnaḥta on אָתָּה (27:32.6) closes Isaac's question."
+      ],
+      "commentary": [
+        {
+          "anchor": "ramban:27:32:1",
+          "relation": "not-applicable",
+          "summary": "Ramban: Isaac asked 'who are you' to learn the truth, since the words 'let my father arise' had made him think of Jacob, who also brought food to be blessed. This is an explanation of motive."
+        }
+      ],
+      "apparatus": [],
+      "context": [],
+      "readings": []
+    },
+    {
+      "ref": "27:33",
+      "english": "Isaac trembled with a great trembling, exceedingly, and said, \"Who is he, and where is he, the one who hunted game and brought it to me? I ate of everything before you came, and I blessed him. He shall also be blessed.\"",
+      "literal": "and-he-trembled Isaac trembling great to exceedingly and-he-said who then he the-hunter game and-he-brought to-me and-I-ate of-everything before you-come and-I-blessed-him also blessed it-shall-be",
+      "note": "The English follows Ibn Ezra, the normative commentator, on the two words מִי אֵפוֹא ('who' and 'where') and on the past form וָאֲבָרְכֵהוּ. The other readings are in readings.",
+      "tokens": [
+        {
+          "id": "27:33.1",
+          "gloss": "trembled",
+          "sense": "Qal 1"
+        },
+        {
+          "id": "27:33.2",
+          "gloss": "Isaac"
+        },
+        {
+          "id": "27:33.3",
+          "gloss": "trembling",
+          "sense": "1"
+        },
+        {
+          "id": "27:33.4",
+          "gloss": "great",
+          "sense": "3"
+        },
+        {
+          "id": "27:33.5",
+          "gloss": "to",
+          "sense": "I.3"
+        },
+        {
+          "id": "27:33.6",
+          "gloss": "exceedingly",
+          "sense": "2"
+        },
+        {
+          "id": "27:33.7",
+          "gloss": "and said",
+          "sense": "Qal 1"
+        },
+        {
+          "id": "27:33.8",
+          "gloss": "who",
+          "sense": "a"
+        },
+        {
+          "id": "27:33.9",
+          "gloss": "where",
+          "note": "the lexicon gives 'then'; Ibn Ezra, Rashi and Radak read 'where' (אַיֵּה); see readings"
+        },
+        {
+          "id": "27:33.10",
+          "gloss": "is he",
+          "sense": "1"
+        },
+        {
+          "id": "27:33.11",
+          "gloss": "the one who hunted",
+          "sense": "Qal"
+        },
+        {
+          "id": "27:33.12",
+          "gloss": "game"
+        },
+        {
+          "id": "27:33.13",
+          "gloss": "and brought",
+          "sense": "Hiph 2"
+        },
+        {
+          "id": "27:33.14",
+          "gloss": "to me"
+        },
+        {
+          "id": "27:33.15",
+          "gloss": "I ate",
+          "sense": "Qal 1"
+        },
+        {
+          "id": "27:33.16",
+          "gloss": "of everything",
+          "sense": "2.a"
+        },
+        {
+          "id": "27:33.17",
+          "gloss": "before"
+        },
+        {
+          "id": "27:33.18",
+          "gloss": "you came",
+          "sense": "Qal 1"
+        },
+        {
+          "id": "27:33.19",
+          "gloss": "and I blessed him",
+          "sense": "Pi 3",
+          "note": "wayyiqtol with qamets: a past form (Ibn Ezra)"
+        },
+        {
+          "id": "27:33.20",
+          "gloss": "also"
+        },
+        {
+          "id": "27:33.21",
+          "gloss": "blessed",
+          "sense": "Pu 1"
+        },
+        {
+          "id": "27:33.22",
+          "gloss": "he shall be",
+          "sense": "Qal III.4"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "27:33.1",
+            "27:33.2",
+            "27:33.3",
+            "27:33.4"
+          ],
+          "english": "Isaac trembled with a great trembling",
+          "literal": "trembled Isaac trembling great; the cognate noun repeats the verb"
+        },
+        {
+          "tokens": [
+            "27:33.5",
+            "27:33.6"
+          ],
+          "english": "exceedingly",
+          "literal": "to exceedingly"
+        },
+        {
+          "tokens": [
+            "27:33.7"
+          ],
+          "english": "and said",
+          "literal": "and-said"
+        },
+        {
+          "tokens": [
+            "27:33.8",
+            "27:33.9",
+            "27:33.10"
+          ],
+          "english": "Who is he, and where is he",
+          "literal": "who then he; 'where' for אֵפוֹא follows Ibn Ezra's 'who is this and where is he'"
+        },
+        {
+          "tokens": [
+            "27:33.11",
+            "27:33.12",
+            "27:33.13",
+            "27:33.14"
+          ],
+          "english": "the one who hunted game and brought it to me",
+          "literal": "the-hunter game and-brought to-me"
+        },
+        {
+          "tokens": [
+            "27:33.15",
+            "27:33.16",
+            "27:33.17",
+            "27:33.18"
+          ],
+          "english": "I ate of everything before you came",
+          "literal": "and-I-ate of-everything before you-come"
+        },
+        {
+          "tokens": [
+            "27:33.19"
+          ],
+          "english": "and I blessed him",
+          "literal": "and-I-blessed-him"
+        },
+        {
+          "tokens": [
+            "27:33.20",
+            "27:33.21",
+            "27:33.22"
+          ],
+          "english": "He shall also be blessed",
+          "literal": "also blessed it-shall-be"
+        }
+      ],
+      "grammar": [
+        "The cognate accusative חֲרָדָה (27:33.3) repeats the verb וַיֶּחֱרַד (27:33.1): 'trembled with a great trembling'.",
+        "מִי אֵפוֹא הוּא: Ibn Ezra reads 'who is this, and where is he' as two words; Rashi and Radak also read 'where' (אֵיפֹה). The English follows them.",
+        "The wayyiqtols וָאֹכַל and וָאֲבָרְכֵהוּ recount Isaac's own acts: 'I ate... and I blessed him'. The qamets under the vav marks the past (Ibn Ezra).",
+        "בְּטֶרֶם תָּבוֹא, 'before you came', is a temporal clause with the yiqtol. The etnaḥta on וָאֲבָרְכֵהוּ (27:33.19) divides the verse before גַּם בָּרוּךְ יִהְיֶה.",
+        "גַּם בָּרוּךְ יִהְיֶה is a clause with the passive participle and the copula יִהְיֶה: 'he shall also be blessed'."
+      ],
+      "commentary": [
+        {
+          "anchor": "ibn-ezra:27:33:1",
+          "relation": "follows",
+          "summary": "Ibn Ezra (normative): 'who is this and where is he', two words. The English reads 'who is he, and where is he'."
+        },
+        {
+          "anchor": "ibn-ezra:27:33:2",
+          "relation": "follows",
+          "summary": "Ibn Ezra (normative): the qamets under the vav of וָאֲבָרְכֵהוּ is because the verb is past; with patah it would be future. The English is past."
+        },
+        {
+          "anchor": "rashi:27:33:1",
+          "relation": "records",
+          "summary": "Rashi: the verb is like Targum Onkelos, 'wonder', a term of astonishment (תְּמִיהָ). The English keeps 'trembled'; the reading is in readings."
+        },
+        {
+          "anchor": "rashi:27:33:2",
+          "relation": "follows",
+          "summary": "Rashi: אֵיפֹה is אַיֵּה פֹּה, 'where'; 'who is he and where is he'. The English reads so."
+        },
+        {
+          "anchor": "rashi:27:33:3",
+          "relation": "follows",
+          "summary": "Rashi: 'of everything' (מִכֹּל) is the tastes and dishes; 'I ate of all of them'. The English keeps 'of everything'."
+        },
+        {
+          "anchor": "rashi:27:33:4",
+          "relation": "not-applicable",
+          "summary": "Rashi (midrash): Isaac consented to the blessing of his own knowledge, lest it be said Jacob took it by deceit alone. This explains what happened and does not change the words."
+        },
+        {
+          "anchor": "radak:27:33:1",
+          "relation": "not-applicable",
+          "summary": "Radak: Isaac showed great trembling so that Esau would not think Isaac had planned to bless Jacob. An explanation of motive."
+        },
+        {
+          "anchor": "radak:27:33:2",
+          "relation": "follows",
+          "summary": "Radak: מִי הוּא וְאֵיפֹה הוּא, 'who is he and where is he'. The English reads so."
+        },
+        {
+          "anchor": "radak:27:33:3",
+          "relation": "follows",
+          "summary": "Radak: מִכֹּל means of all the dishes he had prepared. The English 'of everything' keeps this."
+        },
+        {
+          "anchor": "radak:27:33:4",
+          "relation": "not-applicable",
+          "summary": "Radak: had Isaac eaten nothing, he would have set Esau's blessing aside. An account of the event, not of the words."
+        },
+        {
+          "anchor": "radak:27:33:5",
+          "relation": "not-applicable",
+          "summary": "Radak: Isaac now confirms the blessing, since he knew Jacob was his son. An account of the event."
+        },
+        {
+          "anchor": "sforno:27:33:1",
+          "relation": "declines",
+          "summary": "Sforno: the spelling with a final alef, אֵפוֹא, means 'if so' (אִם כֵּן): 'if so, who was it who brought me game?' The English declines this, following Ibn Ezra's 'where'; 'if so' is in readings."
+        },
+        {
+          "anchor": "sforno:27:33:2",
+          "relation": "declines",
+          "summary": "Sforno reads the clause as a question: will he who came by deceit merit being blessed? The English is a statement, as Ibn Ezra's reading requires; the question is in readings."
+        },
+        {
+          "anchor": "ramban:27:33:1",
+          "relation": "records",
+          "summary": "Ramban: the participle הַצָּד is present in sense ('the one who hunts'), and גַּם בָּרוּךְ יִהְיֶה means 'even so, against my will', since the blessing cannot be withdrawn. The English keeps the past and 'also'; both are in readings."
+        }
+      ],
+      "apparatus": [
+        "27:33.19: WLC reads וָאֲבָרֲכֵהוּ (patah, 'and I shall bless him', future); base reads וָאֲבָרְכֵהוּ (qamets, past). The English follows the base, as Ibn Ezra does."
+      ],
+      "context": [
+        "In the story a father's spoken blessing is treated as binding on the son who receives it (27:33, 27:37). No outside parallel is cited here."
+      ],
+      "readings": [
+        {
+          "tokens": [
+            "27:33.1",
+            "27:33.2",
+            "27:33.3",
+            "27:33.4"
+          ],
+          "english": "Isaac was astonished with a great astonishment",
+          "source": "rashi:27:33:1",
+          "note": "Rashi, like Targum Onkelos, takes the verb as wonder or astonishment (תְּמִיהָ), not trembling."
+        },
+        {
+          "tokens": [
+            "27:33.8",
+            "27:33.9",
+            "27:33.10"
+          ],
+          "english": "If so, who is he",
+          "source": "sforno:27:33:1",
+          "note": "Sforno takes אֵפוֹא as 'if so' (אִם כֵּן). The lexicon gives 'then'."
+        },
+        {
+          "tokens": [
+            "27:33.11",
+            "27:33.12"
+          ],
+          "english": "the one who now hunts game",
+          "source": "ramban:27:33:1",
+          "note": "Ramban takes the participle as present in sense."
+        },
+        {
+          "tokens": [
+            "27:33.19"
+          ],
+          "english": "and I shall bless him",
+          "source": "ibn-ezra:27:33:2",
+          "note": "With patah (the WLC vowels) the form is future. Ibn Ezra reads the qamets as past; the English follows him."
+        },
+        {
+          "tokens": [
+            "27:33.20",
+            "27:33.21",
+            "27:33.22"
+          ],
+          "english": "Shall he too be blessed?",
+          "source": "sforno:27:33:2",
+          "note": "Sforno takes the clause as a question: will the one who came by deceit merit blessing?"
+        },
+        {
+          "tokens": [
+            "27:33.20",
+            "27:33.21",
+            "27:33.22"
+          ],
+          "english": "Even so he shall be blessed",
+          "source": "ramban:27:33:1",
+          "note": "Ramban: 'even so, against my will', since a blessing cannot be withdrawn."
+        }
+      ]
+    },
+    {
+      "ref": "27:34",
+      "english": "As Esau heard the words of his father, he cried out with a great and bitter cry, exceedingly, and said to his father, \"Bless me, I too, my father.\"",
+      "literal": "as-hearing Esau [OBJ] words-of his-father and-he-cried-out cry great and-bitter until-exceedingly and-he-said to-his-father bless-me also I my-father",
+      "note": "Esau's plea is short; the English keeps his 'I too' as the Hebrew's אָנִי.",
+      "tokens": [
+        {
+          "id": "27:34.1",
+          "gloss": "as ... heard",
+          "sense": "Qal 1",
+          "note": "infinitive construct with כְּ: a temporal clause"
+        },
+        {
+          "id": "27:34.2",
+          "gloss": "Esau"
+        },
+        {
+          "id": "27:34.3",
+          "gloss": "-"
+        },
+        {
+          "id": "27:34.4",
+          "gloss": "the words of",
+          "sense": "III"
+        },
+        {
+          "id": "27:34.5",
+          "gloss": "his father",
+          "sense": "1"
+        },
+        {
+          "id": "27:34.6",
+          "gloss": "cried out",
+          "sense": "Qal 1"
+        },
+        {
+          "id": "27:34.7",
+          "gloss": "a cry"
+        },
+        {
+          "id": "27:34.8",
+          "gloss": "great",
+          "sense": "3"
+        },
+        {
+          "id": "27:34.9",
+          "gloss": "and bitter"
+        },
+        {
+          "id": "27:34.10",
+          "gloss": "to",
+          "sense": "I.3"
+        },
+        {
+          "id": "27:34.11",
+          "gloss": "exceedingly",
+          "sense": "2"
+        },
+        {
+          "id": "27:34.12",
+          "gloss": "and said",
+          "sense": "Qal 1"
+        },
+        {
+          "id": "27:34.13",
+          "gloss": "to his father",
+          "sense": "1"
+        },
+        {
+          "id": "27:34.14",
+          "gloss": "bless me",
+          "sense": "Pi 3"
+        },
+        {
+          "id": "27:34.15",
+          "gloss": "too"
+        },
+        {
+          "id": "27:34.16",
+          "gloss": "I"
+        },
+        {
+          "id": "27:34.17",
+          "gloss": "my father",
+          "sense": "1"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "27:34.1",
+            "27:34.2",
+            "27:34.3",
+            "27:34.4",
+            "27:34.5"
+          ],
+          "english": "As Esau heard the words of his father",
+          "literal": "as-hearing Esau [OBJ] words-of his-father"
+        },
+        {
+          "tokens": [
+            "27:34.6",
+            "27:34.7",
+            "27:34.8",
+            "27:34.9"
+          ],
+          "english": "cried out with a great and bitter cry",
+          "literal": "cried-out cry great and-bitter"
+        },
+        {
+          "tokens": [
+            "27:34.10",
+            "27:34.11"
+          ],
+          "english": "exceedingly",
+          "literal": "until-exceedingly"
+        },
+        {
+          "tokens": [
+            "27:34.12",
+            "27:34.13"
+          ],
+          "english": "and said to his father",
+          "literal": "and-said to-his-father"
+        },
+        {
+          "tokens": [
+            "27:34.14",
+            "27:34.15",
+            "27:34.16",
+            "27:34.17"
+          ],
+          "english": "Bless me, I too, my father",
+          "literal": "bless-me also I my-father"
+        }
+      ],
+      "grammar": [
+        "כִּשְׁמֹעַ is the preposition כְּ with the infinitive construct: 'as he heard', a temporal clause.",
+        "וַיִּצְעַק צְעָקָה repeats the verb in a cognate noun: 'cried out a great and bitter cry'.",
+        "בָּרְכֵנִי is the piel imperative with the 1cs suffix. גַם־אָנִי, 'I too', presents Esau as also a son.",
+        "The etnaḥta on מְאֹד (27:34.11) divides the verse: Esau's grief, then his plea."
+      ],
+      "commentary": [
+        {
+          "anchor": "radak:27:34:1",
+          "relation": "follows",
+          "summary": "Radak: אַף אֲנִי בִּנְךָ כְּמוֹהוּ, 'I too, your son like him: bless me too'. The English reads so."
+        },
+        {
+          "anchor": "radak:27:34:2",
+          "relation": "not-applicable",
+          "summary": "Radak: the qamets of אָנִי is not a pausal form; it is a matter of the accent. Form only, no change to the English."
+        }
+      ],
+      "apparatus": [
+        "27:34.14: WLC reads בָּרֲכֵנִי; base reads בָּרְכֵנִי. Both are the imperative 'bless me'; the English does not change."
+      ],
+      "context": [],
+      "readings": []
+    },
+    {
+      "ref": "27:35",
+      "english": "He said, \"Your brother came with deceit and took your blessing.\"",
+      "literal": "and-he-said came your-brother with-deceit and-he-took your-blessing",
+      "note": "Ibn Ezra's reading of בְּמִרְמָה (not speaking the truth) gives 'deceit'. Rashi's 'with wisdom' is in readings.",
+      "tokens": [
+        {
+          "id": "27:35.1",
+          "gloss": "he said",
+          "sense": "Qal 1"
+        },
+        {
+          "id": "27:35.2",
+          "gloss": "came",
+          "sense": "Qal 2"
+        },
+        {
+          "id": "27:35.3",
+          "gloss": "your brother",
+          "sense": "1"
+        },
+        {
+          "id": "27:35.4",
+          "gloss": "with deceit"
+        },
+        {
+          "id": "27:35.5",
+          "gloss": "and took",
+          "sense": "Qal 3.a"
+        },
+        {
+          "id": "27:35.6",
+          "gloss": "your blessing",
+          "sense": "1"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "27:35.1"
+          ],
+          "english": "He said",
+          "literal": "and-said"
+        },
+        {
+          "tokens": [
+            "27:35.2",
+            "27:35.3",
+            "27:35.4"
+          ],
+          "english": "Your brother came with deceit",
+          "literal": "came your-brother with-deceit"
+        },
+        {
+          "tokens": [
+            "27:35.5",
+            "27:35.6"
+          ],
+          "english": "and took your blessing",
+          "literal": "and-took your-blessing"
+        }
+      ],
+      "grammar": [
+        "The qatal בָּא states the completed act, and the wayyiqtol וַיִּקַּח its result: 'came with deceit and took'.",
+        "בְּמִרְמָה: the preposition בְּ marks the means, 'by deceit'.",
+        "The etnaḥta on בְּמִרְמָה (27:35.4) divides the verse between the charge and the act.",
+        "The speech is a short statement and adds nothing to the words."
+      ],
+      "commentary": [
+        {
+          "anchor": "ibn-ezra:27:35:1",
+          "relation": "follows",
+          "summary": "Ibn Ezra (normative): במרמה is שלא דבר אמת, 'not speaking the truth'. The English 'with deceit' follows."
+        },
+        {
+          "anchor": "rashi:27:35:1",
+          "relation": "records",
+          "summary": "Rashi: במרמה is בְּחָכְמָה, 'with wisdom' (cunning). The English keeps 'deceit'; 'with cunning' is in readings."
+        },
+        {
+          "anchor": "radak:27:35:1",
+          "relation": "not-applicable",
+          "summary": "Radak: Jacob made his hands hairy. An account of the means, not of the words."
+        },
+        {
+          "anchor": "sforno:27:35:1",
+          "relation": "not-applicable",
+          "summary": "Sforno: 'your blessing' is the blessing fit for Esau, worldly and outside the land, not Abraham's blessing. This is a comment on content, not the words."
+        }
+      ],
+      "apparatus": [],
+      "context": [],
+      "readings": [
+        {
+          "tokens": [
+            "27:35.4"
+          ],
+          "english": "with cunning",
+          "source": "rashi:27:35:1",
+          "note": "Rashi reads בְּחָכְמָה, 'with wisdom', as cunning."
+        }
+      ]
+    },
+    {
+      "ref": "27:36",
+      "english": "He said, \"Is it rightly that he was named Jacob? He has deceived me these two times: he took my birthright, and look, now he has taken my blessing.\" He said, \"Have you not left a blessing for me?\"",
+      "literal": "and-he-said is-it-that called his-name Jacob and-he-supplanted-me this two-times [OBJ] my-birthright he-took and-look now he-took my-blessing and-he-said is-it-not you-left to-me blessing",
+      "note": "The English keeps 'deceived' for the qal of עקב, as Ibn Ezra reads it. 'Lay in wait' and 'outwitted' are in readings.",
+      "tokens": [
+        {
+          "id": "27:36.1",
+          "gloss": "he said",
+          "sense": "Qal 1"
+        },
+        {
+          "id": "27:36.2",
+          "gloss": "is it rightly that"
+        },
+        {
+          "id": "27:36.3",
+          "gloss": "was named",
+          "sense": "Qal 6"
+        },
+        {
+          "id": "27:36.4",
+          "gloss": "his name",
+          "sense": "2.a"
+        },
+        {
+          "id": "27:36.5",
+          "gloss": "Jacob",
+          "sense": "1"
+        },
+        {
+          "id": "27:36.6",
+          "gloss": "deceived me",
+          "sense": "Qal"
+        },
+        {
+          "id": "27:36.7",
+          "gloss": "this",
+          "sense": "3"
+        },
+        {
+          "id": "27:36.8",
+          "gloss": "two times"
+        },
+        {
+          "id": "27:36.9",
+          "gloss": "-"
+        },
+        {
+          "id": "27:36.10",
+          "gloss": "my birthright"
+        },
+        {
+          "id": "27:36.11",
+          "gloss": "took",
+          "sense": "Qal 3.a"
+        },
+        {
+          "id": "27:36.12",
+          "gloss": "and look"
+        },
+        {
+          "id": "27:36.13",
+          "gloss": "now"
+        },
+        {
+          "id": "27:36.14",
+          "gloss": "has taken",
+          "sense": "Qal 3.a"
+        },
+        {
+          "id": "27:36.15",
+          "gloss": "my blessing",
+          "sense": "1"
+        },
+        {
+          "id": "27:36.16",
+          "gloss": "he said",
+          "sense": "Qal 1"
+        },
+        {
+          "id": "27:36.17",
+          "gloss": "have you not"
+        },
+        {
+          "id": "27:36.18",
+          "gloss": "left",
+          "sense": "Qal"
+        },
+        {
+          "id": "27:36.19",
+          "gloss": "for me"
+        },
+        {
+          "id": "27:36.20",
+          "gloss": "a blessing",
+          "sense": "1"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "27:36.1"
+          ],
+          "english": "He said",
+          "literal": "and-said"
+        },
+        {
+          "tokens": [
+            "27:36.2",
+            "27:36.3",
+            "27:36.4",
+            "27:36.5"
+          ],
+          "english": "Is it rightly that he was named Jacob",
+          "literal": "is-it-that was-named his-name Jacob; the particle הֲכִי opens a question"
+        },
+        {
+          "tokens": [
+            "27:36.6",
+            "27:36.7",
+            "27:36.8"
+          ],
+          "english": "He has deceived me these two times",
+          "literal": "deceived-me this two-times"
+        },
+        {
+          "tokens": [
+            "27:36.9",
+            "27:36.10",
+            "27:36.11"
+          ],
+          "english": "he took my birthright",
+          "literal": "[OBJ] my-birthright took"
+        },
+        {
+          "tokens": [
+            "27:36.12",
+            "27:36.13",
+            "27:36.14",
+            "27:36.15"
+          ],
+          "english": "and look, now he has taken my blessing",
+          "literal": "and-look now has-taken my-blessing"
+        },
+        {
+          "tokens": [
+            "27:36.16"
+          ],
+          "english": "He said",
+          "literal": "and-said"
+        },
+        {
+          "tokens": [
+            "27:36.17",
+            "27:36.18",
+            "27:36.19",
+            "27:36.20"
+          ],
+          "english": "Have you not left a blessing for me",
+          "literal": "have-you-not left for-me a-blessing"
+        }
+      ],
+      "grammar": [
+        "הֲכִי ... קָרָא opens a question of wonder: 'is it rightly that he was named Jacob'. Ibn Ezra reads הֲכִי as 'truly'.",
+        "The name יַעֲקֹב (Jacob) and the verb וַיַּעְקְבֵנִי (he supplanted me, deceived me) share the root עקב, 'heel'. Esau's complaint turns on the name.",
+        "בִּרְכָתִי (blessing) and בְּכֹרָתִי (birthright) share the form of the word and sound. The birthright was taken; now the blessing is taken.",
+        "הֲלֹא־אָצַלְתָּ לִּי is a rhetorical question: 'have you not left a blessing for me?'",
+        "The etnaḥta on בִּרְכָתִי (27:36.15) divides the verse before the second 'he said'."
+      ],
+      "commentary": [
+        {
+          "anchor": "ibn-ezra:27:36:1",
+          "relation": "follows",
+          "summary": "Ibn Ezra (normative): הכי is כמו אמת, 'truly', as in 'are you truly my brother' (29:15). The English 'rightly' follows."
+        },
+        {
+          "anchor": "ibn-ezra:27:36:2",
+          "relation": "follows",
+          "summary": "Ibn Ezra (normative): the caller who named him Jacob is not stated. The English 'was named' leaves the caller unnamed."
+        },
+        {
+          "anchor": "ibn-ezra:27:36:3",
+          "relation": "follows",
+          "summary": "Ibn Ezra (normative): ויעקבני is כמו מרמה, 'like deceit'. The English 'deceived me' follows."
+        },
+        {
+          "anchor": "ibn-ezra:27:36:4",
+          "relation": "follows",
+          "summary": "Ibn Ezra (normative): אצלת לי is עזבת לי אצלך, 'you left for me with you'. The English 'left' follows."
+        },
+        {
+          "anchor": "rashi:27:36:1",
+          "relation": "follows",
+          "summary": "Rashi: הכי is a particle of wonder, 'like Are you my brother?'. The English question follows; the midrash that follows is not the plain sense."
+        },
+        {
+          "anchor": "rashi:27:36:2",
+          "relation": "records",
+          "summary": "Rashi: ויעקבני is from ארב, 'to lie in wait'; some render it 'outwitted me'. The English keeps 'deceived'; both are in readings."
+        },
+        {
+          "anchor": "rashi:27:36:3",
+          "relation": "follows",
+          "summary": "Rashi: אצלת is a term of setting apart, as in וַיָּאצֶל. The English 'left' keeps the sense of reserving."
+        },
+        {
+          "anchor": "radak:27:36:2",
+          "relation": "follows",
+          "summary": "Radak: הֲ is the interrogative of certainty, 'is it truly', as in other verses. The question asks whether the name was rightly given."
+        },
+        {
+          "anchor": "radak:27:36:4",
+          "relation": "follows",
+          "summary": "Radak: ויעקבני means 'he deceived me twice'. The English reads so."
+        },
+        {
+          "anchor": "radak:27:36:5",
+          "relation": "not-applicable",
+          "summary": "Radak: the birthright was sold for a lentil stew when Esau was hungry. An account of the event."
+        },
+        {
+          "anchor": "radak:27:36:8",
+          "relation": "follows",
+          "summary": "Radak: לֹא הִנַּחְתָּ אֶצְלְךָ שׁוּם בְּרָכָה, 'you left no blessing with you for me'. The English 'have you not left a blessing for me' keeps this."
+        },
+        {
+          "anchor": "sforno:27:36:1",
+          "relation": "not-applicable",
+          "summary": "Sforno: asks whether the name caused the deceit. A reflection on the name, not a change to the words."
+        },
+        {
+          "anchor": "sforno:27:36:2",
+          "relation": "not-applicable",
+          "summary": "Sforno: Esau's complaint is that Isaac meant him the highest blessing but gave him nothing. A reading of the speech's content, not of the words."
+        }
+      ],
+      "apparatus": [],
+      "context": [
+        "The birthright (בְּכֹרָה) is the firstborn's standing and share in the family. Esau's complaint refers back to the earlier sale of it, the lentil stew (which Radak names)."
+      ],
+      "readings": [
+        {
+          "tokens": [
+            "27:36.6"
+          ],
+          "english": "lay in wait for me",
+          "source": "rashi:27:36:2",
+          "note": "Rashi gives the verb from ארב, to lie in wait."
+        },
+        {
+          "tokens": [
+            "27:36.6"
+          ],
+          "english": "outwitted me",
+          "source": "rashi:27:36:2",
+          "note": "Rashi reports that some render it 'outwitted me'; the Targum has the same rendering."
+        }
+      ]
+    },
+    {
+      "ref": "27:37",
+      "english": "Isaac answered and said to Esau, \"Look, I have made him lord over you, and all his brothers I have given him as servants; with grain and new wine I have sustained him. As for you, then, what shall I do, my son?\"",
+      "literal": "and-he-answered Isaac and-he-said to-Esau look lord I-made-him to-you and-[OBJ] all-of his-brothers I-gave to-him for-servants and-grain and-new-wine I-sustained-him and-to-you then what I-shall-do my-son",
+      "note": "The English keeps 'then' for אֵפוֹא, the lexicon sense. No normative comment decides it here; 'where', 'now' and the other readings are in readings. The referent of 'his brothers' is left open.",
+      "tokens": [
+        {
+          "id": "27:37.1",
+          "gloss": "answered",
+          "sense": "Qal 1"
+        },
+        {
+          "id": "27:37.2",
+          "gloss": "Isaac"
+        },
+        {
+          "id": "27:37.3",
+          "gloss": "and said",
+          "sense": "Qal 1"
+        },
+        {
+          "id": "27:37.4",
+          "gloss": "to Esau"
+        },
+        {
+          "id": "27:37.5",
+          "gloss": "look"
+        },
+        {
+          "id": "27:37.6",
+          "gloss": "lord"
+        },
+        {
+          "id": "27:37.7",
+          "gloss": "I have made him",
+          "sense": "Qal 5.b"
+        },
+        {
+          "id": "27:37.8",
+          "gloss": "over you",
+          "note": "the suffix is parsed as 2nd person feminine (ךְ); the address is to Esau, a man, so it is read as the masculine 'to you'. The data is kept."
+        },
+        {
+          "id": "27:37.9",
+          "gloss": "and"
+        },
+        {
+          "id": "27:37.10",
+          "gloss": "all",
+          "sense": "1"
+        },
+        {
+          "id": "27:37.11",
+          "gloss": "his brothers",
+          "sense": "1",
+          "note": "referent disputed; see readings"
+        },
+        {
+          "id": "27:37.12",
+          "gloss": "I have given",
+          "sense": "Qal 1"
+        },
+        {
+          "id": "27:37.13",
+          "gloss": "him"
+        },
+        {
+          "id": "27:37.14",
+          "gloss": "as servants",
+          "sense": "1"
+        },
+        {
+          "id": "27:37.15",
+          "gloss": "and grain"
+        },
+        {
+          "id": "27:37.16",
+          "gloss": "and new wine"
+        },
+        {
+          "id": "27:37.17",
+          "gloss": "I have sustained him",
+          "sense": "Qal 2"
+        },
+        {
+          "id": "27:37.18",
+          "gloss": "as for you"
+        },
+        {
+          "id": "27:37.19",
+          "gloss": "then"
+        },
+        {
+          "id": "27:37.20",
+          "gloss": "what",
+          "sense": "1"
+        },
+        {
+          "id": "27:37.21",
+          "gloss": "shall I do",
+          "sense": "Qal I.1"
+        },
+        {
+          "id": "27:37.22",
+          "gloss": "my son",
+          "sense": "1"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "27:37.1",
+            "27:37.2",
+            "27:37.3",
+            "27:37.4"
+          ],
+          "english": "Isaac answered and said to Esau",
+          "literal": "and-answered Isaac and-said to-Esau"
+        },
+        {
+          "tokens": [
+            "27:37.5",
+            "27:37.6",
+            "27:37.7",
+            "27:37.8"
+          ],
+          "english": "Look, I have made him lord over you",
+          "literal": "look lord I-made-him to-you"
+        },
+        {
+          "tokens": [
+            "27:37.9",
+            "27:37.10",
+            "27:37.11",
+            "27:37.12",
+            "27:37.13",
+            "27:37.14"
+          ],
+          "english": "and all his brothers I have given him as servants",
+          "literal": "and-[OBJ] all-of his-brothers I-gave to-him for-servants"
+        },
+        {
+          "tokens": [
+            "27:37.15",
+            "27:37.16",
+            "27:37.17"
+          ],
+          "english": "with grain and new wine I have sustained him",
+          "literal": "and-grain and-new-wine I-sustained-him"
+        },
+        {
+          "tokens": [
+            "27:37.18",
+            "27:37.19",
+            "27:37.20",
+            "27:37.21",
+            "27:37.22"
+          ],
+          "english": "As for you, then, what shall I do, my son",
+          "literal": "and-to-you then what I-shall-do my-son"
+        }
+      ],
+      "grammar": [
+        "The perfects שַׂמְתִּיו, נָתַתִּי and סְמַכְתִּיו state what Isaac has already done: the lordship and the service were given in the earlier blessing, as Ibn Ezra says.",
+        "אֶעֱשֶׂה is a yiqtol in a question: 'what shall I do'. Isaac's answer to Esau's cry is that nothing is left to give.",
+        "לָךְ: the data parses the suffix as 2nd person feminine. The address is to Esau, a man, so the English reads the masculine 'to you'; the parse is kept.",
+        "The etnaḥta on סְמַכְתִּיו (27:37.17) divides the reply into the statement of what was given and the question."
+      ],
+      "commentary": [
+        {
+          "anchor": "ibn-ezra:27:37:1",
+          "relation": "follows",
+          "summary": "Ibn Ezra (normative): the lordship was given in the blessing (בברכתי), and also given in speech. Some take אֵפוֹא as 'now', like עַתָּה. The English 'have made' follows him; 'now' is in readings."
+        },
+        {
+          "anchor": "ramban:27:37:1",
+          "relation": "records",
+          "summary": "Ramban: 'his brothers' may be read as Esau's line, the plural hinting at all his seed; he reports R. Abraham (Ibn Ezra) as taking them to be the sons of the concubines. The pack has no Ibn Ezra anchor on these words."
+        },
+        {
+          "anchor": "rashi:27:37:1",
+          "relation": "not-applicable",
+          "summary": "Rashi (midrash and legal reasoning): what Esau acquires is his brother's, since a slave's acquisition belongs to his master. An argument about the blessing's effect, not the words."
+        },
+        {
+          "anchor": "rashi:27:37:2",
+          "relation": "records",
+          "summary": "Rashi: אֵיפֹא is 'where' (אַיֵּה): 'where shall I seek what to do for you'. The English keeps 'then'; 'where' is in readings."
+        },
+        {
+          "anchor": "radak:27:37:3",
+          "relation": "records",
+          "summary": "Radak: 'his brothers' are Esau's sons, as 'your brothers' earlier in the blessing. The English keeps 'his brothers'."
+        },
+        {
+          "anchor": "radak:27:37:4",
+          "relation": "records",
+          "summary": "Radak: סְמַכְתִּיו means 'I set them close to him', or 'I supported him'. The English 'sustained him' keeps the second; the first is in readings."
+        },
+        {
+          "anchor": "radak:27:37:5",
+          "relation": "records",
+          "summary": "Radak: 'what blessing is left for you now'. This reading of מָה אֶעֱשֶׂה is in readings."
+        },
+        {
+          "anchor": "sforno:27:37:1",
+          "relation": "records",
+          "summary": "Sforno: 'his brothers' are the sons of Ishmael, the sons of Keturah and the kings of the nations. The English keeps 'his brothers'; this is in readings."
+        },
+        {
+          "anchor": "sforno:27:37:2",
+          "relation": "records",
+          "summary": "Sforno: 'what blessing will help you?' The English keeps 'what shall I do'; the reading is in readings."
+        }
+      ],
+      "apparatus": [],
+      "context": [],
+      "readings": [
+        {
+          "tokens": [
+            "27:37.9",
+            "27:37.10",
+            "27:37.11"
+          ],
+          "english": "and all the sons of his concubines",
+          "source": "ramban:27:37:1",
+          "note": "Ramban reports that R. Abraham (Ibn Ezra) takes 'his brothers' as the sons of the concubines."
+        },
+        {
+          "tokens": [
+            "27:37.9",
+            "27:37.10",
+            "27:37.11"
+          ],
+          "english": "and all the sons of Ishmael and of Keturah, and the kings of the nations",
+          "source": "sforno:27:37:1",
+          "note": "Sforno takes 'his brothers' as the sons of Ishmael and Keturah and the kings of the nations."
+        },
+        {
+          "tokens": [
+            "27:37.9",
+            "27:37.10",
+            "27:37.11"
+          ],
+          "english": "and all the sons of Esau",
+          "source": "radak:27:37:3",
+          "note": "Radak takes 'his brothers' as Esau's sons."
+        },
+        {
+          "tokens": [
+            "27:37.17"
+          ],
+          "english": "I have set them close to him",
+          "source": "radak:27:37:4",
+          "note": "Radak: סְמַכְתִּיו as 'set close', from סָמַךְ, to be near."
+        },
+        {
+          "tokens": [
+            "27:37.18",
+            "27:37.19",
+            "27:37.20",
+            "27:37.21"
+          ],
+          "english": "As for you, where then shall I seek what to do",
+          "source": "rashi:27:37:2",
+          "note": "Rashi reads אֵפוֹא as 'where' (אַיֵּה)."
+        },
+        {
+          "tokens": [
+            "27:37.19"
+          ],
+          "english": "now",
+          "source": "ibn-ezra:27:37:1",
+          "note": "Ibn Ezra reports that some take אֵפוֹא as 'now', like עַתָּה."
+        },
+        {
+          "tokens": [
+            "27:37.18",
+            "27:37.19",
+            "27:37.20",
+            "27:37.21"
+          ],
+          "english": "As for you, what blessing is left",
+          "source": "radak:27:37:5",
+          "note": "Radak reads מָה אֶעֱשֶׂה as 'what blessing is left for you'."
+        }
+      ]
+    }
+  ]
+}
