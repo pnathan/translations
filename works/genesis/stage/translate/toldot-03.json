@@ -1,0 +1,1325 @@
+{
+ "unit": "toldot-03",
+ "model": "haiku",
+ "segments": [
+  {
+   "ref": "26:1",
+   "english": "There was a famine in the land, besides the first famine that was in the days of Abraham. Isaac went to Abimelech, king of the Philistines, in Gerar.",
+   "literal": "and-was famine in-the-land besides the-famine the-first which was in-days-of Abraham and-went Isaac to Abimelech king-of the-Philistines to-Gerar",
+   "tokens": [
+    {
+     "id": "26:1.1",
+     "gloss": "there was",
+     "sense": "Qal I.2.a.(1)",
+     "note": "wayyiqtol of הָיָה with an indefinite noun after it"
+    },
+    {
+     "id": "26:1.2",
+     "gloss": "a famine"
+    },
+    {
+     "id": "26:1.3",
+     "gloss": "in the land",
+     "sense": "2.a"
+    },
+    {
+     "id": "26:1.4",
+     "gloss": "besides",
+     "sense": "1"
+    },
+    {
+     "id": "26:1.5",
+     "gloss": "the famine"
+    },
+    {
+     "id": "26:1.6",
+     "gloss": "the first"
+    },
+    {
+     "id": "26:1.7",
+     "gloss": "that"
+    },
+    {
+     "id": "26:1.8",
+     "gloss": "was",
+     "sense": "Qal I.1.b"
+    },
+    {
+     "id": "26:1.9",
+     "gloss": "in the days",
+     "sense": "4"
+    },
+    {
+     "id": "26:1.10",
+     "gloss": "of Abraham"
+    },
+    {
+     "id": "26:1.11",
+     "gloss": "and went",
+     "sense": "Qal I.1",
+     "note": "wayyiqtol"
+    },
+    {
+     "id": "26:1.12",
+     "gloss": "Isaac"
+    },
+    {
+     "id": "26:1.13",
+     "gloss": "to",
+     "sense": "1"
+    },
+    {
+     "id": "26:1.14",
+     "gloss": "Abimelech",
+     "sense": "1"
+    },
+    {
+     "id": "26:1.15",
+     "gloss": "king of"
+    },
+    {
+     "id": "26:1.16",
+     "gloss": "the Philistines"
+    },
+    {
+     "id": "26:1.17",
+     "gloss": "in Gerar"
+    }
+   ],
+   "phrases": [
+    {
+     "tokens": [
+      "26:1.1"
+     ],
+     "english": "There was",
+     "literal": "and-was"
+    },
+    {
+     "tokens": [
+      "26:1.2"
+     ],
+     "english": "a famine",
+     "literal": "famine"
+    },
+    {
+     "tokens": [
+      "26:1.3"
+     ],
+     "english": "in the land",
+     "literal": "in-the-land"
+    },
+    {
+     "tokens": [
+      "26:1.4"
+     ],
+     "english": "besides",
+     "literal": "besides (apart from)"
+    },
+    {
+     "tokens": [
+      "26:1.5",
+      "26:1.6"
+     ],
+     "english": "the first famine",
+     "literal": "the-famine the-first"
+    },
+    {
+     "tokens": [
+      "26:1.7",
+      "26:1.8"
+     ],
+     "english": "that was",
+     "literal": "which was"
+    },
+    {
+     "tokens": [
+      "26:1.9",
+      "26:1.10"
+     ],
+     "english": "in the days of Abraham",
+     "literal": "in-days-of Abraham"
+    },
+    {
+     "tokens": [
+      "26:1.11",
+      "26:1.12"
+     ],
+     "english": "Isaac went",
+     "literal": "and-went Isaac"
+    },
+    {
+     "tokens": [
+      "26:1.13"
+     ],
+     "english": "to",
+     "literal": "to"
+    },
+    {
+     "tokens": [
+      "26:1.14",
+      "26:1.15",
+      "26:1.16"
+     ],
+     "english": "Abimelech, king of the Philistines,",
+     "literal": "Abimelech king-of the-Philistines"
+    },
+    {
+     "tokens": [
+      "26:1.17"
+     ],
+     "english": "in Gerar",
+     "literal": "to-Gerar"
+    }
+   ],
+   "grammar": [
+    "וַיְהִי רָעָב: wayyiqtol of הָיָה with a noun after it; the verb is singular and comes first, and the noun follows (there came to be a famine).",
+    "הָרָעָב הָרִאשׁוֹן: the same noun with the article and an ordinal, 'the first famine'; the relative clause after it dates that famine to Abraham's days.",
+    "The etnaḥta on אַבְרָהָם closes the clause about the famine; the next wayyiqtol, וַיֵּלֶךְ, turns the verse to Isaac.",
+    "אֶל־אֲבִימֶלֶךְ מֶלֶךְ־פְּלִשְׁתִּים: a construct chain, 'king of the Philistines', in apposition to the name.",
+    "גְּרָרָה: the directional he gives the goal of the going; 26:6 has Isaac settled there, and the English keeps 'in Gerar'."
+   ],
+   "note": "'In Gerar' renders the directional he as the place Isaac reached. 'Besides' renders מִלְּבַד as 'apart from, in addition to'.",
+   "commentary": [
+    {
+     "anchor": "ramban:26:1:1",
+     "relation": "records",
+     "summary": "Ramban: perhaps there was no famine in the world before Abraham's days, and the verse names 'the first famine' so that the famine people remembered, the one for which Abraham went down to Egypt, is recalled. The English keeps 'a famine' and does not adopt the idea that it was the first."
+    }
+   ],
+   "apparatus": [
+    "26:1.14: WLC points אֲבִימֶּ֥לֶךְ with a dagesh; the base reads אֲבִימֶ֥לֶךְ, and the pack keeps the BHS form (WLC note 1)."
+   ],
+   "context": [
+    "Philistines: the text names them already in the patriarchal period. Scholars disagree whether the name is anachronistic here or a correct early usage; the English keeps 'Philistines' and takes no side.",
+    "Abimelech: the name reads as 'my father is king', a royal title as much as a personal name. Ramban doubts that this is the king of Abraham's time and suggests every Philistine king was so called; the verse does not decide."
+   ],
+   "readings": [
+    {
+     "tokens": [
+      "26:1.9",
+      "26:1.10"
+     ],
+     "english": "in the days of Abraham",
+     "source": "ramban:26:1:1",
+     "note": "Ramban takes 'the first famine' as a famine remembered in the tradition; the English reads it as an event in Abraham's days, which the Hebrew states."
+    }
+   ]
+  },
+  {
+   "ref": "26:2",
+   "english": "The LORD appeared to him and said, \"Do not go down to Egypt. Dwell in the land that I shall tell you.",
+   "literal": "and-appeared to-him the-LORD and-said not go-down to-Egypt dwell in-the-land which I-shall-say to-you",
+   "tokens": [
+    {
+     "id": "26:2.1",
+     "gloss": "appeared",
+     "sense": "Niph 1",
+     "note": "wayyiqtol of the nifal of רָאָה"
+    },
+    {
+     "id": "26:2.2",
+     "gloss": "to him",
+     "sense": "1"
+    },
+    {
+     "id": "26:2.3",
+     "gloss": "the LORD",
+     "sense": "I"
+    },
+    {
+     "id": "26:2.4",
+     "gloss": "and said",
+     "sense": "Qal 1",
+     "note": "wayyiqtol"
+    },
+    {
+     "id": "26:2.5",
+     "gloss": "Do not"
+    },
+    {
+     "id": "26:2.6",
+     "gloss": "go down",
+     "sense": "Qal 1.b",
+     "note": "jussive after אַל: a prohibition"
+    },
+    {
+     "id": "26:2.7",
+     "gloss": "to Egypt",
+     "sense": "1.a",
+     "note": "directional he on מִצְרַיִם"
+    },
+    {
+     "id": "26:2.8",
+     "gloss": "Dwell",
+     "sense": "Qal 2",
+     "note": "imperative"
+    },
+    {
+     "id": "26:2.9",
+     "gloss": "in the land",
+     "sense": "2.a"
+    },
+    {
+     "id": "26:2.10",
+     "gloss": "that"
+    },
+    {
+     "id": "26:2.11",
+     "gloss": "I shall tell",
+     "sense": "Qal 1",
+     "note": "yiqtol, first person singular"
+    },
+    {
+     "id": "26:2.12",
+     "gloss": "you",
+     "sense": "1"
+    }
+   ],
+   "phrases": [
+    {
+     "tokens": [
+      "26:2.1",
+      "26:2.2",
+      "26:2.3"
+     ],
+     "english": "The LORD appeared to him",
+     "literal": "and-appeared to-him the-LORD"
+    },
+    {
+     "tokens": [
+      "26:2.4"
+     ],
+     "english": "and said,",
+     "literal": "and-said"
+    },
+    {
+     "tokens": [
+      "26:2.5",
+      "26:2.6",
+      "26:2.7"
+     ],
+     "english": "Do not go down to Egypt.",
+     "literal": "not go-down to-Egypt"
+    },
+    {
+     "tokens": [
+      "26:2.8",
+      "26:2.9"
+     ],
+     "english": "Dwell in the land",
+     "literal": "dwell in-the-land"
+    },
+    {
+     "tokens": [
+      "26:2.10",
+      "26:2.11",
+      "26:2.12"
+     ],
+     "english": "that I shall tell you.",
+     "literal": "which I-shall-say to-you"
+    }
+   ],
+   "grammar": [
+    "וַיֵּרָא: nifal wayyiqtol of רָאָה, 'was seen by him', rendered 'appeared to him'; the subject YHWH follows the verb.",
+    "אַל תֵּרֵד: the negative אַל with the jussive is a prohibition in the second person, 'do not go down'.",
+    "שְׁכֹן ... אֹמַר: the imperative 'dwell' is followed by a first-person yiqtol, 'the land that I shall tell you': the land is not named yet.",
+    "The etnaḥta on מִצְרָיְמָה ends the prohibition, and the sentence divides after Egypt.",
+    "The speech opens here and runs to the end of 26:5; the quotation mark is left open at the close of this verse."
+   ],
+   "note": "'Do not go down' follows the negative with the jussive; the English keeps the prohibition as the Hebrew gives it. Rashi's explanation of Isaac's intention is recorded in the commentary, not in the English.",
+   "commentary": [
+    {
+     "anchor": "ramban:26:2:1",
+     "relation": "records",
+     "summary": "Ramban reads 'dwell in the land that I shall tell you' as a standing order: dwell all your days wherever I tell you, each time I tell you. The English gives the single command; this reading is kept in readings."
+    },
+    {
+     "anchor": "rashi:26:2:1",
+     "relation": "not-applicable",
+     "summary": "Rashi: Isaac meant to go down to Egypt as his father did in the famine, and God forbade it because he is a perfect offering that must not leave the land. This explains the motive and a midrashic image, not the plain sense of the words."
+    }
+   ],
+   "apparatus": [],
+   "context": [],
+   "readings": [
+    {
+     "tokens": [
+      "26:2.8",
+      "26:2.9",
+      "26:2.10",
+      "26:2.11",
+      "26:2.12"
+     ],
+     "english": "dwell all your days in the land that I shall tell you, each time I tell you",
+     "source": "ramban:26:2:1",
+     "note": "Ramban reads the command as repeated, a standing order, not a single instruction."
+    }
+   ]
+  },
+  {
+   "ref": "26:3",
+   "english": "Sojourn in this land, and I will be with you and bless you; for to you and to your offspring I will give all these lands, and I will establish the oath that I swore to Abraham your father.",
+   "literal": "sojourn in-the-land this and-I-will-be with-you and-I-will-bless-you for to-you and-to-offspring-your I-will-give [obj] all lands the-these and-I-will-establish [obj] the-oath which I-swore to-Abraham father-your",
+   "tokens": [
+    {
+     "id": "26:3.1",
+     "gloss": "Sojourn",
+     "sense": "Qal 1",
+     "note": "imperative"
+    },
+    {
+     "id": "26:3.2",
+     "gloss": "in the land",
+     "sense": "2.a"
+    },
+    {
+     "id": "26:3.3",
+     "gloss": "this",
+     "sense": "2"
+    },
+    {
+     "id": "26:3.4",
+     "gloss": "and I will be",
+     "sense": "Qal III.2",
+     "note": "yiqtol, first person singular, with עִם: be with"
+    },
+    {
+     "id": "26:3.5",
+     "gloss": "with you",
+     "sense": "1"
+    },
+    {
+     "id": "26:3.6",
+     "gloss": "and bless you",
+     "sense": "Pi 2",
+     "note": "piel yiqtol, God as subject"
+    },
+    {
+     "id": "26:3.7",
+     "gloss": "for",
+     "sense": "3"
+    },
+    {
+     "id": "26:3.8",
+     "gloss": "to you"
+    },
+    {
+     "id": "26:3.9",
+     "gloss": "and to your offspring",
+     "sense": "4"
+    },
+    {
+     "id": "26:3.10",
+     "gloss": "I will give",
+     "sense": "Qal 1"
+    },
+    {
+     "id": "26:3.11",
+     "gloss": "-",
+     "lex": "bdb:a.gm.aa"
+    },
+    {
+     "id": "26:3.12",
+     "gloss": "all",
+     "sense": "1"
+    },
+    {
+     "id": "26:3.13",
+     "gloss": "lands",
+     "sense": "5"
+    },
+    {
+     "id": "26:3.14",
+     "gloss": "these"
+    },
+    {
+     "id": "26:3.15",
+     "gloss": "and I will establish",
+     "sense": "Hiph 2.c",
+     "note": "weqatal, hifil of קוּם: set up the oath"
+    },
+    {
+     "id": "26:3.16",
+     "gloss": "-",
+     "lex": "bdb:a.gm.aa"
+    },
+    {
+     "id": "26:3.17",
+     "gloss": "the oath"
+    },
+    {
+     "id": "26:3.18",
+     "gloss": "that"
+    },
+    {
+     "id": "26:3.19",
+     "gloss": "I swore",
+     "sense": "Niph",
+     "note": "nifal qatal, first person singular"
+    },
+    {
+     "id": "26:3.20",
+     "gloss": "to Abraham"
+    },
+    {
+     "id": "26:3.21",
+     "gloss": "your father",
+     "sense": "1"
+    }
+   ],
+   "phrases": [
+    {
+     "tokens": [
+      "26:3.1",
+      "26:3.2",
+      "26:3.3"
+     ],
+     "english": "Sojourn in this land",
+     "literal": "sojourn in-the-land this"
+    },
+    {
+     "tokens": [
+      "26:3.4",
+      "26:3.5"
+     ],
+     "english": "and I will be with you",
+     "literal": "and-I-will-be with-you"
+    },
+    {
+     "tokens": [
+      "26:3.6"
+     ],
+     "english": "and bless you",
+     "literal": "and-I-will-bless-you"
+    },
+    {
+     "tokens": [
+      "26:3.7",
+      "26:3.8",
+      "26:3.9"
+     ],
+     "english": "for to you and to your offspring",
+     "literal": "for to-you and-to-offspring-your"
+    },
+    {
+     "tokens": [
+      "26:3.10",
+      "26:3.11",
+      "26:3.12",
+      "26:3.13",
+      "26:3.14"
+     ],
+     "english": "I will give all these lands",
+     "literal": "I-will-give [obj] all lands the-these"
+    },
+    {
+     "tokens": [
+      "26:3.15",
+      "26:3.16",
+      "26:3.17"
+     ],
+     "english": "and I will establish the oath",
+     "literal": "and-I-will-establish [obj] the-oath"
+    },
+    {
+     "tokens": [
+      "26:3.18",
+      "26:3.19",
+      "26:3.20",
+      "26:3.21"
+     ],
+     "english": "that I swore to Abraham your father",
+     "literal": "which I-swore to-Abraham father-your"
+    }
+   ],
+   "grammar": [
+    "גּוּר ... וְאֶהְיֶה ... וַאֲבָרְכֶךָּ: an imperative and two first-person yiqtol forms set the terms: 'sojourn', 'I will be with you', 'I will bless you'.",
+    "כִּי־לְךָ וּלְזַרְעֲךָ אֶתֵּן: the clause with כִּי gives the reason for the promise: to you and to your offspring I will give the lands.",
+    "וַהֲקִמֹתִי: a weqatal (sequential perfect) continues the future in the hifil of קוּם, here 'establish' (set up) the oath.",
+    "נִשְׁבַּעְתִּי: nifal qatal, 'I swore', refers back to the oath made to Abraham; the oath is the earlier one, not a new one.",
+    "The zaqef qaton on הַזֹּאת and the munaḥ on בָּאָרֶץ carry the first clause; the tipḥa on עִמְּךָ divides the list of terms."
+   ],
+   "note": "'Sojourn' renders גּוּר as residence without citizenship in the land. 'I will bless you' is kept without the commentator's gloss on its content.",
+   "commentary": [
+    {
+     "anchor": "sforno:26:3:3",
+     "relation": "records",
+     "summary": "Sforno: 'I will bless you' means with property and livestock, and not outside the land. The English keeps the bare verb; this reading is in readings."
+    }
+   ],
+   "apparatus": [],
+   "context": [],
+   "readings": [
+    {
+     "tokens": [
+      "26:3.6"
+     ],
+     "english": "and I will bless you with wealth and livestock",
+     "source": "sforno:26:3:3",
+     "note": "Sforno gives the content of the blessing as property and cattle, and only inside the land."
+    }
+   ]
+  },
+  {
+   "ref": "26:4",
+   "english": "I will make your offspring as numerous as the stars of heaven, and I will give your offspring all these lands; and all the nations of the earth shall bless themselves by your offspring.",
+   "literal": "and-I-will-make-many [obj] offspring-your as-stars-of heavens and-I-will-give to-offspring-your [obj] all lands these and-they-shall-bless-themselves in-offspring-your all nations-of the-earth",
+   "tokens": [
+    {
+     "id": "26:4.1",
+     "gloss": "and I will make many",
+     "sense": "Hiph 1",
+     "note": "weqatal of רָבָה"
+    },
+    {
+     "id": "26:4.2",
+     "gloss": "-",
+     "lex": "bdb:a.gm.aa"
+    },
+    {
+     "id": "26:4.3",
+     "gloss": "your offspring",
+     "sense": "4"
+    },
+    {
+     "id": "26:4.4",
+     "gloss": "as the stars of"
+    },
+    {
+     "id": "26:4.5",
+     "gloss": "heaven",
+     "sense": "1.a"
+    },
+    {
+     "id": "26:4.6",
+     "gloss": "and I will give",
+     "sense": "Qal 1",
+     "note": "weqatal"
+    },
+    {
+     "id": "26:4.7",
+     "gloss": "to your offspring",
+     "sense": "4"
+    },
+    {
+     "id": "26:4.8",
+     "gloss": "-",
+     "lex": "bdb:a.gm.aa"
+    },
+    {
+     "id": "26:4.9",
+     "gloss": "all",
+     "sense": "1"
+    },
+    {
+     "id": "26:4.10",
+     "gloss": "lands",
+     "sense": "5"
+    },
+    {
+     "id": "26:4.11",
+     "gloss": "these"
+    },
+    {
+     "id": "26:4.12",
+     "gloss": "shall bless themselves",
+     "sense": "Hithp",
+     "note": "weqatal of the hitpaʿel: reflexive or passive; the sense is debated (see readings)"
+    },
+    {
+     "id": "26:4.13",
+     "gloss": "by your offspring",
+     "sense": "4"
+    },
+    {
+     "id": "26:4.14",
+     "gloss": "all",
+     "sense": "1"
+    },
+    {
+     "id": "26:4.15",
+     "gloss": "nations of"
+    },
+    {
+     "id": "26:4.16",
+     "gloss": "the earth",
+     "sense": "1.a"
+    }
+   ],
+   "phrases": [
+    {
+     "tokens": [
+      "26:4.1",
+      "26:4.2",
+      "26:4.3"
+     ],
+     "english": "I will make your offspring as numerous",
+     "literal": "and-I-will-make-many [obj] offspring-your"
+    },
+    {
+     "tokens": [
+      "26:4.4",
+      "26:4.5"
+     ],
+     "english": "as the stars of heaven",
+     "literal": "as-stars-of heavens"
+    },
+    {
+     "tokens": [
+      "26:4.6",
+      "26:4.7"
+     ],
+     "english": "and I will give your offspring",
+     "literal": "and-I-will-give to-offspring-your"
+    },
+    {
+     "tokens": [
+      "26:4.8",
+      "26:4.9",
+      "26:4.10",
+      "26:4.11"
+     ],
+     "english": "all these lands",
+     "literal": "[obj] all lands these"
+    },
+    {
+     "tokens": [
+      "26:4.12",
+      "26:4.13"
+     ],
+     "english": "shall bless themselves by your offspring",
+     "literal": "they-shall-bless-themselves in-offspring-your"
+    },
+    {
+     "tokens": [
+      "26:4.14",
+      "26:4.15",
+      "26:4.16"
+     ],
+     "english": "all the nations of the earth",
+     "literal": "all nations-of the-earth"
+    }
+   ],
+   "grammar": [
+    "וְהִרְבֵּיתִי ... וְנָתַתִּי: two weqatal forms continue the promise, 'I will make many' and 'I will give'.",
+    "כְּכוֹכְבֵי הַשָּׁמַיִם: the comparison with כְּ, 'as the stars of the heavens'; the construct plural comes before the article noun.",
+    "וְהִתְבָּרְכוּ: weqatal of the hitpaʿel of בָּרַךְ, third person plural, 'they shall bless themselves'; the reflexive sense is one of two readings.",
+    "The tipḥa on הָאֲרָצֹת and the etnaḥta on הָאֵל divide the list of the lands from the promise of the nations."
+   ],
+   "note": "'Shall bless themselves' keeps the reflexive of the hitpaʿel; Rashi's reading that the nations use Isaac's line as a formula is recorded in readings.",
+   "commentary": [
+    {
+     "anchor": "rashi:26:4:1",
+     "relation": "records",
+     "summary": "Rashi reads the verb as a blessing formula: a man says to his son, 'may your offspring be like Isaac's offspring', and the nations will use Abraham's offspring in that way. The English adopts the plain reflexive; the formula is kept in readings."
+    }
+   ],
+   "apparatus": [
+    "26:4.12: WLC reads וְהִתְבָּרֲכ֣וּ; the base reads וְהִתְבָּרְכ֣וּ."
+   ],
+   "context": [],
+   "readings": [
+    {
+     "tokens": [
+      "26:4.12",
+      "26:4.13"
+     ],
+     "english": "shall use your offspring as a blessing formula",
+     "source": "rashi:26:4:1",
+     "note": "Rashi: 'they shall bless themselves by your offspring' is a formula said by a father to a son, 'may your offspring be like Isaac's'."
+    }
+   ]
+  },
+  {
+   "ref": "26:5",
+   "english": "Because Abraham obeyed my voice and kept my charge, my commandments, my statutes and my laws.\"",
+   "literal": "because which heard Abraham by-voice-my and-kept charge-my commandments-my statutes-my and-laws-my",
+   "tokens": [
+    {
+     "id": "26:5.1",
+     "gloss": "because"
+    },
+    {
+     "id": "26:5.2",
+     "gloss": "that"
+    },
+    {
+     "id": "26:5.3",
+     "gloss": "obeyed",
+     "sense": "Qal 1"
+    },
+    {
+     "id": "26:5.4",
+     "gloss": "Abraham"
+    },
+    {
+     "id": "26:5.5",
+     "gloss": "my voice"
+    },
+    {
+     "id": "26:5.6",
+     "gloss": "and kept",
+     "sense": "Qal 1.a",
+     "note": "wayyiqtol"
+    },
+    {
+     "id": "26:5.7",
+     "gloss": "my charge"
+    },
+    {
+     "id": "26:5.8",
+     "gloss": "my commandments"
+    },
+    {
+     "id": "26:5.9",
+     "gloss": "my statutes"
+    },
+    {
+     "id": "26:5.10",
+     "gloss": "and my laws",
+     "sense": "2"
+    }
+   ],
+   "phrases": [
+    {
+     "tokens": [
+      "26:5.1",
+      "26:5.2"
+     ],
+     "english": "Because",
+     "literal": "because which"
+    },
+    {
+     "tokens": [
+      "26:5.3",
+      "26:5.4",
+      "26:5.5"
+     ],
+     "english": "Abraham obeyed my voice",
+     "literal": "heard Abraham by-voice-my"
+    },
+    {
+     "tokens": [
+      "26:5.6",
+      "26:5.7"
+     ],
+     "english": "and kept my charge",
+     "literal": "and-kept charge-my"
+    },
+    {
+     "tokens": [
+      "26:5.8"
+     ],
+     "english": "my commandments",
+     "literal": "commandments-my"
+    },
+    {
+     "tokens": [
+      "26:5.9"
+     ],
+     "english": "my statutes",
+     "literal": "statutes-my"
+    },
+    {
+     "tokens": [
+      "26:5.10"
+     ],
+     "english": "and my laws",
+     "literal": "and-laws-my"
+    }
+   ],
+   "grammar": [
+    "עֵקֶב אֲשֶׁר: 'because'; the clause gives the reason for the promise in the speech.",
+    "שָׁמַע בְּקוֹלִי: a qatal, 'Abraham obeyed my voice', followed by the wayyiqtol וַיִּשְׁמֹר, which carries the reason into a series.",
+    "מִשְׁמַרְתִּי, מִצְוֺתַי, חֻקּוֹתַי, וְתוֹרֹתָי: four nouns with the first-person suffix, one for each kind of duty, the list ends on the law.",
+    "The zaqef gadol on עֵקֶב opens the verse; the silluq on וְתוֹרֹתָי closes the speech that began in 26:2."
+   ],
+   "note": "'Because' keeps the causal sense of עֵקֶב. Ibn Ezra's reading of 'my charge' as the whole of what Abraham had to keep is followed in the English, and his examples are in the commentary.",
+   "commentary": [
+    {
+     "anchor": "ibn-ezra:26:5:1",
+     "relation": "follows",
+     "summary": "Ibn Ezra: 'my charge' (mishmarti) comprises all that Abraham was bound to keep, the commandments, statutes and laws; he gives as instances the commandments 'Go forth' and 'Take now your son'."
+    },
+    {
+     "anchor": "ibn-ezra:26:5:2",
+     "relation": "follows",
+     "summary": "Ibn Ezra: the statutes (chuqqot) are God's ordinances that a man follows in his deeds, planted in the heart, and the Torah is the instruction Abraham kept, including the circumcision of himself, his sons and his servants. His cross-reference to Ex 24:12 does not bear on the English."
+    },
+    {
+     "anchor": "rashi:26:5:1",
+     "relation": "records",
+     "summary": "Rashi: 'obeyed my voice' means 'when I tested him'. The English keeps the plain sense of obedience; the reading is kept in readings."
+    },
+    {
+     "anchor": "radak:26:5:1",
+     "relation": "records",
+     "summary": "Radak: 'because' means 'as a reward for': God gave Abraham the land in reward for hearing God's voice, even to binding his only son. The English keeps 'because'; the reward reading is kept in readings."
+    }
+   ],
+   "apparatus": [],
+   "context": [],
+   "readings": [
+    {
+     "tokens": [
+      "26:5.1"
+     ],
+     "english": "as a reward for",
+     "source": "radak:26:5:1",
+     "note": "Radak reads עֵקֶב as reward (בִּשְׂכַר) rather than the plain cause."
+    },
+    {
+     "tokens": [
+      "26:5.3",
+      "26:5.4",
+      "26:5.5"
+     ],
+     "english": "when I tested Abraham",
+     "source": "rashi:26:5:1",
+     "note": "Rashi reads 'my voice' as the time of the trial, not as obedience."
+    }
+   ]
+  },
+  {
+   "ref": "26:6",
+   "english": "Isaac settled in Gerar.",
+   "literal": "and-settled Isaac in-Gerar",
+   "tokens": [
+    {
+     "id": "26:6.1",
+     "gloss": "and settled",
+     "sense": "Qal 3",
+     "note": "wayyiqtol of יָשַׁב"
+    },
+    {
+     "id": "26:6.2",
+     "gloss": "Isaac"
+    },
+    {
+     "id": "26:6.3",
+     "gloss": "in Gerar"
+    }
+   ],
+   "phrases": [
+    {
+     "tokens": [
+      "26:6.1",
+      "26:6.2",
+      "26:6.3"
+     ],
+     "english": "Isaac settled in Gerar",
+     "literal": "and-settled Isaac in-Gerar"
+    }
+   ],
+   "grammar": [
+    "וַיֵּשֶׁב: wayyiqtol of יָשַׁב, 'dwell, have one's abode', after the speech of 26:2–5; the verb is singular and comes first.",
+    "The silluq ends a single clause, and the verse is the shortest of the unit.",
+    "בִּגְרָר: the preposition ב with the place name, 'in Gerar', the place named in 26:1."
+   ],
+   "note": "The English gives the act only. Ibn Ezra's reason, that Isaac did as God had commanded him, is recorded in the commentary.",
+   "commentary": [
+    {
+     "anchor": "ibn-ezra:26:6:1",
+     "relation": "not-applicable",
+     "summary": "Ibn Ezra: Isaac did as God had commanded him. This gives the reason for his staying, not a reading of the words, so the English does not adopt it and the motive is kept in the notes."
+    }
+   ],
+   "apparatus": [],
+   "context": [],
+   "readings": []
+  },
+  {
+   "ref": "26:7",
+   "english": "The men of the place asked about his wife. He said, \"She is my sister,\" for he was afraid to say that she was his wife, lest the men of the place kill him on account of Rebekah, for she was beautiful to look at.",
+   "literal": "and-asked the-men-of the-place about-wife-his and-said sister-my she for feared to-say wife-my lest they-kill-me the-men-of the-place concerning Rebekah for good-of appearance she",
+   "tokens": [
+    {
+     "id": "26:7.1",
+     "gloss": "asked",
+     "sense": "Qal 2.a",
+     "note": "wayyiqtol"
+    },
+    {
+     "id": "26:7.2",
+     "gloss": "the men of"
+    },
+    {
+     "id": "26:7.3",
+     "gloss": "the place",
+     "sense": "2.a"
+    },
+    {
+     "id": "26:7.4",
+     "gloss": "about his wife",
+     "sense": "2"
+    },
+    {
+     "id": "26:7.5",
+     "gloss": "and he said",
+     "sense": "Qal 1",
+     "note": "wayyiqtol"
+    },
+    {
+     "id": "26:7.6",
+     "gloss": "my sister",
+     "sense": "1"
+    },
+    {
+     "id": "26:7.7",
+     "gloss": "she is"
+    },
+    {
+     "id": "26:7.8",
+     "gloss": "for",
+     "sense": "3"
+    },
+    {
+     "id": "26:7.9",
+     "gloss": "he was afraid",
+     "sense": "Qal 1",
+     "note": "כִּי with a past verb: Ibn Ezra"
+    },
+    {
+     "id": "26:7.10",
+     "gloss": "to say",
+     "sense": "Qal 1",
+     "note": "infinitive construct with לְ"
+    },
+    {
+     "id": "26:7.11",
+     "gloss": "his wife",
+     "sense": "2"
+    },
+    {
+     "id": "26:7.12",
+     "gloss": "lest",
+     "sense": "1"
+    },
+    {
+     "id": "26:7.13",
+     "gloss": "kill him",
+     "sense": "Qal 1.a"
+    },
+    {
+     "id": "26:7.14",
+     "gloss": "the men of"
+    },
+    {
+     "id": "26:7.15",
+     "gloss": "the place",
+     "sense": "2.a"
+    },
+    {
+     "id": "26:7.16",
+     "gloss": "on account of",
+     "sense": "II.7"
+    },
+    {
+     "id": "26:7.17",
+     "gloss": "Rebekah"
+    },
+    {
+     "id": "26:7.18",
+     "gloss": "for",
+     "sense": "3"
+    },
+    {
+     "id": "26:7.19",
+     "gloss": "beautiful",
+     "sense": "2"
+    },
+    {
+     "id": "26:7.20",
+     "gloss": "to look at",
+     "sense": "1.b"
+    },
+    {
+     "id": "26:7.21",
+     "gloss": "she was"
+    }
+   ],
+   "phrases": [
+    {
+     "tokens": [
+      "26:7.1",
+      "26:7.2",
+      "26:7.3",
+      "26:7.4"
+     ],
+     "english": "The men of the place asked about his wife.",
+     "literal": "and-asked the-men-of the-place about-wife-his"
+    },
+    {
+     "tokens": [
+      "26:7.5",
+      "26:7.6",
+      "26:7.7"
+     ],
+     "english": "He said, \"She is my sister,\"",
+     "literal": "and-said sister-my she"
+    },
+    {
+     "tokens": [
+      "26:7.8",
+      "26:7.9",
+      "26:7.10",
+      "26:7.11"
+     ],
+     "english": "for he was afraid to say that she was his wife,",
+     "literal": "for feared to-say wife-my"
+    },
+    {
+     "tokens": [
+      "26:7.12",
+      "26:7.13",
+      "26:7.14",
+      "26:7.15"
+     ],
+     "english": "lest the men of the place kill him",
+     "literal": "lest they-kill-me the-men-of the-place"
+    },
+    {
+     "tokens": [
+      "26:7.16",
+      "26:7.17"
+     ],
+     "english": "on account of Rebekah,",
+     "literal": "concerning Rebekah"
+    },
+    {
+     "tokens": [
+      "26:7.18",
+      "26:7.19",
+      "26:7.20",
+      "26:7.21"
+     ],
+     "english": "for she was beautiful to look at.",
+     "literal": "for good-of appearance she"
+    }
+   ],
+   "grammar": [
+    "וַיִּשְׁאֲלוּ ... לְאִשְׁתּוֹ: a plural subject, 'the men of the place', and a verb with a preposition, 'asked about his wife'.",
+    "וַיֹּאמֶר אֲחֹתִי הִוא: a nominal line, 'my sister, she'; the English supplies the copula 'is' and keeps the quotation.",
+    "כִּי יָרֵא לֵאמֹר: כִּי is 'for' with a past verb (Ibn Ezra); the infinitive לֵאמֹר is the object of the fear.",
+    "פֶּן־יַֽהַרְגֻנִי: 'lest' with the imperfect, the object suffix 'me' in Isaac's own thought, rendered 'him' in the narration.",
+    "The zaqef qaton on רִבְקָה and the silluq on הִוא divide the clauses."
+   ],
+   "note": "The line 'my wife' is Isaac's unspoken thought and is given in indirect speech, not in quotation, because the verse reports what he feared to say. The quoted line is only 'She is my sister'.",
+   "commentary": [
+    {
+     "anchor": "ibn-ezra:26:7:1",
+     "relation": "follows",
+     "summary": "Ibn Ezra: 'to his wife' means 'on account of his wife', as in 'lest they say of me' (Judges 9:54). The English reads 'about his wife', which keeps the concerning sense."
+    },
+    {
+     "anchor": "ibn-ezra:26:7:2",
+     "relation": "follows",
+     "summary": "Ibn Ezra: כִּי יָרֵא is a past verb, 'for he had been afraid', as in 'when Isaac was old' (27:1), and the words 'for he said' are left out before 'lest they kill me'. The English 'for he was afraid to say' supplies the missing verb."
+    }
+   ],
+   "apparatus": [
+    "26:7.21: WLC reads הִֽיא; the base reads הִֽוא."
+   ],
+   "context": [
+    "A wife described as a sister: scholars differ on whether this reflects a recognized custom of the time or a device of the story. The English gives the words without a verdict."
+   ],
+   "readings": []
+  },
+  {
+   "ref": "26:8",
+   "english": "When the days had grown long for him there, Abimelech, king of the Philistines, looked down through the window and saw. Look, Isaac was playing with Rebekah his wife.",
+   "literal": "and-it-was when long to-him there the-days and-looked-down Abimelech king-of Philistines through the-window and-saw and-look Isaac playing with Rebekah wife-his",
+   "tokens": [
+    {
+     "id": "26:8.1",
+     "gloss": "and it was",
+     "sense": "Qal I.2.a.(1)",
+     "note": "wayyiqtol of הָיָה"
+    },
+    {
+     "id": "26:8.2",
+     "gloss": "when",
+     "sense": "2.a"
+    },
+    {
+     "id": "26:8.3",
+     "gloss": "had grown long",
+     "sense": "Qal",
+     "note": "perfect, third person plural"
+    },
+    {
+     "id": "26:8.4",
+     "gloss": "for him"
+    },
+    {
+     "id": "26:8.5",
+     "gloss": "there"
+    },
+    {
+     "id": "26:8.6",
+     "gloss": "the days",
+     "sense": "4"
+    },
+    {
+     "id": "26:8.7",
+     "gloss": "looked down",
+     "sense": "Hiph",
+     "note": "wayyiqtol of שָׁקַף"
+    },
+    {
+     "id": "26:8.8",
+     "gloss": "Abimelech",
+     "sense": "1"
+    },
+    {
+     "id": "26:8.9",
+     "gloss": "king"
+    },
+    {
+     "id": "26:8.10",
+     "gloss": "of the Philistines"
+    },
+    {
+     "id": "26:8.11",
+     "gloss": "through"
+    },
+    {
+     "id": "26:8.12",
+     "gloss": "the window"
+    },
+    {
+     "id": "26:8.13",
+     "gloss": "and saw",
+     "sense": "Qal 1.a",
+     "note": "wayyiqtol"
+    },
+    {
+     "id": "26:8.14",
+     "gloss": "and look"
+    },
+    {
+     "id": "26:8.15",
+     "gloss": "Isaac"
+    },
+    {
+     "id": "26:8.16",
+     "gloss": "was playing",
+     "sense": "Pi 2",
+     "note": "piel participle of צָחַק"
+    },
+    {
+     "id": "26:8.17",
+     "gloss": "with",
+     "sense": "1",
+     "lex": "bdb:a.gn.aa",
+     "note": "אֵת here is the preposition 'with', not the object marker"
+    },
+    {
+     "id": "26:8.18",
+     "gloss": "Rebekah"
+    },
+    {
+     "id": "26:8.19",
+     "gloss": "his wife",
+     "sense": "2"
+    }
+   ],
+   "phrases": [
+    {
+     "tokens": [
+      "26:8.1",
+      "26:8.2",
+      "26:8.3",
+      "26:8.4",
+      "26:8.5",
+      "26:8.6"
+     ],
+     "english": "When the days had grown long for him there,",
+     "literal": "and-it-was when long to-him there the-days"
+    },
+    {
+     "tokens": [
+      "26:8.7",
+      "26:8.8",
+      "26:8.9",
+      "26:8.10"
+     ],
+     "english": "Abimelech, king of the Philistines, looked down",
+     "literal": "and-looked-down Abimelech king-of Philistines"
+    },
+    {
+     "tokens": [
+      "26:8.11",
+      "26:8.12"
+     ],
+     "english": "through the window",
+     "literal": "through the-window"
+    },
+    {
+     "tokens": [
+      "26:8.13",
+      "26:8.14"
+     ],
+     "english": "and saw. Look,",
+     "literal": "and-saw and-look"
+    },
+    {
+     "tokens": [
+      "26:8.15",
+      "26:8.16",
+      "26:8.17",
+      "26:8.18",
+      "26:8.19"
+     ],
+     "english": "Isaac was playing with Rebekah his wife.",
+     "literal": "Isaac playing with Rebekah wife-his"
+    }
+   ],
+   "grammar": [
+    "וַיְהִי כִּי אָרְכוּ לוֹ שָׁם הַיָּמִים: a time clause, 'it was, when the days grew long for him there'; the verb is plural with 'the days' after it.",
+    "וַיַּשְׁקֵף ... וַיַּרְא: two wayyiqtol verbs, Abimelech 'looked down' (hifil of שָׁקַף) and 'saw'.",
+    "וְהִנֵּה יִצְחָק מְצַחֵק: the particle introduces what is seen, 'and look, Isaac was playing'; the participle is in the present.",
+    "אֵת רִבְקָה אִשְׁתּוֹ: 'with Rebekah his wife'; the particle אֵת is the preposition 'with' and not the object marker."
+   ],
+   "note": "'Look' renders וְהִנֵּה without 'behold'. 'Playing' follows the piel sense of צָחַק (sport, play); Onkelos' 'smiling' is kept in readings.",
+   "commentary": [
+    {
+     "anchor": "onkelos:26:8:1",
+     "relation": "records",
+     "summary": "Targum Onkelos: the window is a lattice (ḥarakha), and Isaac is smiling with Rebekah. The English keeps 'window' and 'playing'; both readings are in readings."
+    }
+   ],
+   "apparatus": [],
+   "context": [
+    "The window (חַלּוֹן) is an opening in a wall of a house through which one could look out; the verse does not say its size or place, and Onkelos renders it a lattice."
+   ],
+   "readings": [
+    {
+     "tokens": [
+      "26:8.11",
+      "26:8.12"
+     ],
+     "english": "from the lattice",
+     "source": "onkelos:26:8:1",
+     "note": "Onkelos reads the window as a lattice (ḥarakha)."
+    },
+    {
+     "tokens": [
+      "26:8.16",
+      "26:8.17",
+      "26:8.18"
+     ],
+     "english": "smiling with Rebekah",
+     "source": "onkelos:26:8:1",
+     "note": "Onkelos reads צָחַק as smiling (the qal sense), not as sport or play (the piel sense the English takes).",
+     "senses": [
+      {
+       "id": "26:8.16",
+       "sense": "Qal"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
