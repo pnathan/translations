@@ -1,0 +1,1058 @@
+{
+  "unit": "toldot-02",
+  "model": "haiku",
+  "segments": [
+    {
+      "ref": "25:27",
+      "english": "The boys grew up; Esau became a man skilled in hunting, a man of the field; while Jacob was a blameless man, dwelling in tents.",
+      "literal": "and-they-grew-up the-boys and-became Esau man knowing hunting man of-field and-Jacob man blameless dwelling tents",
+      "tokens": [
+        {
+          "id": "25:27.1",
+          "gloss": "grew up",
+          "sense": "Qal 1",
+          "note": "wayyiqtol (sequential past) of the qal of גָּדַל; the boys are the subject."
+        },
+        {
+          "id": "25:27.2",
+          "gloss": "the boys",
+          "sense": "1"
+        },
+        {
+          "id": "25:27.3",
+          "gloss": "became",
+          "sense": "Qal II.2.a",
+          "note": "wayyiqtol of הָיָה with a predicate noun: 'became', not 'was'."
+        },
+        {
+          "id": "25:27.4",
+          "gloss": "Esau"
+        },
+        {
+          "id": "25:27.5",
+          "gloss": "a man"
+        },
+        {
+          "id": "25:27.6",
+          "gloss": "skilled in",
+          "sense": "Qal 4.b",
+          "note": "participle of יָדַע with an object: 'skilled in'."
+        },
+        {
+          "id": "25:27.7",
+          "gloss": "hunting"
+        },
+        {
+          "id": "25:27.8",
+          "gloss": "man of"
+        },
+        {
+          "id": "25:27.9",
+          "gloss": "the field",
+          "sense": "1",
+          "note": "construct chain: 'man of the field'."
+        },
+        {
+          "id": "25:27.10",
+          "gloss": "while Jacob",
+          "sense": "1",
+          "note": "the ו here marks contrast: 'while'."
+        },
+        {
+          "id": "25:27.11",
+          "gloss": "a man"
+        },
+        {
+          "id": "25:27.12",
+          "gloss": "blameless",
+          "sense": "3"
+        },
+        {
+          "id": "25:27.13",
+          "gloss": "dwelling",
+          "sense": "Qal 3",
+          "note": "participle of יָשַׁב describing a settled state."
+        },
+        {
+          "id": "25:27.14",
+          "gloss": "tents",
+          "sense": "1"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "25:27.1",
+            "25:27.2"
+          ],
+          "english": "The boys grew up",
+          "literal": "and-grew-up the-boys"
+        },
+        {
+          "tokens": [
+            "25:27.3",
+            "25:27.4",
+            "25:27.5",
+            "25:27.6",
+            "25:27.7"
+          ],
+          "english": "Esau became a man skilled in hunting",
+          "literal": "and-became Esau man knowing hunting"
+        },
+        {
+          "tokens": [
+            "25:27.8",
+            "25:27.9"
+          ],
+          "english": "a man of the field",
+          "literal": "man of-field"
+        },
+        {
+          "tokens": [
+            "25:27.10",
+            "25:27.11",
+            "25:27.12",
+            "25:27.13",
+            "25:27.14"
+          ],
+          "english": "while Jacob was a blameless man, dwelling in tents",
+          "literal": "and-Jacob man blameless dwelling tents",
+          "note": "No verb in the Hebrew; 'was' is the copula English requires."
+        }
+      ],
+      "grammar": [
+        "The wayyiqtol verbs וַיִּגְדְּלוּ and וַיְהִי carry the narrative sequence; הָיָה with a predicate noun means 'became'.",
+        "The etnaḥta on שָׂדֶה (25:27.9) divides the verse: Esau is described in the first half, Jacob in the second.",
+        "The two halves are built in parallel: אִישׁ יֹדֵעַ צַיִד and אִישׁ שָׂדֶה for Esau, אִישׁ תָּם יֹשֵׁב אֹהָלִים for Jacob.",
+        "The clause וְיַעֲקֹב אִישׁ תָּם יֹשֵׁב אֹהָלִים has no verb; English 'was' is the copula. The participle יֹשֵׁב describes a settled state."
+      ],
+      "note": "'Skilled in' is the sense of יָדַע with an object (Qal 4.b). Ibn Ezra's reading of the same two words is recorded in readings.",
+      "commentary": [
+        {
+          "anchor": "ibn-ezra:25:27:1",
+          "relation": "records",
+          "summary": "Ibn Ezra reads 'knowing the hunt' as always full of deceits, since most beasts are caught by deceit, and takes Jacob as the reverse of Esau. The English keeps the sense of the verb, 'skilled in hunting'; his deceit reading is recorded in readings."
+        },
+        {
+          "anchor": "rashi:25:27:3",
+          "relation": "follows",
+          "summary": "Rashi reads 'a man of the field' plainly: a man at leisure who hunts beasts and birds with his bow. The English keeps the words 'a man of the field'."
+        },
+        {
+          "anchor": "rashi:25:27:4",
+          "relation": "follows",
+          "summary": "Rashi reads tam as one not versed in deceit, whose heart matches his mouth. The English 'blameless' keeps the sense of moral innocence."
+        },
+        {
+          "anchor": "rashi:25:27:2",
+          "relation": "not-applicable",
+          "summary": "Rashi's account of Esau deceiving his father with questions about the tithe of salt and straw is a midrash, not the plain sense."
+        }
+      ],
+      "apparatus": [
+        "No variant reading is recorded for this verse in the pack."
+      ],
+      "readings": [
+        {
+          "tokens": [
+            "25:27.6",
+            "25:27.7"
+          ],
+          "english": "always full of deceit in hunting",
+          "source": "ibn-ezra:25:27:1",
+          "note": "Ibn Ezra: knowing the hunt means always full of deceits, since most beasts are caught by deceit."
+        }
+      ]
+    },
+    {
+      "ref": "25:28",
+      "english": "Isaac loved Esau, because game was in his mouth; but Rebekah loved Jacob.",
+      "literal": "and-loved Isaac [object-marker]-Esau because game in-his-mouth and-Rebekah loving [object-marker]-Jacob",
+      "tokens": [
+        {
+          "id": "25:28.1",
+          "gloss": "loved",
+          "sense": "Qal 1",
+          "note": "wayyiqtol of אָהֵב."
+        },
+        {
+          "id": "25:28.2",
+          "gloss": "Isaac"
+        },
+        {
+          "id": "25:28.3",
+          "gloss": "(object marker)",
+          "note": "The object marker אֵת has no English counterpart."
+        },
+        {
+          "id": "25:28.4",
+          "gloss": "Esau"
+        },
+        {
+          "id": "25:28.5",
+          "gloss": "because",
+          "note": "כִּי introduces a clause with no verb."
+        },
+        {
+          "id": "25:28.6",
+          "gloss": "game"
+        },
+        {
+          "id": "25:28.7",
+          "gloss": "in his mouth",
+          "sense": "6",
+          "note": "ב with פֶּה and a suffix; BDB sense 6, with prepositions."
+        },
+        {
+          "id": "25:28.8",
+          "gloss": "but Rebekah",
+          "note": "ו rendered by its contrastive sense."
+        },
+        {
+          "id": "25:28.9",
+          "gloss": "loved",
+          "sense": "Qal 1",
+          "note": "feminine participle agreeing with Rebekah."
+        },
+        {
+          "id": "25:28.10",
+          "gloss": "(object marker)"
+        },
+        {
+          "id": "25:28.11",
+          "gloss": "Jacob",
+          "sense": "1"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "25:28.1",
+            "25:28.2",
+            "25:28.3",
+            "25:28.4"
+          ],
+          "english": "Isaac loved Esau",
+          "literal": "and-loved Isaac [object-marker]-Esau"
+        },
+        {
+          "tokens": [
+            "25:28.5",
+            "25:28.6",
+            "25:28.7"
+          ],
+          "english": "because game was in his mouth",
+          "literal": "because game in-his-mouth",
+          "note": "The copula 'was' is the only word added; the Hebrew clause is verbless."
+        },
+        {
+          "tokens": [
+            "25:28.8",
+            "25:28.9",
+            "25:28.10",
+            "25:28.11"
+          ],
+          "english": "but Rebekah loved Jacob",
+          "literal": "and-Rebekah loving [object-marker]-Jacob"
+        }
+      ],
+      "grammar": [
+        "The clause כִּי צַיִד בְּפִיו has no verb; English 'was' is the copula it needs.",
+        "The etnaḥta on בְּפִיו (25:28.7) divides the verse: Isaac's love of Esau in the first half, Rebekah's love of Jacob in the second.",
+        "The pronoun in בְּפִיו does not name its owner. The English keeps 'his' open; the readings give the two candidates.",
+        "The contrast between the two parents is marked by the ו before וְרִבְקָה, which the English renders 'but'."
+      ],
+      "note": "The English 'his mouth' keeps the ambiguity of the Hebrew suffix. The readings give Rashi's and Onkelos' reading (Isaac's mouth) and Ibn Ezra's verb.",
+      "commentary": [
+        {
+          "anchor": "ibn-ezra:25:28:1",
+          "relation": "records",
+          "summary": "Ibn Ezra supplies a verb, 'brings' (מביא ציד בפיו): he brings game in his mouth. The Hebrew has no verb here; the English keeps the verbless clause, and his reading is recorded in readings."
+        },
+        {
+          "anchor": "rashi:25:28:1",
+          "relation": "records",
+          "summary": "Rashi gives the Targum's reading, the game in Isaac's mouth, and sets aside the midrash that the mouth is Esau's, deceiving his father with words. The English keeps 'his'; Rashi's referent is recorded in readings."
+        }
+      ],
+      "apparatus": [
+        "The suffix on בְּפִיו may refer to Isaac or to Esau; the English keeps 'his'."
+      ],
+      "readings": [
+        {
+          "tokens": [
+            "25:28.5",
+            "25:28.6",
+            "25:28.7"
+          ],
+          "english": "because he brought game in his mouth",
+          "source": "ibn-ezra:25:28:1",
+          "note": "Ibn Ezra supplies the verb 'brings' (מביא)."
+        },
+        {
+          "tokens": [
+            "25:28.5",
+            "25:28.6",
+            "25:28.7"
+          ],
+          "english": "because game was in Isaac's mouth",
+          "source": "rashi:25:28:1",
+          "note": "Rashi, as his Targum: the game was in Isaac's mouth."
+        },
+        {
+          "tokens": [
+            "25:28.5",
+            "25:28.6",
+            "25:28.7"
+          ],
+          "english": "because he was eating of his game",
+          "source": "onkelos:25:28:1",
+          "note": "Targum Onkelos reads the phrase as eating: Isaac ate of Esau's game."
+        }
+      ]
+    },
+    {
+      "ref": "25:29",
+      "english": "Jacob boiled a stew. Esau came from the field, and he was faint.",
+      "literal": "and-boiled Jacob stew; and-came Esau from the-field, and-he faint",
+      "tokens": [
+        {
+          "id": "25:29.1",
+          "gloss": "boiled",
+          "sense": "Hiph 1",
+          "note": "hifil (causative) wayyiqtol of זִיד: 'boil, seethe'."
+        },
+        {
+          "id": "25:29.2",
+          "gloss": "Jacob",
+          "sense": "1"
+        },
+        {
+          "id": "25:29.3",
+          "gloss": "a stew",
+          "note": "נָזִיד: a boiled dish of pottage."
+        },
+        {
+          "id": "25:29.4",
+          "gloss": "came",
+          "sense": "Qal 2",
+          "note": "wayyiqtol of בּוֹא."
+        },
+        {
+          "id": "25:29.5",
+          "gloss": "Esau"
+        },
+        {
+          "id": "25:29.6",
+          "gloss": "from",
+          "sense": "1"
+        },
+        {
+          "id": "25:29.7",
+          "gloss": "the field",
+          "sense": "1"
+        },
+        {
+          "id": "25:29.8",
+          "gloss": "and he",
+          "note": "ו with the pronoun הוּא, which resumes Esau as subject."
+        },
+        {
+          "id": "25:29.9",
+          "gloss": "faint"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "25:29.1",
+            "25:29.2",
+            "25:29.3"
+          ],
+          "english": "Jacob boiled a stew",
+          "literal": "and-boiled Jacob stew"
+        },
+        {
+          "tokens": [
+            "25:29.4",
+            "25:29.5",
+            "25:29.6",
+            "25:29.7"
+          ],
+          "english": "Esau came from the field",
+          "literal": "and-came Esau from the-field"
+        },
+        {
+          "tokens": [
+            "25:29.8",
+            "25:29.9"
+          ],
+          "english": "and he was faint",
+          "literal": "and-he faint",
+          "note": "'was' is the copula; the Hebrew adjective has no verb."
+        }
+      ],
+      "grammar": [
+        "וַיָּזֶד is the hifil (causative) of זִיד, 'to cause to boil'; the English 'boiled' is its transitive use.",
+        "The etnaḥta on נָזִיד (25:29.3) closes the first clause; the second clause opens with the wayyiqtol of בּוֹא.",
+        "The pronoun הוּא in וְהוּא עָיֵף is emphatic: Esau is the subject of the faintness.",
+        "The field (הַשָּׂדֶה) is the same word as in 25:27, where Esau is 'a man of the field'."
+      ],
+      "note": "'Faint' is kept without a cause. Ibn Ezra's cause, hunger and thirst, is in readings and commentary.",
+      "commentary": [
+        {
+          "anchor": "ibn-ezra:25:29:1",
+          "relation": "records",
+          "summary": "Ibn Ezra explains 'faint' (עיף) as hungry and thirsty, citing a parallel use of the word. The English keeps 'faint', the sense of the adjective; his cause is recorded in readings."
+        }
+      ],
+      "apparatus": [
+        "No variant reading is recorded for this verse in the pack."
+      ],
+      "readings": [
+        {
+          "tokens": [
+            "25:29.8",
+            "25:29.9"
+          ],
+          "english": "and he was faint with hunger and thirst",
+          "source": "ibn-ezra:25:29:1",
+          "note": "Ibn Ezra: faint means hungry and thirsty."
+        }
+      ]
+    },
+    {
+      "ref": "25:30",
+      "english": "Esau said to Jacob, \"Feed me, please, from this red, red stuff, for I am faint.\" Therefore his name was called Edom.",
+      "literal": "and-said Esau to Jacob, feed-me please from-the-red the-red this, for faint I; on-so called-his-name Edom",
+      "tokens": [
+        {
+          "id": "25:30.1",
+          "gloss": "said",
+          "sense": "Qal 1",
+          "note": "wayyiqtol of אָמַר."
+        },
+        {
+          "id": "25:30.2",
+          "gloss": "Esau"
+        },
+        {
+          "id": "25:30.3",
+          "gloss": "to",
+          "sense": "1"
+        },
+        {
+          "id": "25:30.4",
+          "gloss": "Jacob",
+          "sense": "1"
+        },
+        {
+          "id": "25:30.5",
+          "gloss": "feed me",
+          "note": "hifil imperative with suffix; the lexicon gives swallow, and Ibn Ezra's sense is 'feed me'."
+        },
+        {
+          "id": "25:30.6",
+          "gloss": "please",
+          "note": "the particle of entreaty נָא."
+        },
+        {
+          "id": "25:30.7",
+          "gloss": "from",
+          "sense": "3",
+          "note": "partitive: some of."
+        },
+        {
+          "id": "25:30.8",
+          "gloss": "red"
+        },
+        {
+          "id": "25:30.9",
+          "gloss": "red"
+        },
+        {
+          "id": "25:30.10",
+          "gloss": "this",
+          "sense": "2",
+          "note": "in apposition to the noun before it."
+        },
+        {
+          "id": "25:30.11",
+          "gloss": "for"
+        },
+        {
+          "id": "25:30.12",
+          "gloss": "faint"
+        },
+        {
+          "id": "25:30.13",
+          "gloss": "I"
+        },
+        {
+          "id": "25:30.14",
+          "gloss": "therefore"
+        },
+        {
+          "id": "25:30.15",
+          "gloss": "so"
+        },
+        {
+          "id": "25:30.16",
+          "gloss": "was called",
+          "sense": "Qal 6",
+          "note": "qatal of קָרָא 'call, name'; the subject is not named, so the English is passive."
+        },
+        {
+          "id": "25:30.17",
+          "gloss": "his name",
+          "sense": "2.a"
+        },
+        {
+          "id": "25:30.18",
+          "gloss": "Edom",
+          "sense": "1"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "25:30.1",
+            "25:30.2",
+            "25:30.3",
+            "25:30.4"
+          ],
+          "english": "Esau said to Jacob",
+          "literal": "and-said Esau to Jacob"
+        },
+        {
+          "tokens": [
+            "25:30.5",
+            "25:30.6",
+            "25:30.7",
+            "25:30.8",
+            "25:30.9",
+            "25:30.10"
+          ],
+          "english": "Feed me, please, from this red, red stuff",
+          "literal": "feed-me please from-the-red the-red this"
+        },
+        {
+          "tokens": [
+            "25:30.11",
+            "25:30.12",
+            "25:30.13"
+          ],
+          "english": "for I am faint",
+          "literal": "for faint I",
+          "note": "'am' is the copula; the pronoun אָנֹכִי is explicit."
+        },
+        {
+          "tokens": [
+            "25:30.14",
+            "25:30.15"
+          ],
+          "english": "Therefore",
+          "literal": "on-so"
+        },
+        {
+          "tokens": [
+            "25:30.16",
+            "25:30.17",
+            "25:30.18"
+          ],
+          "english": "his name was called Edom",
+          "literal": "called-his-name Edom"
+        }
+      ],
+      "grammar": [
+        "The speech is an imperative followed by a reason: 'feed me' (hifil imperative with suffix), then 'for I am faint' with the explicit pronoun אָנֹכִי.",
+        "The adjective is repeated with the article and then a demonstrative: הָאָדֹם הָאָדֹם הַזֶּה names the stew by its colour.",
+        "The fixed phrase עַל־כֵּן means 'therefore' and opens the naming clause after the speech.",
+        "The naming clause קָרָא שְׁמוֹ has no stated subject; the English passive 'was called' keeps that open."
+      ],
+      "note": "Edom is the colour of the stew and then the name of the people. The text gives the explanation of the name here; the English keeps the name. Ibn Ezra's 'feed me' is adopted.",
+      "commentary": [
+        {
+          "anchor": "ibn-ezra:25:30:1",
+          "relation": "follows",
+          "summary": "Ibn Ezra: the verb has no cognate, and its sense is 'feed me' (האכילני). The English 'Feed me' adopts it."
+        },
+        {
+          "anchor": "ibn-ezra:25:30:2",
+          "relation": "not-applicable",
+          "summary": "Ibn Ezra comments on nazid as a boiled dish and on the root of vayazed in 25:29, which he takes as one of two roots. The comment bears on the nouns of 25:29 and 25:34, not on the words of this verse."
+        }
+      ],
+      "apparatus": [
+        "No variant reading is recorded for this verse in the pack."
+      ],
+      "context": [
+        "Lentils were a common food, and the colour of the stew is the colour of the lentils, as the readings record."
+      ],
+      "readings": [
+        {
+          "tokens": [
+            "25:30.7",
+            "25:30.8",
+            "25:30.9",
+            "25:30.10"
+          ],
+          "english": "from these red lentils",
+          "source": "rashi:25:30:2",
+          "note": "Rashi takes the repeated red as describing the lentils: red lentils."
+        }
+      ]
+    },
+    {
+      "ref": "25:31",
+      "english": "Then Jacob said, \"Sell me your birthright today.\"",
+      "literal": "and-said Jacob: sell as-the-day [object-marker] your-birthright to-me",
+      "tokens": [
+        {
+          "id": "25:31.1",
+          "gloss": "then said",
+          "sense": "Qal 1",
+          "note": "wayyiqtol of אָמַר; the ו here marks the next speech."
+        },
+        {
+          "id": "25:31.2",
+          "gloss": "Jacob",
+          "sense": "1"
+        },
+        {
+          "id": "25:31.3",
+          "gloss": "sell",
+          "sense": "Qal",
+          "note": "imperative with paragogic he (מִכְרָה)."
+        },
+        {
+          "id": "25:31.4",
+          "gloss": "today",
+          "sense": "7",
+          "note": "כְּ with יוֹם: the idiom 'as of this day', rendered 'today'."
+        },
+        {
+          "id": "25:31.5",
+          "gloss": "(object marker)"
+        },
+        {
+          "id": "25:31.6",
+          "gloss": "your birthright",
+          "note": "construct with a second masculine singular suffix."
+        },
+        {
+          "id": "25:31.7",
+          "gloss": "to me"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "25:31.1",
+            "25:31.2"
+          ],
+          "english": "Then Jacob said",
+          "literal": "and-said Jacob"
+        },
+        {
+          "tokens": [
+            "25:31.3",
+            "25:31.4",
+            "25:31.5",
+            "25:31.6",
+            "25:31.7"
+          ],
+          "english": "Sell me your birthright today",
+          "literal": "sell as-the-day [object-marker] your-birthright to-me"
+        }
+      ],
+      "grammar": [
+        "מִכְרָה is an imperative; the paragogic he gives the form, and English uses the imperative 'Sell'.",
+        "The idiom כַּיּוֹם, 'as of this day', makes the sale immediate; the English 'today' renders it.",
+        "The verse is a command followed by its object and then 'to me', the indirect object placed last."
+      ],
+      "note": "The content of the birthright is not stated in the English. Ibn Ezra's account of it is in the commentary.",
+      "commentary": [
+        {
+          "anchor": "ibn-ezra:25:31:1",
+          "relation": "follows",
+          "summary": "Ibn Ezra reads the imperative with hireq, like 'send the boy', which the English adopts as 'Sell'. He says the birthright takes a double share of the father's property and precedence over the younger; that account goes in the notes, not the English."
+        }
+      ],
+      "apparatus": [
+        "No variant reading is recorded for this verse in the pack."
+      ]
+    },
+    {
+      "ref": "25:32",
+      "english": "Esau said, \"Look, I am going to die; why then is this birthright to me?\"",
+      "literal": "and-said Esau: look, I going to-die; and-why this to-me birthright",
+      "tokens": [
+        {
+          "id": "25:32.1",
+          "gloss": "said",
+          "sense": "Qal 1",
+          "note": "wayyiqtol of אָמַר."
+        },
+        {
+          "id": "25:32.2",
+          "gloss": "Esau"
+        },
+        {
+          "id": "25:32.3",
+          "gloss": "look",
+          "note": "הִנֵּה: 'look' here, not 'behold'."
+        },
+        {
+          "id": "25:32.4",
+          "gloss": "I"
+        },
+        {
+          "id": "25:32.5",
+          "gloss": "going",
+          "sense": "Qal I.1",
+          "note": "participle of הָלַךְ with the infinitive למוּת: a near future, 'going to die'."
+        },
+        {
+          "id": "25:32.6",
+          "gloss": "to die",
+          "sense": "Qal 1",
+          "note": "infinitive construct of מוּת."
+        },
+        {
+          "id": "25:32.7",
+          "gloss": "why then",
+          "sense": "2",
+          "note": "interrogative with ו."
+        },
+        {
+          "id": "25:32.8",
+          "gloss": "this",
+          "sense": "1"
+        },
+        {
+          "id": "25:32.9",
+          "gloss": "to me"
+        },
+        {
+          "id": "25:32.10",
+          "gloss": "birthright"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "25:32.1",
+            "25:32.2"
+          ],
+          "english": "Esau said",
+          "literal": "and-said Esau"
+        },
+        {
+          "tokens": [
+            "25:32.3",
+            "25:32.4",
+            "25:32.5",
+            "25:32.6"
+          ],
+          "english": "Look, I am going to die",
+          "literal": "look I going to-die"
+        },
+        {
+          "tokens": [
+            "25:32.7",
+            "25:32.8",
+            "25:32.9",
+            "25:32.10"
+          ],
+          "english": "why then is this birthright to me",
+          "literal": "and-why this to-me birthright",
+          "note": "'is' is the copula; the question has no verb."
+        }
+      ],
+      "grammar": [
+        "The participle הוֹלֵךְ with the infinitive לָמוּת is a near future: 'going to die'.",
+        "The question וְלָמָּה־זֶּה לִי בְּכֹרָה has no verb; 'is' is the copula.",
+        "The etnaḥta on לָמוּת (25:32.6) divides the speech in two halves: the danger, then the question.",
+        "This is the first of the unit's speeches of Esau; Jacob's speech follows in 25:33."
+      ],
+      "note": "Esau's words give no motive beyond the words. The explanation of the danger is in readings.",
+      "commentary": [
+        {
+          "anchor": "ibn-ezra:25:32:1",
+          "relation": "records",
+          "summary": "Ibn Ezra reads 'going to die' as daily risk in the hunt, so that he may die before his father. The English keeps the literal 'going to die'; his reading is recorded in readings."
+        }
+      ],
+      "apparatus": [
+        "No variant reading is recorded for this verse in the pack."
+      ],
+      "context": [
+        "The birthright (בְּכֹרָה) is the firstborn's claim. Ibn Ezra states its content as a double share of the father's property and precedence over the younger; the text does not state it here."
+      ],
+      "readings": [
+        {
+          "tokens": [
+            "25:32.3",
+            "25:32.4",
+            "25:32.5",
+            "25:32.6"
+          ],
+          "english": "Look, I am in danger of death",
+          "source": "ibn-ezra:25:32:1",
+          "note": "Ibn Ezra: he risks death each day when he goes out to hunt, and may die before his father."
+        }
+      ]
+    },
+    {
+      "ref": "25:33",
+      "english": "Jacob said, \"Swear to me today.\" Then he swore to him and sold his birthright to Jacob.",
+      "literal": "and-said Jacob: swear to-me as-the-day; and-swore to-him, and-sold [object-marker] his-birthright to-Jacob",
+      "tokens": [
+        {
+          "id": "25:33.1",
+          "gloss": "said",
+          "sense": "Qal 1",
+          "note": "wayyiqtol of אָמַר."
+        },
+        {
+          "id": "25:33.2",
+          "gloss": "Jacob",
+          "sense": "1"
+        },
+        {
+          "id": "25:33.3",
+          "gloss": "swear",
+          "sense": "Niph",
+          "note": "imperative nifal of שָׁבַע."
+        },
+        {
+          "id": "25:33.4",
+          "gloss": "to me"
+        },
+        {
+          "id": "25:33.5",
+          "gloss": "today",
+          "sense": "7",
+          "note": "as of this day."
+        },
+        {
+          "id": "25:33.6",
+          "gloss": "then swore",
+          "sense": "Niph",
+          "note": "nifal wayyiqtol of שָׁבַע; the subject is Esau."
+        },
+        {
+          "id": "25:33.7",
+          "gloss": "to him"
+        },
+        {
+          "id": "25:33.8",
+          "gloss": "and sold",
+          "sense": "Qal",
+          "note": "wayyiqtol of מָכַר."
+        },
+        {
+          "id": "25:33.9",
+          "gloss": "(object marker)"
+        },
+        {
+          "id": "25:33.10",
+          "gloss": "his birthright",
+          "note": "construct with a third masculine singular suffix."
+        },
+        {
+          "id": "25:33.11",
+          "gloss": "to Jacob",
+          "sense": "1"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "25:33.1",
+            "25:33.2"
+          ],
+          "english": "Jacob said",
+          "literal": "and-said Jacob"
+        },
+        {
+          "tokens": [
+            "25:33.3",
+            "25:33.4",
+            "25:33.5"
+          ],
+          "english": "Swear to me today",
+          "literal": "swear to-me as-the-day"
+        },
+        {
+          "tokens": [
+            "25:33.6",
+            "25:33.7"
+          ],
+          "english": "Then he swore to him",
+          "literal": "and-swore to-him"
+        },
+        {
+          "tokens": [
+            "25:33.8",
+            "25:33.9",
+            "25:33.10",
+            "25:33.11"
+          ],
+          "english": "and sold his birthright to Jacob",
+          "literal": "and-sold [object-marker] his-birthright to-Jacob"
+        }
+      ],
+      "grammar": [
+        "Jacob's speech is an imperative in the nifal, 'swear'; the narrative answers with the nifal wayyiqtol, 'he swore'.",
+        "The oath comes first and the sale second, in one sequence of wayyiqtols: 'swore to him and sold'.",
+        "The price is not stated in the Hebrew, so the English states none."
+      ],
+      "note": "The price is not named in the verse; the English adds none.",
+      "apparatus": [
+        "No variant reading is recorded for this verse in the pack."
+      ]
+    },
+    {
+      "ref": "25:34",
+      "english": "Jacob gave Esau bread and lentil stew; he ate and drank, rose and went. So Esau despised the birthright.",
+      "literal": "and-Jacob gave to-Esau bread and-stew-of lentils; and-ate and-drank, and-rose and-went; and-despised Esau [object-marker] the-birthright",
+      "tokens": [
+        {
+          "id": "25:34.1",
+          "gloss": "Jacob",
+          "sense": "1"
+        },
+        {
+          "id": "25:34.2",
+          "gloss": "gave",
+          "sense": "Qal 1",
+          "note": "perfect (qatal) of נָתַן at the head of the verse; the wayyiqtols that follow carry the sequence."
+        },
+        {
+          "id": "25:34.3",
+          "gloss": "to Esau"
+        },
+        {
+          "id": "25:34.4",
+          "gloss": "bread"
+        },
+        {
+          "id": "25:34.5",
+          "gloss": "and stew"
+        },
+        {
+          "id": "25:34.6",
+          "gloss": "lentils",
+          "note": "construct: the stew of lentils."
+        },
+        {
+          "id": "25:34.7",
+          "gloss": "and ate",
+          "sense": "Qal 1",
+          "note": "wayyiqtol of אָכַל."
+        },
+        {
+          "id": "25:34.8",
+          "gloss": "drank",
+          "sense": "Qal",
+          "note": "wayyiqtol of שָׁתָה."
+        },
+        {
+          "id": "25:34.9",
+          "gloss": "and rose",
+          "sense": "Qal 1",
+          "note": "wayyiqtol of קוּם."
+        },
+        {
+          "id": "25:34.10",
+          "gloss": "went",
+          "sense": "Qal I.1",
+          "note": "wayyiqtol of הָלַךְ."
+        },
+        {
+          "id": "25:34.11",
+          "gloss": "despised",
+          "sense": "Qal",
+          "note": "wayyiqtol of בָּזָה: the narrator's verdict on the sale."
+        },
+        {
+          "id": "25:34.12",
+          "gloss": "Esau"
+        },
+        {
+          "id": "25:34.13",
+          "gloss": "(object marker)"
+        },
+        {
+          "id": "25:34.14",
+          "gloss": "the birthright"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "25:34.1",
+            "25:34.2",
+            "25:34.3"
+          ],
+          "english": "Jacob gave Esau",
+          "literal": "and-Jacob gave to-Esau"
+        },
+        {
+          "tokens": [
+            "25:34.4",
+            "25:34.5",
+            "25:34.6"
+          ],
+          "english": "bread and lentil stew",
+          "literal": "bread and-stew-of lentils"
+        },
+        {
+          "tokens": [
+            "25:34.7",
+            "25:34.8"
+          ],
+          "english": "he ate and drank",
+          "literal": "and-ate and-drank"
+        },
+        {
+          "tokens": [
+            "25:34.9",
+            "25:34.10"
+          ],
+          "english": "rose and went",
+          "literal": "and-rose and-went"
+        },
+        {
+          "tokens": [
+            "25:34.11",
+            "25:34.12",
+            "25:34.13",
+            "25:34.14"
+          ],
+          "english": "So Esau despised the birthright",
+          "literal": "and-despised Esau [object-marker] the-birthright"
+        }
+      ],
+      "grammar": [
+        "The four wayyiqtols (ate, drank, rose, went) form one sequence; 'he' is the subject carried by the verb forms.",
+        "The verb נָתַן opens the verse as a perfect (qatal); the English 'gave' is the simple past.",
+        "The pack marks a paragraph break (פ) after this verse, so this verse closes its section.",
+        "The last clause is the narrator's judgment, placed after the four verbs of the meal."
+      ],
+      "note": "'Despised' keeps the sense of בָּזָה, to regard with contempt (Qal). Ibn Ezra's motive for the despising is in the commentary, not the English.",
+      "commentary": [
+        {
+          "anchor": "ibn-ezra:25:34:1",
+          "relation": "records",
+          "summary": "Ibn Ezra explains the despising: Esau saw that his father had no wealth, and Isaac loved Esau for his food. The English states what Esau did; these motives go in the notes."
+        }
+      ],
+      "apparatus": [
+        "No variant reading is recorded for this verse in the pack."
+      ]
+    }
+  ]
+}

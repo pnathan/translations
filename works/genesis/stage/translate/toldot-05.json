@@ -1,0 +1,1127 @@
+{
+  "unit": "toldot-05",
+  "model": "haiku",
+  "segments": [
+    {
+      "ref": "26:17",
+      "english": "Then Isaac went from there and encamped in the valley of Gerar and settled there.",
+      "literal": "and-went from-there Isaac and-encamped in-valley-of Gerar and-settled there",
+      "tokens": [
+        {
+          "id": "26:17.1",
+          "gloss": "then went",
+          "sense": "Qal I.1",
+          "note": "wayyiqtol: the narrative sequence of Isaac's moves; the ו is rendered 'then'."
+        },
+        {
+          "id": "26:17.2",
+          "gloss": "from there"
+        },
+        {
+          "id": "26:17.3",
+          "gloss": "Isaac"
+        },
+        {
+          "id": "26:17.4",
+          "gloss": "and encamped",
+          "sense": "Qal 2"
+        },
+        {
+          "id": "26:17.5",
+          "gloss": "in the valley of",
+          "note": "construct chain with the place-name that follows: 'the valley of Gerar'."
+        },
+        {
+          "id": "26:17.6",
+          "gloss": "Gerar"
+        },
+        {
+          "id": "26:17.7",
+          "gloss": "and settled",
+          "sense": "Qal 3"
+        },
+        {
+          "id": "26:17.8",
+          "gloss": "there"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "26:17.1",
+            "26:17.2",
+            "26:17.3"
+          ],
+          "english": "Then Isaac went from there",
+          "literal": "and-went from-there Isaac; the wayyiqtol verb, the ו as 'then'"
+        },
+        {
+          "tokens": [
+            "26:17.4",
+            "26:17.5",
+            "26:17.6"
+          ],
+          "english": "and encamped in the valley of Gerar",
+          "literal": "and-encamped in-valley-of Gerar; the verb of camping, here of settling in a place"
+        },
+        {
+          "tokens": [
+            "26:17.7",
+            "26:17.8"
+          ],
+          "english": "and settled there",
+          "literal": "and-settled there"
+        }
+      ],
+      "grammar": [
+        "The three wayyiqtol verbs (וַיֵּלֶךְ, וַיִּחַן, וַיֵּשֶׁב) narrate one sequence of moves, each following the last.",
+        "נַחַל is a valley or watercourse; the construct נַחַל גְּרָר is 'the valley of Gerar'. Radak takes it as the valley even where there is no water.",
+        "The etnaḥta on יִצְחָק (26:17.3) divides the verse: the first clause ends with Isaac's going, the rest tells where he settled."
+      ],
+      "note": "Isaac's move and settling are narrated only in these terms; the reason for the move is in the verses before this unit.",
+      "commentary": [
+        {
+          "anchor": "rashi:26:17:1",
+          "relation": "not-applicable",
+          "summary": "Rashi: the valley is far from the city (רָחוֹק מִן הָעִיר). A remark on location, not on the words; it is not needed for the English."
+        }
+      ],
+      "apparatus": [],
+      "context": [
+        "Gerar is a town in the Philistine country, where Isaac had settled earlier in this chapter (26:6). Whether the Philistines of this period were the later people of that name is disputed; the English uses the name as the text does."
+      ],
+      "readings": []
+    },
+    {
+      "ref": "26:18",
+      "english": "Isaac dug again the wells of water that they had dug in the days of Abraham his father, and the Philistines stopped them up after the death of Abraham, and he called them by names like the names which his father had called them.",
+      "literal": "and-returned Isaac and-dug (object) wells-of the-water which dug-they in-days-of Abraham father-his and-stopped-them the-Philistines after death-of Abraham and-called to-them names like-the-names which called to-them father-his",
+      "tokens": [
+        {
+          "id": "26:18.1",
+          "gloss": "again",
+          "sense": "Qal 8",
+          "note": "שׁוּב with a following verb means 'again': 'returned and dug' is the Hebrew idiom for 'dug again'."
+        },
+        {
+          "id": "26:18.2",
+          "gloss": "Isaac"
+        },
+        {
+          "id": "26:18.3",
+          "gloss": "dug"
+        },
+        {
+          "id": "26:18.4",
+          "gloss": "-",
+          "note": "object marker אֵת before the definite noun; no English counterpart."
+        },
+        {
+          "id": "26:18.5",
+          "gloss": "wells of",
+          "sense": "1",
+          "note": "construct: בְּאֵרוֹת הַמַּיִם, 'the wells of the water'."
+        },
+        {
+          "id": "26:18.6",
+          "gloss": "the water"
+        },
+        {
+          "id": "26:18.7",
+          "gloss": "that"
+        },
+        {
+          "id": "26:18.8",
+          "gloss": "they had dug"
+        },
+        {
+          "id": "26:18.9",
+          "gloss": "in the days of",
+          "sense": "4"
+        },
+        {
+          "id": "26:18.10",
+          "gloss": "Abraham"
+        },
+        {
+          "id": "26:18.11",
+          "gloss": "his father",
+          "sense": "1"
+        },
+        {
+          "id": "26:18.12",
+          "gloss": "and stopped them up",
+          "sense": "Pi",
+          "note": "Piel-pattern wayyiqtol with the object suffix ם; the parse gives a masculine plural suffix, while the wells are feminine."
+        },
+        {
+          "id": "26:18.13",
+          "gloss": "the Philistines"
+        },
+        {
+          "id": "26:18.14",
+          "gloss": "after",
+          "sense": "2.b"
+        },
+        {
+          "id": "26:18.15",
+          "gloss": "the death of",
+          "sense": "1"
+        },
+        {
+          "id": "26:18.16",
+          "gloss": "Abraham"
+        },
+        {
+          "id": "26:18.17",
+          "gloss": "and he called",
+          "sense": "Qal 6"
+        },
+        {
+          "id": "26:18.18",
+          "gloss": "them"
+        },
+        {
+          "id": "26:18.19",
+          "gloss": "by names",
+          "sense": "1"
+        },
+        {
+          "id": "26:18.20",
+          "gloss": "like the names",
+          "sense": "1"
+        },
+        {
+          "id": "26:18.21",
+          "gloss": "which"
+        },
+        {
+          "id": "26:18.22",
+          "gloss": "had called",
+          "sense": "Qal 6"
+        },
+        {
+          "id": "26:18.23",
+          "gloss": "them"
+        },
+        {
+          "id": "26:18.24",
+          "gloss": "his father",
+          "sense": "1"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "26:18.1",
+            "26:18.2",
+            "26:18.3"
+          ],
+          "english": "Isaac dug again",
+          "literal": "and-returned Isaac and-dug; 'again' renders שׁוּב"
+        },
+        {
+          "tokens": [
+            "26:18.4"
+          ],
+          "english": "-",
+          "literal": "object marker"
+        },
+        {
+          "tokens": [
+            "26:18.5",
+            "26:18.6"
+          ],
+          "english": "the wells of water",
+          "literal": "wells-of the-water"
+        },
+        {
+          "tokens": [
+            "26:18.7",
+            "26:18.8",
+            "26:18.9",
+            "26:18.10",
+            "26:18.11"
+          ],
+          "english": "that they had dug in the days of Abraham his father",
+          "literal": "which dug-they in-days-of Abraham father-his"
+        },
+        {
+          "tokens": [
+            "26:18.12",
+            "26:18.13"
+          ],
+          "english": "and the Philistines stopped them up",
+          "literal": "and-stopped-them the-Philistines"
+        },
+        {
+          "tokens": [
+            "26:18.14",
+            "26:18.15",
+            "26:18.16"
+          ],
+          "english": "after the death of Abraham",
+          "literal": "after death-of Abraham"
+        },
+        {
+          "tokens": [
+            "26:18.17",
+            "26:18.18",
+            "26:18.19",
+            "26:18.20",
+            "26:18.21",
+            "26:18.22",
+            "26:18.23",
+            "26:18.24"
+          ],
+          "english": "and he called them by names like the names which his father had called them",
+          "literal": "and-called to-them names like-the-names which called to-them father-his"
+        }
+      ],
+      "grammar": [
+        "The verse is two halves: the first tells Isaac's digging, the second the Philistines' stopping and the naming; the etnaḥta on אַבְרָהָם (26:18.16) divides them.",
+        "The relative clause אֲשֶׁר חָפְרוּ has no named subject; the 3rd plural verb leaves 'they' to English, and the notes say who the diggers are.",
+        "The naming in the last clause follows the father's pattern: כַּשֵּׁמֹת אֲשֶׁר־קָרָא לָהֶן אָבִיו, 'like the names his father had given them'."
+      ],
+      "note": "The subject of the dig is not named in the Hebrew. Radak identifies the diggers as Abraham's servants, which fits the context of the earlier wells (see commentary).",
+      "commentary": [
+        {
+          "anchor": "rashi:26:18:1",
+          "relation": "follows",
+          "summary": "Rashi: the wells are those dug in Abraham's days, which the Philistines stopped up before Isaac left Gerar, and Isaac dug them again (חָזַר וַחֲפָרָן)."
+        },
+        {
+          "anchor": "radak:26:18:1",
+          "relation": "not-applicable",
+          "summary": "Radak names the diggers as Abraham's servants (עַבְדֵי אָבִיו). The English keeps 'they'; the identity is recorded here."
+        }
+      ],
+      "apparatus": [],
+      "context": [
+        "The Philistines' stopping of the wells is also recorded in 26:15, where the wells are filled with earth."
+      ],
+      "readings": []
+    },
+    {
+      "ref": "26:19",
+      "english": "Isaac's servants dug in the valley and found there a well of running water.",
+      "literal": "and-dug servants-of Isaac in-the-valley and-found there well-of water living",
+      "tokens": [
+        {
+          "id": "26:19.1",
+          "gloss": "and they dug"
+        },
+        {
+          "id": "26:19.2",
+          "gloss": "the servants of",
+          "sense": "3"
+        },
+        {
+          "id": "26:19.3",
+          "gloss": "Isaac"
+        },
+        {
+          "id": "26:19.4",
+          "gloss": "in the valley"
+        },
+        {
+          "id": "26:19.5",
+          "gloss": "and they found",
+          "sense": "Qal 1"
+        },
+        {
+          "id": "26:19.6",
+          "gloss": "there"
+        },
+        {
+          "id": "26:19.7",
+          "gloss": "a well of",
+          "sense": "1",
+          "note": "construct: בְּאֵר מַיִם, 'a well of water'."
+        },
+        {
+          "id": "26:19.8",
+          "gloss": "water"
+        },
+        {
+          "id": "26:19.9",
+          "gloss": "running",
+          "sense": "1.c",
+          "note": "חַיִּים after a plural noun is an adjective: 'living water', taken as running water (Ibn Ezra; see commentary)."
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "26:19.1",
+            "26:19.2",
+            "26:19.3",
+            "26:19.4"
+          ],
+          "english": "Isaac's servants dug in the valley",
+          "literal": "and-dug servants-of Isaac in-the-valley"
+        },
+        {
+          "tokens": [
+            "26:19.5",
+            "26:19.6"
+          ],
+          "english": "and found there",
+          "literal": "and-found there"
+        },
+        {
+          "tokens": [
+            "26:19.7",
+            "26:19.8",
+            "26:19.9"
+          ],
+          "english": "a well of running water",
+          "literal": "well-of water living"
+        }
+      ],
+      "grammar": [
+        "The wayyiqtol verbs (וַיַּחְפְּרוּ, וַיִּמְצְאוּ) give the order: they dug, then found.",
+        "The etnaḥta on בַּנָּחַל (26:19.4) ends the first clause, 'Isaac's servants dug in the valley'.",
+        "The adjective חַיִּים agrees with the plural noun מַיִם; the English takes Ibn Ezra's sense of 'running' (see readings for the literal 'living')."
+      ],
+      "note": "",
+      "commentary": [
+        {
+          "anchor": "ibn-ezra:26:19:1",
+          "relation": "follows",
+          "summary": "Ibn Ezra: the water is called 'living' (מַיִם חַיִּים) because it gushes constantly (שֶׁהֵם נוֹבְעִים תָּמִיד). The English adopts this reading."
+        },
+        {
+          "anchor": "onkelos:26:19:1",
+          "relation": "follows",
+          "summary": "Onkelos renders the well as 'water that springs' (בֵּירָא דְּמַיִּין נָבְעִין), agreeing with Ibn Ezra."
+        }
+      ],
+      "apparatus": [],
+      "context": [],
+      "readings": [
+        {
+          "tokens": [
+            "26:19.7",
+            "26:19.8",
+            "26:19.9"
+          ],
+          "english": "a well of living water",
+          "source": "literal sense of חַי (alive)",
+          "note": "The plain sense of the adjective, before Ibn Ezra's reading that the water is always flowing; the English takes his reading."
+        }
+      ]
+    },
+    {
+      "ref": "26:20",
+      "english": "The herdsmen of Gerar quarreled with Isaac's herdsmen, saying, \"The water is ours.\" So he called the name of the well Esek, because they contended with him.",
+      "literal": "and-quarreled herdsmen-of Gerar with herdsmen-of Isaac saying to-us the-water and-called name-of the-well Esek because contended-they with-him",
+      "tokens": [
+        {
+          "id": "26:20.1",
+          "gloss": "and quarreled",
+          "sense": "Qal"
+        },
+        {
+          "id": "26:20.2",
+          "gloss": "the herdsmen of",
+          "sense": "Qal 1",
+          "note": "participle in construct: 'herdsmen of Gerar'; the verb comes before its subject."
+        },
+        {
+          "id": "26:20.3",
+          "gloss": "Gerar"
+        },
+        {
+          "id": "26:20.4",
+          "gloss": "with",
+          "sense": "1.c"
+        },
+        {
+          "id": "26:20.5",
+          "gloss": "the herdsmen of",
+          "sense": "Qal 1"
+        },
+        {
+          "id": "26:20.6",
+          "gloss": "Isaac"
+        },
+        {
+          "id": "26:20.7",
+          "gloss": "saying",
+          "sense": "Qal 1",
+          "note": "infinitive construct of אָמַר introducing the herdsmen's words."
+        },
+        {
+          "id": "26:20.8",
+          "gloss": "ours"
+        },
+        {
+          "id": "26:20.9",
+          "gloss": "the water"
+        },
+        {
+          "id": "26:20.10",
+          "gloss": "so he called",
+          "sense": "Qal 6"
+        },
+        {
+          "id": "26:20.11",
+          "gloss": "the name of",
+          "sense": "1"
+        },
+        {
+          "id": "26:20.12",
+          "gloss": "the well",
+          "sense": "1"
+        },
+        {
+          "id": "26:20.13",
+          "gloss": "Esek"
+        },
+        {
+          "id": "26:20.14",
+          "gloss": "because",
+          "sense": "3"
+        },
+        {
+          "id": "26:20.15",
+          "gloss": "they contended"
+        },
+        {
+          "id": "26:20.16",
+          "gloss": "with him",
+          "sense": "1.c"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "26:20.1",
+            "26:20.2",
+            "26:20.3",
+            "26:20.4",
+            "26:20.5",
+            "26:20.6"
+          ],
+          "english": "The herdsmen of Gerar quarreled with Isaac's herdsmen",
+          "literal": "and-quarreled herdsmen-of Gerar with herdsmen-of Isaac"
+        },
+        {
+          "tokens": [
+            "26:20.7"
+          ],
+          "english": "saying",
+          "literal": "saying"
+        },
+        {
+          "tokens": [
+            "26:20.8",
+            "26:20.9"
+          ],
+          "english": "The water is ours",
+          "literal": "to-us the-water; the copula is English grammar"
+        },
+        {
+          "tokens": [
+            "26:20.10",
+            "26:20.11",
+            "26:20.12",
+            "26:20.13"
+          ],
+          "english": "So he called the name of the well Esek",
+          "literal": "and-called name-of the-well Esek"
+        },
+        {
+          "tokens": [
+            "26:20.14",
+            "26:20.15",
+            "26:20.16"
+          ],
+          "english": "because they contended with him",
+          "literal": "because contended-they with-him"
+        }
+      ],
+      "grammar": [
+        "The verb וַיָּרִיבוּ comes before its subject רֹעֵי גְרָר, the usual order for a narrated quarrel.",
+        "לָנוּ הַמָּיִם is a verbless clause: 'the water is ours'. The copula 'is' is English grammar.",
+        "The tipḥa on לֵאמֹר (26:20.7) leads into the words; the etnaḥta on הַמָּיִם (26:20.9) closes them."
+      ],
+      "note": "The subject of וַיִּקְרָא ('he called') is not named; the context makes it Isaac.",
+      "commentary": [
+        {
+          "anchor": "rashi:26:20:1",
+          "relation": "follows",
+          "summary": "Rashi glosses the name as עִרְעוּר, dispute or contention. The English keeps the name and gives the meaning in the notes."
+        },
+        {
+          "anchor": "rashi:26:20:2",
+          "relation": "follows",
+          "summary": "Rashi: they contended with him over it, in strife and quarrel (בְּמְרִיבָה וְעִרְעוּר). The English 'contended with him' follows this."
+        },
+        {
+          "anchor": "ibn-ezra:26:20:1",
+          "relation": "not-applicable",
+          "summary": "Ibn Ezra: the word is known from older usage, but in the Bible it has no related word (ריע). A remark on the word; it does not change the English, which transliterates the name."
+        }
+      ],
+      "apparatus": [],
+      "context": [
+        "Esek (עֵשֶׂק) means 'contention'; the root עשׂק is the root of the verb התעשּׂקו in the same verse, so the name records the quarrel."
+      ],
+      "readings": []
+    },
+    {
+      "ref": "26:21",
+      "english": "They dug another well, and they quarreled over it too, and he called its name Sitnah.",
+      "literal": "and-dug well other and-quarreled also-over-it and-called name-its Sitnah",
+      "tokens": [
+        {
+          "id": "26:21.1",
+          "gloss": "and they dug"
+        },
+        {
+          "id": "26:21.2",
+          "gloss": "a well",
+          "sense": "1"
+        },
+        {
+          "id": "26:21.3",
+          "gloss": "another",
+          "note": "the adjective agrees in gender with בְּאֵר (feminine)."
+        },
+        {
+          "id": "26:21.4",
+          "gloss": "and they quarreled",
+          "sense": "Qal"
+        },
+        {
+          "id": "26:21.5",
+          "gloss": "too",
+          "note": "גַּם after the verb, 'also'; the English puts 'too' at the end."
+        },
+        {
+          "id": "26:21.6",
+          "gloss": "over it",
+          "sense": "II.5"
+        },
+        {
+          "id": "26:21.7",
+          "gloss": "and he called",
+          "sense": "Qal 6"
+        },
+        {
+          "id": "26:21.8",
+          "gloss": "its name",
+          "sense": "1"
+        },
+        {
+          "id": "26:21.9",
+          "gloss": "Sitnah"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "26:21.1",
+            "26:21.2",
+            "26:21.3"
+          ],
+          "english": "They dug another well",
+          "literal": "and-dug well other"
+        },
+        {
+          "tokens": [
+            "26:21.4",
+            "26:21.5",
+            "26:21.6"
+          ],
+          "english": "and they quarreled over it too",
+          "literal": "and-quarreled also-over-it"
+        },
+        {
+          "tokens": [
+            "26:21.7",
+            "26:21.8",
+            "26:21.9"
+          ],
+          "english": "and he called its name Sitnah",
+          "literal": "and-called name-its Sitnah"
+        }
+      ],
+      "grammar": [
+        "Three wayyiqtol verbs in a row: dug, quarreled, called. The sequence of the wells' history is the point.",
+        "The verb's subjects are not named: the dig and the quarrel are by 'they'; the English 'they' is the verb's 3rd plural.",
+        "The accent on the last word, שִׂטְנָה, is silluq; the name is set off as the end of the verse."
+      ],
+      "note": "The subjects of the dig and of the quarrel are not named in the Hebrew. The context suggests Isaac's servants dug and the herdsmen of Gerar quarreled.",
+      "commentary": [],
+      "apparatus": [],
+      "context": [
+        "Sitnah (שִׂטְנָה) means 'hostility' or 'accusation' (root שׂטן, to oppose). The name records that this well was also contested."
+      ],
+      "readings": []
+    },
+    {
+      "ref": "26:22",
+      "english": "He moved on from there and dug another well, and they did not quarrel over it; so he called its name Rehoboth, and said, \"For now the LORD has made room for us, and we shall be fruitful in the land.\"",
+      "literal": "and-moved-on from-there and-dug well other and-not quarreled over-it and-called name-its Rehoboth and-said for-now made-room the-LORD for-us and-we-were-fruitful in-the-land",
+      "tokens": [
+        {
+          "id": "26:22.1",
+          "gloss": "he moved on",
+          "sense": "Hiph 1",
+          "note": "hifil wayyiqtol of עָתַק, 'moved on from there'."
+        },
+        {
+          "id": "26:22.2",
+          "gloss": "from there"
+        },
+        {
+          "id": "26:22.3",
+          "gloss": "and dug"
+        },
+        {
+          "id": "26:22.4",
+          "gloss": "a well",
+          "sense": "1"
+        },
+        {
+          "id": "26:22.5",
+          "gloss": "another"
+        },
+        {
+          "id": "26:22.6",
+          "gloss": "and did not",
+          "note": "לֹא with the perfect: 'did not quarrel'."
+        },
+        {
+          "id": "26:22.7",
+          "gloss": "they quarrel",
+          "sense": "Qal"
+        },
+        {
+          "id": "26:22.8",
+          "gloss": "over it",
+          "sense": "II.5"
+        },
+        {
+          "id": "26:22.9",
+          "gloss": "so he called",
+          "sense": "Qal 6"
+        },
+        {
+          "id": "26:22.10",
+          "gloss": "its name",
+          "sense": "1"
+        },
+        {
+          "id": "26:22.11",
+          "gloss": "Rehoboth",
+          "sense": "2"
+        },
+        {
+          "id": "26:22.12",
+          "gloss": "and said",
+          "sense": "Qal 1"
+        },
+        {
+          "id": "26:22.13",
+          "gloss": "for",
+          "sense": "3",
+          "note": "כִּי introduces the words: the reason 'for now'."
+        },
+        {
+          "id": "26:22.14",
+          "gloss": "now"
+        },
+        {
+          "id": "26:22.15",
+          "gloss": "has made room",
+          "sense": "Hiph 2"
+        },
+        {
+          "id": "26:22.16",
+          "gloss": "the LORD"
+        },
+        {
+          "id": "26:22.17",
+          "gloss": "for us"
+        },
+        {
+          "id": "26:22.18",
+          "gloss": "and we shall be fruitful",
+          "sense": "Qal 1",
+          "note": "the perfect continues the perfect הִרְחִיב: the result is 'we shall be fruitful'."
+        },
+        {
+          "id": "26:22.19",
+          "gloss": "in the land",
+          "sense": "2.a"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "26:22.1",
+            "26:22.2",
+            "26:22.3",
+            "26:22.4",
+            "26:22.5"
+          ],
+          "english": "He moved on from there and dug another well",
+          "literal": "and-moved-on from-there and-dug well other"
+        },
+        {
+          "tokens": [
+            "26:22.6",
+            "26:22.7",
+            "26:22.8"
+          ],
+          "english": "and they did not quarrel over it",
+          "literal": "and-not quarreled over-it"
+        },
+        {
+          "tokens": [
+            "26:22.9",
+            "26:22.10",
+            "26:22.11"
+          ],
+          "english": "so he called its name Rehoboth",
+          "literal": "and-called name-its Rehoboth"
+        },
+        {
+          "tokens": [
+            "26:22.12"
+          ],
+          "english": "and said",
+          "literal": "and-said"
+        },
+        {
+          "tokens": [
+            "26:22.13",
+            "26:22.14",
+            "26:22.15",
+            "26:22.16",
+            "26:22.17"
+          ],
+          "english": "For now the LORD has made room for us",
+          "literal": "for now made-room the-LORD for-us"
+        },
+        {
+          "tokens": [
+            "26:22.18",
+            "26:22.19"
+          ],
+          "english": "and we shall be fruitful in the land",
+          "literal": "and-we-were-fruitful in-the-land"
+        }
+      ],
+      "grammar": [
+        "The hifil וַיַּעְתֵּק and the wayyiqtol verbs after it give a sequence: he moved, dug, and named.",
+        "The speech opens with כִּי, 'for', giving the reason for the name: 'now the LORD has made room for us'.",
+        "The perfect וּפָרִינוּ follows the perfect הִרְחִיב with waw; English renders the result with 'shall'. Rashi reads the verb differently (see readings)."
+      ],
+      "note": "The subject of 'they did not quarrel' is not named; by context it is the herdsmen of Gerar, as in the verse before.",
+      "commentary": [
+        {
+          "anchor": "rashi:26:22:1",
+          "relation": "records",
+          "summary": "Rashi reads ופרינו as the Targum's ונֵיפוּשׁ, 'spread', in the land. The English keeps 'be fruitful', as the verb's usual sense; Rashi's reading is recorded in readings."
+        },
+        {
+          "anchor": "radak:26:22:1",
+          "relation": "not-applicable",
+          "summary": "Radak: Isaac moved a little farther from their border, to a place where they could not contest it. An explanation of events, kept in the notes."
+        }
+      ],
+      "apparatus": [],
+      "context": [
+        "Rehoboth (רְחֹבוֹת) means 'open places, room' (root רחב, to be wide). The name gives the reason of the verse: the LORD has made room."
+      ],
+      "readings": [
+        {
+          "tokens": [
+            "26:22.18",
+            "26:22.19"
+          ],
+          "english": "and we shall spread in the land",
+          "source": "rashi:26:22:1",
+          "note": "Rashi reads ופרינו as 'spread' (Onkelos' ונֵיפוּשׁ), not 'be fruitful'."
+        }
+      ]
+    },
+    {
+      "ref": "26:23",
+      "english": "Then he went up from there to Beersheba.",
+      "literal": "and-went-up from-there well-of-Sheba",
+      "tokens": [
+        {
+          "id": "26:23.1",
+          "gloss": "then he went up",
+          "sense": "Qal 1"
+        },
+        {
+          "id": "26:23.2",
+          "gloss": "from there"
+        },
+        {
+          "id": "26:23.3",
+          "gloss": "to Beersheba",
+          "note": "the name Beersheba is written as two words (בְּאֵר שָׁבַע); 'to' is the English for the direction of the verb."
+        },
+        {
+          "id": "26:23.4",
+          "gloss": "Beersheba",
+          "note": "second word of the name."
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "26:23.1",
+            "26:23.2"
+          ],
+          "english": "Then he went up from there",
+          "literal": "and-went-up from-there"
+        },
+        {
+          "tokens": [
+            "26:23.3",
+            "26:23.4"
+          ],
+          "english": "to Beersheba",
+          "literal": "well-of-Sheba"
+        }
+      ],
+      "grammar": [
+        "The wayyiqtol עָלָה, 'went up', is the verb of the move away from there; the place is then named.",
+        "The two words בְּאֵר שָׁבַע are one name; the בְּ belongs to it."
+      ],
+      "note": "",
+      "commentary": [],
+      "apparatus": [],
+      "context": [
+        "Beersheba is named at 21:31 by the oath (שָׁבַע) that Abraham and Abimelech swore there; the text gives that explanation."
+      ],
+      "readings": []
+    },
+    {
+      "ref": "26:24",
+      "english": "The LORD appeared to him that night and said, \"I am the God of Abraham your father; do not fear, for I am with you. I will bless you and multiply your offspring for the sake of Abraham my servant.\"",
+      "literal": "and-appeared to-him the-LORD in-the-night the-that and-said I God-of Abraham father-your not you-fear for with-you I I-will-bless-you and-I-will-multiply your-offspring (object) for-the-sake-of Abraham my-servant",
+      "tokens": [
+        {
+          "id": "26:24.1",
+          "gloss": "appeared",
+          "sense": "Niph 1",
+          "note": "nifal wayyiqtol of רָאָה: 'appeared to him'."
+        },
+        {
+          "id": "26:24.2",
+          "gloss": "to him",
+          "sense": "1"
+        },
+        {
+          "id": "26:24.3",
+          "gloss": "the LORD"
+        },
+        {
+          "id": "26:24.4",
+          "gloss": "in the night"
+        },
+        {
+          "id": "26:24.5",
+          "gloss": "that",
+          "sense": "7",
+          "note": "the demonstrative after a noun with the article: 'that night'."
+        },
+        {
+          "id": "26:24.6",
+          "gloss": "and said",
+          "sense": "Qal 1"
+        },
+        {
+          "id": "26:24.7",
+          "gloss": "I am"
+        },
+        {
+          "id": "26:24.8",
+          "gloss": "the God of",
+          "sense": "3"
+        },
+        {
+          "id": "26:24.9",
+          "gloss": "Abraham"
+        },
+        {
+          "id": "26:24.10",
+          "gloss": "your father",
+          "sense": "1"
+        },
+        {
+          "id": "26:24.11",
+          "gloss": "do not",
+          "note": "אַל with the jussive: negative command."
+        },
+        {
+          "id": "26:24.12",
+          "gloss": "fear",
+          "sense": "Qal 1"
+        },
+        {
+          "id": "26:24.13",
+          "gloss": "for",
+          "sense": "3"
+        },
+        {
+          "id": "26:24.14",
+          "gloss": "with you",
+          "sense": "1"
+        },
+        {
+          "id": "26:24.15",
+          "gloss": "I am"
+        },
+        {
+          "id": "26:24.16",
+          "gloss": "I will bless you",
+          "sense": "Pi 2",
+          "note": "weqatal (perfect with waw) in the future sense of the promise."
+        },
+        {
+          "id": "26:24.17",
+          "gloss": "and multiply",
+          "sense": "Hiph 1",
+          "note": "weqatal: 'and I will multiply'."
+        },
+        {
+          "id": "26:24.18",
+          "gloss": "-",
+          "note": "object marker before the noun 'offspring'."
+        },
+        {
+          "id": "26:24.19",
+          "gloss": "your offspring",
+          "sense": "4"
+        },
+        {
+          "id": "26:24.20",
+          "gloss": "for the sake of"
+        },
+        {
+          "id": "26:24.21",
+          "gloss": "Abraham"
+        },
+        {
+          "id": "26:24.22",
+          "gloss": "my servant",
+          "sense": "6"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "26:24.1",
+            "26:24.2",
+            "26:24.3"
+          ],
+          "english": "The LORD appeared to him",
+          "literal": "and-appeared to-him the-LORD"
+        },
+        {
+          "tokens": [
+            "26:24.4",
+            "26:24.5"
+          ],
+          "english": "that night",
+          "literal": "in-the-night the-that"
+        },
+        {
+          "tokens": [
+            "26:24.6"
+          ],
+          "english": "and said",
+          "literal": "and-said"
+        },
+        {
+          "tokens": [
+            "26:24.7",
+            "26:24.8",
+            "26:24.9",
+            "26:24.10"
+          ],
+          "english": "I am the God of Abraham your father",
+          "literal": "I God-of Abraham father-your"
+        },
+        {
+          "tokens": [
+            "26:24.11",
+            "26:24.12"
+          ],
+          "english": "do not fear",
+          "literal": "not you-fear"
+        },
+        {
+          "tokens": [
+            "26:24.13",
+            "26:24.14",
+            "26:24.15"
+          ],
+          "english": "for I am with you",
+          "literal": "for with-you I"
+        },
+        {
+          "tokens": [
+            "26:24.16"
+          ],
+          "english": "I will bless you",
+          "literal": "I-will-bless-you"
+        },
+        {
+          "tokens": [
+            "26:24.17",
+            "26:24.18",
+            "26:24.19",
+            "26:24.20",
+            "26:24.21",
+            "26:24.22"
+          ],
+          "english": "and multiply your offspring for the sake of Abraham my servant",
+          "literal": "and-I-will-multiply (object) your-offspring for-the-sake-of Abraham my-servant"
+        }
+      ],
+      "grammar": [
+        "The negative אַל with the jussive תִּירָא gives a command: 'do not fear'. The pashta on תִּירָא (26:24.12) sets it off.",
+        "The clause אָנֹכִי אֱלֹהֵי אַבְרָהָם is verbless: 'I am the God of Abraham'. The copula is English grammar.",
+        "The zaqef gadol on וַיֹּאמֶר (26:24.6) and on the speech's first word אָנֹכִי (26:24.7) mark the start of the words.",
+        "The weqatal forms וּבֵרַכְתִּיךָ and וְהִרְבֵּיתִי continue the promise in the future: 'I will bless', 'I will multiply'."
+      ],
+      "note": "The speech is the LORD's and runs only through this verse; the next verse is narrative.",
+      "commentary": [
+        {
+          "anchor": "ramban:26:24:1",
+          "relation": "not-applicable",
+          "summary": "Ramban explains Isaac's fear: Abimelech had sent him away out of envy, and the herdsmen of Gerar had quarreled with him. An explanation of events, kept here rather than in the English."
+        },
+        {
+          "anchor": "sforno:26:24:2",
+          "relation": "records",
+          "summary": "Sforno glosses the blessing as an increase of property (תּוֹסֶפֶת מָמוֹן). The English keeps 'bless'; the reading is in readings."
+        }
+      ],
+      "apparatus": [],
+      "context": [],
+      "readings": [
+        {
+          "tokens": [
+            "26:24.16"
+          ],
+          "english": "I will increase your wealth",
+          "source": "sforno:26:24:2",
+          "note": "Sforno takes the blessing as an increase of property; the English keeps the general word 'bless'."
+        }
+      ]
+    }
+  ]
+}
