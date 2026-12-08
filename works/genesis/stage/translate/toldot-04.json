@@ -1,0 +1,1364 @@
+{
+  "unit": "toldot-04",
+  "model": "haiku",
+  "segments": [
+    {
+      "ref": "26:9",
+      "english": "Abimelech called to Isaac, and said, \"Surely, look, she is your wife! And how did you say, 'She is my sister'?\" Isaac said to him, \"Because I said, 'Lest I die because of her.'\"",
+      "literal": "and-called Abimelech to-Isaac and-said surely look your-wife she and-how you-said my-sister she and-said to-him Isaac for I-said lest I-die upon-her",
+      "tokens": [
+        {
+          "id": "26:9.1",
+          "gloss": "called to",
+          "sense": "Qal 2.a",
+          "note": "wayyiqtol. With לְ the verb means 'call unto': he called to Isaac."
+        },
+        {
+          "id": "26:9.2",
+          "gloss": "Abimelech"
+        },
+        {
+          "id": "26:9.3",
+          "gloss": "to Isaac"
+        },
+        {
+          "id": "26:9.4",
+          "gloss": "and said",
+          "sense": "Qal 1",
+          "note": "wayyiqtol; it introduces Abimelech's speech."
+        },
+        {
+          "id": "26:9.5",
+          "gloss": "surely"
+        },
+        {
+          "id": "26:9.6",
+          "gloss": "look"
+        },
+        {
+          "id": "26:9.7",
+          "gloss": "your wife",
+          "sense": "2"
+        },
+        {
+          "id": "26:9.8",
+          "gloss": "she",
+          "sense": "1",
+          "note": "The pronoun after the noun: 'your wife, she' is English 'she is your wife'."
+        },
+        {
+          "id": "26:9.9",
+          "gloss": "and how",
+          "sense": "1"
+        },
+        {
+          "id": "26:9.10",
+          "gloss": "did you say",
+          "sense": "Qal 1",
+          "note": "Perfect, second person: Abimelech quotes Isaac's own words back to him."
+        },
+        {
+          "id": "26:9.11",
+          "gloss": "my sister",
+          "sense": "1"
+        },
+        {
+          "id": "26:9.12",
+          "gloss": "she",
+          "sense": "1"
+        },
+        {
+          "id": "26:9.13",
+          "gloss": "and said",
+          "sense": "Qal 1",
+          "note": "wayyiqtol; Isaac's reply."
+        },
+        {
+          "id": "26:9.14",
+          "gloss": "to him",
+          "sense": "1"
+        },
+        {
+          "id": "26:9.15",
+          "gloss": "Isaac"
+        },
+        {
+          "id": "26:9.16",
+          "gloss": "because",
+          "sense": "3"
+        },
+        {
+          "id": "26:9.17",
+          "gloss": "I said",
+          "sense": "Qal 1"
+        },
+        {
+          "id": "26:9.18",
+          "gloss": "lest",
+          "sense": "1",
+          "note": "Lest with an imperfect: the fear that follows."
+        },
+        {
+          "id": "26:9.19",
+          "gloss": "I die",
+          "sense": "Qal 1",
+          "note": "Imperfect, first person singular."
+        },
+        {
+          "id": "26:9.20",
+          "gloss": "on account of her",
+          "sense": "II"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "26:9.1",
+            "26:9.2",
+            "26:9.3"
+          ],
+          "english": "Abimelech called to Isaac",
+          "literal": "and-called Abimelech to-Isaac"
+        },
+        {
+          "tokens": [
+            "26:9.4"
+          ],
+          "english": "and said",
+          "literal": "and-said"
+        },
+        {
+          "tokens": [
+            "26:9.5",
+            "26:9.6",
+            "26:9.7",
+            "26:9.8"
+          ],
+          "english": "Surely, look, she is your wife",
+          "literal": "surely look your-wife she"
+        },
+        {
+          "tokens": [
+            "26:9.9",
+            "26:9.10",
+            "26:9.11",
+            "26:9.12"
+          ],
+          "english": "And how did you say, 'She is my sister'",
+          "literal": "and-how you-said my-sister she"
+        },
+        {
+          "tokens": [
+            "26:9.13",
+            "26:9.14",
+            "26:9.15"
+          ],
+          "english": "Isaac said to him",
+          "literal": "and-said to-him Isaac"
+        },
+        {
+          "tokens": [
+            "26:9.16",
+            "26:9.17",
+            "26:9.18",
+            "26:9.19",
+            "26:9.20"
+          ],
+          "english": "Because I said, 'Lest I die because of her.'",
+          "literal": "for I-said lest I-die upon-her"
+        }
+      ],
+      "grammar": [
+        "The etnaḥta on הִ֑וא (26:9.12) divides the verse: Abimelech's words before it, Isaac's reply after it. Each speech has its own introduction (וַיֹּאמֶר).",
+        "הִנֵּה with a noun is 'look, your wife'. The pronoun הִוא after אִשְׁתְּךָ is the subject that English renders 'she is'; the verb 'is' is English grammar.",
+        "אָמַרְתָּ is a perfect in a question, 'how did you say?', and the quotation 'אֲחֹתִי הִוא' is Isaac's own words, quoted by Abimelech.",
+        "כִּי אָמַרְתִּי: 'because I said' gives Isaac's reason. פֶּן with the imperfect אָמוּת is a fear clause: 'lest I die'.",
+        "Wordplay: Abimelech saw Isaac מְצַחֵק with Rebekah in 26:8, the verse before this unit. The name יִצְחָק (26:9.15) is from the same root צחק, 'laugh'."
+      ],
+      "note": "Both speeches are complete inside this verse, so the quotation marks close here. Radak's and the Hebrew's 'surely' (אַךְ) is kept as 'Surely' in the English; the contrast 'but' is in readings.",
+      "commentary": [
+        {
+          "anchor": "radak:26:9:1",
+          "relation": "records",
+          "summary": "Radak: אַךְ here means 'but' (אֲבָל), a contrast with Isaac's claim. Abimelech saw Isaac מְצַחֵק with her, and no man mocks with his sister."
+        },
+        {
+          "anchor": "radak:26:9:2",
+          "relation": "records",
+          "summary": "Radak: this is not the Abimelech of Abraham's time, since that king would not have asked how Isaac had said 'sister'. The kings of the Philistines were commonly called Abimelech, as the kings of Egypt were called Pharaoh."
+        }
+      ],
+      "apparatus": [],
+      "context": [
+        "Abimelech is the king of the Philistines at Gerar. Radak takes the name as a dynastic title, like Pharaoh; the text does not say whether this is the king of Abraham's time."
+      ],
+      "readings": [
+        {
+          "tokens": [
+            "26:9.5"
+          ],
+          "english": "But, look, she is your wife",
+          "source": "radak:26:9:1",
+          "senses": [],
+          "note": "Radak reads אַךְ as the contrast 'but' (אֲבָל)."
+        },
+        {
+          "tokens": [
+            "26:9.9",
+            "26:9.10"
+          ],
+          "english": "How you said!",
+          "source": "exclamation (sense 2)",
+          "senses": [
+            {
+              "id": "26:9.9",
+              "sense": "2"
+            }
+          ],
+          "note": "The grammar allows an exclamation, 'How you said!'; the English reads the question."
+        }
+      ]
+    },
+    {
+      "ref": "26:10",
+      "english": "Then Abimelech said, \"What is this you have done to us? Almost one of the people lay with your wife, and you would have brought guilt upon us.\"",
+      "literal": "and-said Abimelech what this you-did to-us almost lay one of-the-people [object] your-wife and-you-brought upon-us guilt",
+      "tokens": [
+        {
+          "id": "26:10.1",
+          "gloss": "then said",
+          "sense": "Qal 1",
+          "note": "wayyiqtol; a new speech by Abimelech."
+        },
+        {
+          "id": "26:10.2",
+          "gloss": "Abimelech"
+        },
+        {
+          "id": "26:10.3",
+          "gloss": "what",
+          "sense": "1"
+        },
+        {
+          "id": "26:10.4",
+          "gloss": "this",
+          "sense": "1"
+        },
+        {
+          "id": "26:10.5",
+          "gloss": "you have done",
+          "sense": "Qal I.1",
+          "note": "Perfect in a question: 'what have you done?'"
+        },
+        {
+          "id": "26:10.6",
+          "gloss": "to us"
+        },
+        {
+          "id": "26:10.7",
+          "gloss": "almost",
+          "note": "כְּ with מְעַט: 'almost', 'nearly' (Radak: 'close')."
+        },
+        {
+          "id": "26:10.8",
+          "gloss": "lay",
+          "sense": "Qal 1",
+          "note": "The sexual sense 'lie with' has no entry of its own; 'lie down' (Qal 1) is the nearest sense."
+        },
+        {
+          "id": "26:10.9",
+          "gloss": "one",
+          "sense": "3"
+        },
+        {
+          "id": "26:10.10",
+          "gloss": "of the people",
+          "sense": "4"
+        },
+        {
+          "id": "26:10.11",
+          "gloss": "[object marker]"
+        },
+        {
+          "id": "26:10.12",
+          "gloss": "your wife",
+          "sense": "2"
+        },
+        {
+          "id": "26:10.13",
+          "gloss": "and you would have brought",
+          "sense": "Hiph 2",
+          "note": "Weqatal after the perfect 'lay': the consequence, 'you would have brought'."
+        },
+        {
+          "id": "26:10.14",
+          "gloss": "upon us",
+          "sense": "II"
+        },
+        {
+          "id": "26:10.15",
+          "gloss": "guilt",
+          "sense": "2"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "26:10.1",
+            "26:10.2"
+          ],
+          "english": "Then Abimelech said",
+          "literal": "and-said Abimelech"
+        },
+        {
+          "tokens": [
+            "26:10.3",
+            "26:10.4",
+            "26:10.5",
+            "26:10.6"
+          ],
+          "english": "What is this you have done to us?",
+          "literal": "what this you-did to-us"
+        },
+        {
+          "tokens": [
+            "26:10.7",
+            "26:10.8",
+            "26:10.9",
+            "26:10.10"
+          ],
+          "english": "Almost one of the people lay",
+          "literal": "almost lay one of-the-people"
+        },
+        {
+          "tokens": [
+            "26:10.11",
+            "26:10.12"
+          ],
+          "english": "with your wife",
+          "literal": "[object] your-wife"
+        },
+        {
+          "tokens": [
+            "26:10.13",
+            "26:10.14",
+            "26:10.15"
+          ],
+          "english": "and you would have brought guilt upon us",
+          "literal": "and-you-brought upon-us guilt"
+        }
+      ],
+      "grammar": [
+        "מַה זֹּאת עָשִׂיתָ לָּנוּ is a single question, 'What is this you have done to us?', with the perfect of עָשָׂה.",
+        "כִּמְעַט (כְּ + מְעַט) means 'almost'. The clause that follows (שָׁכַב אַחַד הָעָם) is what came close: 'almost one of the people lay'.",
+        "The telisha gedola on כִּ֠מְעַ֠ט and the gershayim on שָׁכַ֞ב group that clause before the next one.",
+        "וְהֵבֵאתָ is a weqatal of the hifil: after the perfect it gives the consequence, 'and you would have brought'.",
+        "אַחַד הָעָם is 'one of the people', a partitive. Rashi and Sforno read the one as 'the unique one among the people, the king' (see readings)."
+      ],
+      "note": "The text says the act nearly happened; the English keeps the near miss and does not say it happened.",
+      "commentary": [
+        {
+          "anchor": "rashi:26:10:1",
+          "relation": "records",
+          "summary": "Rashi reads אַחַד as 'the unique one among the people; this is the king'."
+        },
+        {
+          "anchor": "rashi:26:10:2",
+          "relation": "follows",
+          "summary": "Rashi: 'if he had already lain, you would have brought guilt upon us' (אִם שָׁכַב כְּבָר). The weqatal is conditional on a lying that had already happened, which the English's 'would have' follows."
+        },
+        {
+          "anchor": "radak:26:10:1",
+          "relation": "follows",
+          "summary": "Radak: כִּמְעַט means 'nearly': it was close to happening that one of the people lay with her. He adds that they would not have counted it a sin after Isaac's 'sister', and that they would all have been punished on Isaac's account."
+        },
+        {
+          "anchor": "sforno:26:10:1",
+          "relation": "records",
+          "summary": "Sforno: אַחַד הָעָם is the king himself, the one ruler of his people, who would have thought he need not ask Isaac's leave."
+        },
+        {
+          "anchor": "sforno:26:10:2",
+          "relation": "records",
+          "summary": "Sforno: 'guilt' here is punishment; when the great man is struck, the harm reaches those who depend on him."
+        }
+      ],
+      "apparatus": [],
+      "context": [],
+      "readings": [
+        {
+          "tokens": [
+            "26:10.9",
+            "26:10.10"
+          ],
+          "english": "the one set apart among the people, the king",
+          "source": "rashi:26:10:1",
+          "senses": [
+            {
+              "id": "26:10.9",
+              "sense": "5"
+            }
+          ],
+          "note": "Rashi: אחד is the unique one (ha-meyukhad) among the people, the king himself. The English keeps 'one of the people'."
+        },
+        {
+          "tokens": [
+            "26:10.9",
+            "26:10.10"
+          ],
+          "english": "the lone king of his people",
+          "source": "sforno:26:10:1",
+          "senses": [
+            {
+              "id": "26:10.9",
+              "sense": "5"
+            }
+          ],
+          "note": "Sforno reads the same: the single king among his people."
+        }
+      ]
+    },
+    {
+      "ref": "26:11",
+      "english": "Abimelech commanded all the people, saying, \"Whoever touches this man or his wife shall surely be put to death.\"",
+      "literal": "and-commanded Abimelech [object] all the-people to-say the-one-touching in-the-man the-this and-with-his-wife die-surely he-shall-be-put-to-death",
+      "tokens": [
+        {
+          "id": "26:11.1",
+          "gloss": "commanded",
+          "note": "wayyiqtol piel of צָוָה; the entry lists no senses."
+        },
+        {
+          "id": "26:11.2",
+          "gloss": "Abimelech"
+        },
+        {
+          "id": "26:11.3",
+          "gloss": "[object marker]"
+        },
+        {
+          "id": "26:11.4",
+          "gloss": "all",
+          "sense": "1"
+        },
+        {
+          "id": "26:11.5",
+          "gloss": "the people",
+          "sense": "4"
+        },
+        {
+          "id": "26:11.6",
+          "gloss": "saying",
+          "sense": "Qal 1",
+          "note": "לֵאמֹר introduces the speech."
+        },
+        {
+          "id": "26:11.7",
+          "gloss": "whoever touches",
+          "sense": "Qal 1.a",
+          "note": "The participle with the article is a free relative: 'whoever touches'."
+        },
+        {
+          "id": "26:11.8",
+          "gloss": "this man"
+        },
+        {
+          "id": "26:11.9",
+          "gloss": "this",
+          "sense": "2"
+        },
+        {
+          "id": "26:11.10",
+          "gloss": "or his wife",
+          "sense": "2",
+          "note": "The ו here is rendered 'or' by its sense."
+        },
+        {
+          "id": "26:11.11",
+          "gloss": "surely",
+          "sense": "Qal 2",
+          "note": "Infinitive absolute before the verb: emphasis."
+        },
+        {
+          "id": "26:11.12",
+          "gloss": "shall be put to death",
+          "sense": "Hoph",
+          "note": "Hofal yiqtol of מוּת, 'be put to death'."
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "26:11.1",
+            "26:11.2"
+          ],
+          "english": "Abimelech commanded",
+          "literal": "and-commanded Abimelech"
+        },
+        {
+          "tokens": [
+            "26:11.3"
+          ],
+          "english": "-",
+          "literal": "[object]"
+        },
+        {
+          "tokens": [
+            "26:11.4",
+            "26:11.5"
+          ],
+          "english": "all the people",
+          "literal": "all the-people"
+        },
+        {
+          "tokens": [
+            "26:11.6"
+          ],
+          "english": "saying",
+          "literal": "to-say"
+        },
+        {
+          "tokens": [
+            "26:11.7",
+            "26:11.8",
+            "26:11.9",
+            "26:11.10"
+          ],
+          "english": "Whoever touches this man or his wife",
+          "literal": "the-one-touching in-the-man the-this and-with-his-wife"
+        },
+        {
+          "tokens": [
+            "26:11.11",
+            "26:11.12"
+          ],
+          "english": "shall surely be put to death",
+          "literal": "die-surely he-shall-be-put-to-death"
+        }
+      ],
+      "grammar": [
+        "לֵאמֹר is the infinitive construct of אָמַר; the English 'saying,' takes the comma before the quotation.",
+        "הַנֹּגֵעַ is a participle used as a noun, 'the one touching'. The English 'whoever' supplies the free relative.",
+        "The infinitive absolute מוֹת before the hofal יוּמָת gives emphasis: 'shall surely be put to death'.",
+        "The וּ on וּבְאִשְׁתּוֹ is rendered 'or', since the decree covers either of the two.",
+        "The silluq on יוּמָֽת (26:11.12) closes the verse: the whole verse is the decree."
+      ],
+      "note": "The decree covers the man and his wife both; the English 'or' is the sense of the ו here.",
+      "commentary": [
+        {
+          "anchor": "radak:26:11:1",
+          "relation": "not-applicable",
+          "summary": "Radak: once Abimelech knew she was Isaac's wife, he told the people that she was his wife, so that no one would touch her. The same warning was needed for Isaac, lest the people kill him over his wife."
+        }
+      ],
+      "apparatus": [],
+      "context": [],
+      "readings": []
+    },
+    {
+      "ref": "26:12",
+      "english": "Isaac sowed in that land, and in that year he found a hundred measures, and the LORD blessed him.",
+      "literal": "and-sowed Isaac in-the-land the-that and-found in-the-year the-that hundred measures and-blessed-him the-LORD",
+      "tokens": [
+        {
+          "id": "26:12.1",
+          "gloss": "sowed",
+          "sense": "Qal 1",
+          "note": "wayyiqtol; narrative past."
+        },
+        {
+          "id": "26:12.2",
+          "gloss": "Isaac"
+        },
+        {
+          "id": "26:12.3",
+          "gloss": "in the land",
+          "sense": "2.a"
+        },
+        {
+          "id": "26:12.4",
+          "gloss": "that",
+          "sense": "7",
+          "note": "הַהִוא: the demonstrative with the article, 'that land'."
+        },
+        {
+          "id": "26:12.5",
+          "gloss": "and found",
+          "sense": "Qal 1",
+          "note": "wayyiqtol."
+        },
+        {
+          "id": "26:12.6",
+          "gloss": "in the year"
+        },
+        {
+          "id": "26:12.7",
+          "gloss": "that",
+          "sense": "7"
+        },
+        {
+          "id": "26:12.8",
+          "gloss": "a hundred",
+          "sense": "1"
+        },
+        {
+          "id": "26:12.9",
+          "gloss": "measures",
+          "note": "The word is the one the commentators read differently; see commentary and readings."
+        },
+        {
+          "id": "26:12.10",
+          "gloss": "and blessed him",
+          "sense": "Pi 2",
+          "note": "Piel 'God blesses' (Pi 2), with the LORD as subject; not 'bless God' (Pi 1)."
+        },
+        {
+          "id": "26:12.11",
+          "gloss": "the LORD",
+          "sense": "I",
+          "note": "The divine name, read as 'the LORD'."
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "26:12.1",
+            "26:12.2"
+          ],
+          "english": "Isaac sowed",
+          "literal": "and-sowed Isaac"
+        },
+        {
+          "tokens": [
+            "26:12.3",
+            "26:12.4"
+          ],
+          "english": "in that land",
+          "literal": "in-the-land the-that"
+        },
+        {
+          "tokens": [
+            "26:12.5",
+            "26:12.6",
+            "26:12.7"
+          ],
+          "english": "and in that year he found",
+          "literal": "and-found in-the-year the-that"
+        },
+        {
+          "tokens": [
+            "26:12.8",
+            "26:12.9"
+          ],
+          "english": "a hundred measures",
+          "literal": "hundred measures"
+        },
+        {
+          "tokens": [
+            "26:12.10",
+            "26:12.11"
+          ],
+          "english": "and the LORD blessed him",
+          "literal": "and-blessed-him the-LORD"
+        }
+      ],
+      "grammar": [
+        "Three wayyiqtol verbs narrate in sequence: וַיִּזְרַע, וַיִּמְצָא, וַיְבָרְכֵהוּ.",
+        "הַהִוא appears twice, 'that land' and 'that year'; the English keeps both.",
+        "מֵאָה שְׁעָרִים: the cardinal מֵאָה and the plural שְׁעָרִים are the object of 'found': 'a hundred measures'.",
+        "The etnaḥta on שְׁעָרִ֑ים (26:12.9) divides the verse: the sowing and finding | the blessing.",
+        "יְהוָה is the subject placed after the verb and its object: 'and the LORD blessed him'."
+      ],
+      "note": "'Measures' (שְׁעָרִים) is the word the commentators read differently. Ibn Ezra's reading is the English's; Rashi's and Radak's alternatives are in readings. The English 'a hundred measures' does not say what the measure was.",
+      "commentary": [
+        {
+          "anchor": "rashi:26:12:1",
+          "relation": "not-applicable",
+          "summary": "Rashi: the land is not like the land of Israel itself but like the land of the seven nations (Genesis Rabbah). This is a comparison, not a reading of the words."
+        },
+        {
+          "anchor": "rashi:26:12:2",
+          "relation": "not-applicable",
+          "summary": "Rashi: 'that year' was not an ordinary year; it was a year of famine (Genesis Rabbah). The text does not say this."
+        },
+        {
+          "anchor": "rashi:26:12:3",
+          "relation": "not-applicable",
+          "summary": "Rashi: 'that land' and 'that year' are both said to show that the land was hard and the year was hard."
+        },
+        {
+          "anchor": "rashi:26:12:4",
+          "relation": "records",
+          "summary": "Rashi: the word means an estimate (אֹמֶד). They estimated what the field should yield, and it yielded a hundred for the one estimated. He adds that the sages took the estimate to be for tithes."
+        },
+        {
+          "anchor": "ibn-ezra:26:12:1",
+          "relation": "follows",
+          "summary": "Ibn Ezra, following the sages: שְׁעָרִים means measure (שִׁיעוּר). He found a hundred from the measure of the seed, from the root of 'as a measure (sha'ar) in his soul' (Proverbs 23:7)."
+        },
+        {
+          "anchor": "radak:26:12:1",
+          "relation": "records",
+          "summary": "Radak: a hundred parts more than what men had estimated would come from the seed."
+        },
+        {
+          "anchor": "radak:26:12:2",
+          "relation": "records",
+          "summary": "Radak: 'the LORD blessed him' means he made him succeed in all the work of his hands."
+        },
+        {
+          "anchor": "sforno:26:12:1",
+          "relation": "not-applicable",
+          "summary": "Sforno: Isaac sowed in that land because God had told him to dwell in it."
+        },
+        {
+          "anchor": "sforno:26:12:2",
+          "relation": "not-applicable",
+          "summary": "Sforno: the hundred is as God promised, 'I will be with you and bless you'."
+        },
+        {
+          "anchor": "sforno:26:12:3",
+          "relation": "records",
+          "summary": "Sforno: the blessing was in wealth, since he sold his produce at high prices. He ties the sages' tithe estimate to the blessing for tithes in Malachi 3:10."
+        }
+      ],
+      "apparatus": [
+        "26:12.10 vowels: the WLC reads וַֽיְבָרֲכֵ֖הוּ; the base text reads וַֽיְבָרְכֵ֖הוּ. The sense is the same."
+      ],
+      "context": [
+        "The text gives the yield as a number of measures and does not say how large the measure was or what was sown. The year is not described."
+      ],
+      "readings": [
+        {
+          "tokens": [
+            "26:12.8",
+            "26:12.9"
+          ],
+          "english": "a hundred for the one they estimated",
+          "source": "rashi:26:12:4",
+          "senses": [],
+          "note": "Rashi: the word is an estimate; the field gave a hundred for the one estimated."
+        },
+        {
+          "tokens": [
+            "26:12.8",
+            "26:12.9"
+          ],
+          "english": "a hundred parts more than they had estimated",
+          "source": "radak:26:12:1",
+          "senses": [],
+          "note": "Radak: the yield exceeded the estimate by a hundred parts."
+        }
+      ]
+    },
+    {
+      "ref": "26:13",
+      "english": "The man grew, and went on, and grew, until he became very great.",
+      "literal": "and-grew the-man and-went going and-growing until that grew exceedingly",
+      "tokens": [
+        {
+          "id": "26:13.1",
+          "gloss": "grew",
+          "sense": "Qal 2",
+          "note": "wayyiqtol of גָּדַל, 'become great'."
+        },
+        {
+          "id": "26:13.2",
+          "gloss": "the man"
+        },
+        {
+          "id": "26:13.3",
+          "gloss": "and went on",
+          "sense": "Qal I.4.c.(1)",
+          "note": "A finite verb followed by an infinitive absolute of the same root gives continuance."
+        },
+        {
+          "id": "26:13.4",
+          "gloss": "going",
+          "sense": "Qal I.4.c",
+          "note": "Infinitive absolute of הָלַךְ."
+        },
+        {
+          "id": "26:13.5",
+          "gloss": "and grew",
+          "note": "Ibn Ezra reads a past verb; Radak reads a participle or infinitive (see readings)."
+        },
+        {
+          "id": "26:13.6",
+          "gloss": "until",
+          "sense": "I.2"
+        },
+        {
+          "id": "26:13.7",
+          "gloss": "that",
+          "sense": "1"
+        },
+        {
+          "id": "26:13.8",
+          "gloss": "became great",
+          "sense": "Qal 2"
+        },
+        {
+          "id": "26:13.9",
+          "gloss": "very",
+          "sense": "2"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "26:13.1",
+            "26:13.2"
+          ],
+          "english": "The man grew",
+          "literal": "and-grew the-man"
+        },
+        {
+          "tokens": [
+            "26:13.3",
+            "26:13.4",
+            "26:13.5"
+          ],
+          "english": "and went on, and grew",
+          "literal": "and-went going and-growing"
+        },
+        {
+          "tokens": [
+            "26:13.6",
+            "26:13.7",
+            "26:13.8",
+            "26:13.9"
+          ],
+          "english": "until he became very great",
+          "literal": "until that grew exceedingly"
+        }
+      ],
+      "grammar": [
+        "The root גדל occurs three times (26:13.1, 26:13.5, 26:13.8). The English keeps 'grew' for the verb and 'became great' for the clause with עַד.",
+        "וַיֵּלֶךְ הָלוֹךְ: the finite verb with an infinitive absolute of the same root gives continuance: 'went on'.",
+        "וְגָדֵל is read as a past verb by Ibn Ezra ('and grew') and as a participle or infinitive by Radak ('growing'). The English follows Ibn Ezra.",
+        "עַד כִּי introduces a clause: 'until that he grew very great', rendered 'until he became very great'.",
+        "The etnaḥta on הָאִ֑ישׁ (26:13.2) divides the verse: 'the man grew' | 'and went on, and grew, until...'."
+      ],
+      "note": "Rashi's remark on the man's wealth (a midrash) and Radak's 'in wealth' explain the growth; they are not in the English.",
+      "commentary": [
+        {
+          "anchor": "rashi:26:13:1",
+          "relation": "not-applicable",
+          "summary": "Rashi: people said the dung of Isaac's mules was worth more than the silver and gold of Abimelech (Genesis Rabbah). This is a story, not a reading of the words."
+        },
+        {
+          "anchor": "ibn-ezra:26:13:1",
+          "relation": "follows",
+          "summary": "Ibn Ezra: וגדל is a past verb (פועל עבר), 'and he grew', not a participle."
+        },
+        {
+          "anchor": "radak:26:13:1",
+          "relation": "not-applicable",
+          "summary": "Radak: he grew in wealth and great property."
+        },
+        {
+          "anchor": "radak:26:13:2",
+          "relation": "follows",
+          "summary": "Radak: הָלוֹךְ is an infinitive (מָקוֹר), 'going'."
+        },
+        {
+          "anchor": "radak:26:13:3",
+          "relation": "records",
+          "summary": "Radak: וְגָדֵל is an adjective or an infinitive, not a past verb: he kept on increasing each day until he was very great."
+        }
+      ],
+      "apparatus": [],
+      "context": [],
+      "readings": [
+        {
+          "tokens": [
+            "26:13.5"
+          ],
+          "english": "and growing",
+          "source": "radak:26:13:3",
+          "senses": [],
+          "note": "Radak: a participle or infinitive, 'growing'; the English takes Ibn Ezra's past verb."
+        }
+      ]
+    },
+    {
+      "ref": "26:14",
+      "english": "He had flocks of sheep and goats, and herds of cattle, and many servants, and the Philistines envied him.",
+      "literal": "and-there-was to-him livestock-of flocks and-livestock-of cattle and-servants great and-they-envied [object]-him the-Philistines",
+      "tokens": [
+        {
+          "id": "26:14.1",
+          "gloss": "he had",
+          "sense": "Qal II.2.h",
+          "note": "The idiom 'there was to him' means 'he had' (came into the possession of)."
+        },
+        {
+          "id": "26:14.2",
+          "gloss": "to him"
+        },
+        {
+          "id": "26:14.3",
+          "gloss": "flocks of",
+          "note": "Construct: 'livestock of' sheep and goats."
+        },
+        {
+          "id": "26:14.4",
+          "gloss": "sheep and goats"
+        },
+        {
+          "id": "26:14.5",
+          "gloss": "and herds of",
+          "note": "Construct again: 'livestock of' cattle."
+        },
+        {
+          "id": "26:14.6",
+          "gloss": "cattle"
+        },
+        {
+          "id": "26:14.7",
+          "gloss": "and servants",
+          "note": "Ibn Ezra reads 'servants who serve him'; Rashi and Radak read 'work' (see readings)."
+        },
+        {
+          "id": "26:14.8",
+          "gloss": "many",
+          "sense": "1"
+        },
+        {
+          "id": "26:14.9",
+          "gloss": "and envied",
+          "sense": "Pi 2",
+          "note": "Piel of קָנָא, 'be envious of'."
+        },
+        {
+          "id": "26:14.10",
+          "gloss": "him"
+        },
+        {
+          "id": "26:14.11",
+          "gloss": "the Philistines"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "26:14.1",
+            "26:14.2"
+          ],
+          "english": "He had",
+          "literal": "and-there-was to-him"
+        },
+        {
+          "tokens": [
+            "26:14.3",
+            "26:14.4"
+          ],
+          "english": "flocks of sheep and goats",
+          "literal": "livestock-of flocks"
+        },
+        {
+          "tokens": [
+            "26:14.5",
+            "26:14.6"
+          ],
+          "english": "and herds of cattle",
+          "literal": "and-livestock-of cattle"
+        },
+        {
+          "tokens": [
+            "26:14.7",
+            "26:14.8"
+          ],
+          "english": "and many servants",
+          "literal": "and-servants great"
+        },
+        {
+          "tokens": [
+            "26:14.9",
+            "26:14.10",
+            "26:14.11"
+          ],
+          "english": "and the Philistines envied him",
+          "literal": "and-they-envied [object]-him the-Philistines"
+        }
+      ],
+      "grammar": [
+        "וַיְהִי־לוֹ is 'there was to him', the idiom for 'he had'.",
+        "The two construct chains, מִקְנֵה־צֹאן and מִקְנֵה בָקָר, mean 'livestock of sheep' and 'livestock of cattle'; the English renders them 'flocks' and 'herds'.",
+        "וַעֲבֻדָּה רַבָּה: a feminine noun with a feminine adjective. Ibn Ezra reads 'servants who serve him' and the English follows him.",
+        "The Piel וַיְקַנְאוּ takes the object marker with suffix, אֹתוֹ, 'him'. Its subject, the Philistines, comes last in the verse.",
+        "The etnaḥta on רַבָּ֑ה (26:14.8) closes the list of his property; the rest is the Philistines' reaction."
+      ],
+      "note": "The English 'servants' follows Ibn Ezra. The Piel of the verb is as the pack parses it; Radak's remark on the nun is commentary.",
+      "commentary": [
+        {
+          "anchor": "radak:26:14:1",
+          "relation": "follows",
+          "summary": "Radak: both forms, מִקְנֵה־צֹאן and מִקְנֵה בָקָר, are in the construct state, pointed with tsere."
+        },
+        {
+          "anchor": "ramban:26:14:1",
+          "relation": "records",
+          "summary": "Ramban: מִקְנֶה includes donkeys, camels and asses, and עֲבֻדָּה is male and female servants. The verse names no silver or gold here, unlike the account of Abraham."
+        },
+        {
+          "anchor": "rashi:26:14:1",
+          "relation": "records",
+          "summary": "Rashi: עֲבֻדָּה here means 'great work' (פְּעֻלָּה רַבָּה), while עֲבוֹדָה means one work."
+        },
+        {
+          "anchor": "ibn-ezra:26:14:1",
+          "relation": "follows",
+          "summary": "Ibn Ezra: עֲבֻדָּה means servants, male and female, who serve him. It is an attribute of the noun or a noun like סְגֻלָּה (treasure)."
+        },
+        {
+          "anchor": "radak:26:14:2",
+          "relation": "records",
+          "summary": "Radak: he had great labour on the land (עֲבוֹדָה גְּדוֹלָה בָּאֲדָמָה), as in 'one who works his land'."
+        },
+        {
+          "anchor": "radak:26:14:3",
+          "relation": "records",
+          "summary": "Radak: the nun of the verb is 'light' (not doubled). They envied him for his great good fortune and success."
+        },
+        {
+          "anchor": "sforno:26:14:1",
+          "relation": "records",
+          "summary": "Sforno: עֲבֻדָּה is ground made ready to be worked (קַרְקַע מוּכָן לִהְיוֹת נֶעֱבָד)."
+        },
+        {
+          "anchor": "sforno:26:14:2",
+          "relation": "not-applicable",
+          "summary": "Sforno: the Philistines envied him because in their own fields the reverse happened: they sowed much and brought in little."
+        }
+      ],
+      "apparatus": [],
+      "context": [
+        "The verse counts Isaac's wealth in livestock and servants and names no silver or gold, unlike the account of Abraham."
+      ],
+      "readings": [
+        {
+          "tokens": [
+            "26:14.7",
+            "26:14.8"
+          ],
+          "english": "a great work",
+          "source": "rashi:26:14:1",
+          "senses": [],
+          "note": "Rashi: a great work (פְּעֻלָּה רַבָּה), not servants."
+        },
+        {
+          "tokens": [
+            "26:14.7",
+            "26:14.8"
+          ],
+          "english": "great work on the land",
+          "source": "radak:26:14:2",
+          "senses": [],
+          "note": "Radak: great labour on the land."
+        },
+        {
+          "tokens": [
+            "26:14.7"
+          ],
+          "english": "ground made ready to be worked",
+          "source": "sforno:26:14:1",
+          "senses": [],
+          "note": "Sforno: the land prepared for tilling."
+        },
+        {
+          "tokens": [
+            "26:14.3",
+            "26:14.4",
+            "26:14.5",
+            "26:14.6"
+          ],
+          "english": "flocks of sheep and goats, and herds of cattle, and also donkeys, camels and asses",
+          "source": "ramban:26:14:1",
+          "senses": [],
+          "note": "Ramban: the livestock also includes donkeys, camels and asses."
+        }
+      ]
+    },
+    {
+      "ref": "26:15",
+      "english": "All the wells that the servants of his father had dug in the days of Abraham his father, the Philistines stopped them up and filled them with earth.",
+      "literal": "and-all the-wells which dug servants-of his-father in-days-of Abraham his-father stopped-them the-Philistines and-filled-them earth",
+      "tokens": [
+        {
+          "id": "26:15.1",
+          "gloss": "and all",
+          "sense": "1"
+        },
+        {
+          "id": "26:15.2",
+          "gloss": "the wells",
+          "sense": "1"
+        },
+        {
+          "id": "26:15.3",
+          "gloss": "that"
+        },
+        {
+          "id": "26:15.4",
+          "gloss": "had dug"
+        },
+        {
+          "id": "26:15.5",
+          "gloss": "the servants of",
+          "sense": "3"
+        },
+        {
+          "id": "26:15.6",
+          "gloss": "his father",
+          "sense": "1"
+        },
+        {
+          "id": "26:15.7",
+          "gloss": "in the days of",
+          "sense": "4"
+        },
+        {
+          "id": "26:15.8",
+          "gloss": "Abraham"
+        },
+        {
+          "id": "26:15.9",
+          "gloss": "his father",
+          "sense": "1"
+        },
+        {
+          "id": "26:15.10",
+          "gloss": "stopped them up",
+          "sense": "Pi",
+          "note": "Piel of סָתַם, 'stop up'."
+        },
+        {
+          "id": "26:15.11",
+          "gloss": "the Philistines"
+        },
+        {
+          "id": "26:15.12",
+          "gloss": "and filled them",
+          "sense": "Pi 1",
+          "note": "Piel wayyiqtol of מָלֵא, 'fill'."
+        },
+        {
+          "id": "26:15.13",
+          "gloss": "with earth"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "26:15.1",
+            "26:15.2"
+          ],
+          "english": "All the wells",
+          "literal": "and-all the-wells"
+        },
+        {
+          "tokens": [
+            "26:15.3",
+            "26:15.4",
+            "26:15.5",
+            "26:15.6"
+          ],
+          "english": "that the servants of his father had dug",
+          "literal": "which dug servants-of his-father"
+        },
+        {
+          "tokens": [
+            "26:15.7",
+            "26:15.8",
+            "26:15.9"
+          ],
+          "english": "in the days of Abraham his father",
+          "literal": "in-days-of Abraham his-father"
+        },
+        {
+          "tokens": [
+            "26:15.10",
+            "26:15.11"
+          ],
+          "english": "the Philistines stopped them up",
+          "literal": "stopped-them the-Philistines"
+        },
+        {
+          "tokens": [
+            "26:15.12",
+            "26:15.13"
+          ],
+          "english": "and filled them with earth",
+          "literal": "and-filled-them earth"
+        }
+      ],
+      "grammar": [
+        "The object, 'all the wells', comes first; the verbs of the Philistines follow it.",
+        "The relative clause אֲשֶׁר חָפְרוּ is a perfect: 'had dug' is English past-perfect for an earlier action.",
+        "The etnaḥta on אָבִיו (26:15.9) divides the verse: the wells the servants dug | the Philistines' stopping and filling.",
+        "וַיְמַלְאוּם is a wayyiqtol continuing the Philistines' action. Both verbs take the object suffix -ם, 'them'.",
+        "Abraham's name is followed by 'his father' in apposition, אָבִיו, which repeats the earlier possessive."
+      ],
+      "note": "Ibn Ezra's comment on this verse, as the pack gives it, stops after its heading. The English reads the plain construct of 'the wells'. Rashi's reason for the stopping is not in the English.",
+      "commentary": [
+        {
+          "anchor": "rashi:26:15:1",
+          "relation": "follows",
+          "summary": "Rashi: סִתְּמוּם means 'stopped up' (Aramaic טַמּוֹנוּן, from the root of stopping). He gives a cause, that they feared the armies that would come against them; the English does not state it."
+        },
+        {
+          "anchor": "ibn-ezra:26:15:1",
+          "relation": "not-applicable",
+          "summary": "The pack's text of Ibn Ezra's comment stops after its heading, 'the construct of the wells in two ways'. It gives no reading of the words that the English could follow or decline."
+        },
+        {
+          "anchor": "radak:26:15:1",
+          "relation": "not-applicable",
+          "summary": "Radak: after Abraham died they no longer feared Isaac, and Abimelech, who had a covenant with Abraham, gave back the wells. They stopped them up because Isaac might grow strong enough to take them."
+        },
+        {
+          "anchor": "sforno:26:15:1",
+          "relation": "not-applicable",
+          "summary": "Sforno: having seen Abimelech's order not to harm Isaac, the Philistines stopped the wells out of hatred and envy."
+        }
+      ],
+      "apparatus": [],
+      "context": [
+        "In a dry land a well gave water to a flock and its herdsmen; stopping a well denied them water. The text gives the act, not the motive."
+      ],
+      "readings": []
+    },
+    {
+      "ref": "26:16",
+      "english": "Abimelech said to Isaac, \"Go away from us, for you have become far mightier than we are.\"",
+      "literal": "and-said Abimelech to Isaac go from-with-us for you-have-become-mighty from-us exceedingly",
+      "tokens": [
+        {
+          "id": "26:16.1",
+          "gloss": "said",
+          "sense": "Qal 1",
+          "note": "wayyiqtol; the speech follows."
+        },
+        {
+          "id": "26:16.2",
+          "gloss": "Abimelech"
+        },
+        {
+          "id": "26:16.3",
+          "gloss": "to",
+          "sense": "1"
+        },
+        {
+          "id": "26:16.4",
+          "gloss": "Isaac"
+        },
+        {
+          "id": "26:16.5",
+          "gloss": "go",
+          "sense": "Qal I.1",
+          "note": "Imperative of הָלַךְ."
+        },
+        {
+          "id": "26:16.6",
+          "gloss": "away from us"
+        },
+        {
+          "id": "26:16.7",
+          "gloss": "for",
+          "sense": "3"
+        },
+        {
+          "id": "26:16.8",
+          "gloss": "you have become mighty",
+          "sense": "Qal 1",
+          "note": "Perfect, second person: 'you have become mightier'."
+        },
+        {
+          "id": "26:16.9",
+          "gloss": "than us"
+        },
+        {
+          "id": "26:16.10",
+          "gloss": "far",
+          "sense": "2"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "26:16.1",
+            "26:16.2"
+          ],
+          "english": "Abimelech said",
+          "literal": "and-said Abimelech"
+        },
+        {
+          "tokens": [
+            "26:16.3",
+            "26:16.4"
+          ],
+          "english": "to Isaac",
+          "literal": "to Isaac"
+        },
+        {
+          "tokens": [
+            "26:16.5",
+            "26:16.6"
+          ],
+          "english": "Go away from us",
+          "literal": "go from-with-us"
+        },
+        {
+          "tokens": [
+            "26:16.7",
+            "26:16.8",
+            "26:16.9",
+            "26:16.10"
+          ],
+          "english": "for you have become far mightier than we are",
+          "literal": "for you-have-become-mighty from-us exceedingly"
+        }
+      ],
+      "grammar": [
+        "לֵךְ is the imperative of הָלַךְ, 'go'. מֵעִמָּנוּ is 'from with us', rendered 'away from us'.",
+        "כִּי introduces the reason for the command: the perfect עָצַמְתָּ, 'you have become mighty', gives the cause.",
+        "Hebrew has no comparative form: מִמֶּנּוּ 'from us' after the verb gives 'mightier than we are'; 'are' is English grammar.",
+        "The etnaḥta on יִצְחָ֑ק (26:16.4) divides the verse: the words to Isaac | Abimelech's words.",
+        "The speech is complete in this verse; the next verse (26:17) is narrative."
+      ],
+      "note": "Radak and Sforno give the reason for the command (Isaac's wealth and the envy it causes); that explanation is in commentary, not in the English.",
+      "commentary": [
+        {
+          "anchor": "radak:26:16:1",
+          "relation": "not-applicable",
+          "summary": "Radak: you have grown mightier than we in wealth and great abundance; the Philistines may envy you, although Abimelech had warned the people not to touch you."
+        },
+        {
+          "anchor": "radak:26:16:2",
+          "relation": "records",
+          "summary": "Radak: מִמֶּנּוּ means 'from what is ours': you grew great from what was ours, not 'than us'."
+        },
+        {
+          "anchor": "sforno:26:16:1",
+          "relation": "not-applicable",
+          "summary": "Sforno: with your wealth you could rise up against us."
+        }
+      ],
+      "apparatus": [],
+      "context": [],
+      "readings": [
+        {
+          "tokens": [
+            "26:16.9"
+          ],
+          "english": "from what is ours",
+          "source": "radak:26:16:2",
+          "senses": [],
+          "note": "Radak reads מִמֶּנּוּ as 'from ours', what belonged to us, not as the comparative 'than us'."
+        }
+      ]
+    }
+  ]
+}
