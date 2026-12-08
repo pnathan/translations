@@ -1,0 +1,1492 @@
+{
+  "unit": "toldot-12",
+  "model": "haiku",
+  "segments": [
+    {
+      "ref": "27:38",
+      "english": "Esau said to his father, \"Have you one blessing, my father? Bless me also, my father.\" Esau lifted up his voice and wept.",
+      "literal": "and-said Esau to-his-father: the-blessing one it for-you my-father? bless-me also I my-father; and-lifted Esau voice-his and-wept",
+      "tokens": [
+        {
+          "id": "27:38.1",
+          "gloss": "and said",
+          "sense": "Qal 1",
+          "note": "wayyiqtol"
+        },
+        {
+          "id": "27:38.2",
+          "gloss": "Esau"
+        },
+        {
+          "id": "27:38.3",
+          "gloss": "to"
+        },
+        {
+          "id": "27:38.4",
+          "gloss": "his father",
+          "sense": "1"
+        },
+        {
+          "id": "27:38.5",
+          "gloss": "the blessing",
+          "sense": "1",
+          "note": "the he is an interrogative, so the clause is a question"
+        },
+        {
+          "id": "27:38.6",
+          "gloss": "one",
+          "sense": "1"
+        },
+        {
+          "id": "27:38.7",
+          "gloss": "is it"
+        },
+        {
+          "id": "27:38.8",
+          "gloss": "for you"
+        },
+        {
+          "id": "27:38.9",
+          "gloss": "my father",
+          "sense": "1"
+        },
+        {
+          "id": "27:38.10",
+          "gloss": "bless",
+          "sense": "Pi 3",
+          "note": "Piel imperative"
+        },
+        {
+          "id": "27:38.11",
+          "gloss": "also"
+        },
+        {
+          "id": "27:38.12",
+          "gloss": "me"
+        },
+        {
+          "id": "27:38.13",
+          "gloss": "my father",
+          "sense": "1"
+        },
+        {
+          "id": "27:38.14",
+          "gloss": "and lifted up",
+          "sense": "Qal 1",
+          "note": "idiom: lift up the voice, cry aloud"
+        },
+        {
+          "id": "27:38.15",
+          "gloss": "Esau"
+        },
+        {
+          "id": "27:38.16",
+          "gloss": "his voice"
+        },
+        {
+          "id": "27:38.17",
+          "gloss": "and wept",
+          "sense": "Qal 1",
+          "note": "wayyiqtol"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "27:38.1",
+            "27:38.2",
+            "27:38.3",
+            "27:38.4"
+          ],
+          "english": "Esau said to his father",
+          "literal": "'and-said Esau to-his-father'; the speech follows, introduced by the verb"
+        },
+        {
+          "tokens": [
+            "27:38.5",
+            "27:38.6",
+            "27:38.7",
+            "27:38.8",
+            "27:38.9"
+          ],
+          "english": "Have you one blessing, my father?",
+          "literal": "'the-blessing one it for-you my-father?'; a question, the he being interrogative"
+        },
+        {
+          "tokens": [
+            "27:38.10",
+            "27:38.11",
+            "27:38.12",
+            "27:38.13"
+          ],
+          "english": "Bless me also, my father.",
+          "literal": "'bless-me also I my-father'; the second request repeats the first with 'also'"
+        },
+        {
+          "tokens": [
+            "27:38.14",
+            "27:38.15",
+            "27:38.16",
+            "27:38.17"
+          ],
+          "english": "Esau lifted up his voice and wept.",
+          "literal": "'and-lifted Esau voice-his and-wept'; lifting the voice is crying aloud"
+        }
+      ],
+      "grammar": [
+        "The three wayyiqtol verbs (wayyomer, wayyiśśa, wayyevkh) carry the narrative: he said, he lifted, he wept.",
+        "The ha of ha-verakhah is interrogative with no question word; the clause is a question about the number of blessings.",
+        "Hi-lekha is a verbless clause, 'one blessing is it for you'; the English supplies 'have'.",
+        "Verakhni is a Piel imperative, and gam-ani repeats the request with the pronoun for 'I'."
+      ],
+      "note": "The clause is taken as a question (the ha), with Rashi and Onkelos; the statement reading is in readings.",
+      "commentary": [
+        {
+          "anchor": "rashi:27:38:1",
+          "relation": "follows",
+          "summary": "Rashi: the he is an interrogative (tmihah), so the clause asks a question; the English follows him."
+        },
+        {
+          "anchor": "radak:27:38:1",
+          "relation": "records",
+          "summary": "Radak: you have no other matter on which to bless me except the one you already blessed me with. The words do not say this, so the English does not take it."
+        },
+        {
+          "anchor": "onkelos:27:38:1",
+          "relation": "follows",
+          "summary": "Targum Onkelos also reads the clause as a question, with the interrogative particle, as the English does."
+        }
+      ],
+      "apparatus": [
+        "27:38.10: the WLC vowels read verakhni (with a hatuf vowel); the pack base reads verkhni. The English is the same either way."
+      ],
+      "readings": [
+        {
+          "tokens": [
+            "27:38.5",
+            "27:38.6",
+            "27:38.7",
+            "27:38.8"
+          ],
+          "english": "One blessing is yours, my father",
+          "source": "plain statement",
+          "note": "the he read as the article, the clause as a statement rather than a question"
+        }
+      ]
+    },
+    {
+      "ref": "27:39",
+      "english": "His father Isaac answered and said to him, \"See, your dwelling shall be of the fatness of the land, and of the dew of the heavens from above.",
+      "literal": "and-answered Isaac father-his and-said to-him: see, from-fatnesses-of the-land shall-be dwelling-yours, and-from-dew-of the-heavens from-above",
+      "tokens": [
+        {
+          "id": "27:39.1",
+          "gloss": "and answered",
+          "sense": "Qal 1",
+          "note": "wayyiqtol"
+        },
+        {
+          "id": "27:39.2",
+          "gloss": "Isaac"
+        },
+        {
+          "id": "27:39.3",
+          "gloss": "his father",
+          "sense": "1"
+        },
+        {
+          "id": "27:39.4",
+          "gloss": "and said",
+          "sense": "Qal 1",
+          "note": "wayyiqtol"
+        },
+        {
+          "id": "27:39.5",
+          "gloss": "to him"
+        },
+        {
+          "id": "27:39.6",
+          "gloss": "see"
+        },
+        {
+          "id": "27:39.7",
+          "gloss": "of the fatness of",
+          "note": "the mem is partitive here; 'from' is the other reading"
+        },
+        {
+          "id": "27:39.8",
+          "gloss": "the land",
+          "sense": "2.a"
+        },
+        {
+          "id": "27:39.9",
+          "gloss": "shall be",
+          "sense": "Qal III.4"
+        },
+        {
+          "id": "27:39.10",
+          "gloss": "your dwelling",
+          "sense": "2.b"
+        },
+        {
+          "id": "27:39.11",
+          "gloss": "and of the dew of"
+        },
+        {
+          "id": "27:39.12",
+          "gloss": "the heavens",
+          "sense": "1.a"
+        },
+        {
+          "id": "27:39.13",
+          "gloss": "from above",
+          "sense": "I"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "27:39.1",
+            "27:39.2",
+            "27:39.3"
+          ],
+          "english": "His father Isaac answered",
+          "literal": "'and-answered Isaac father-his'; his father is in apposition to Isaac, the father of Esau"
+        },
+        {
+          "tokens": [
+            "27:39.4",
+            "27:39.5"
+          ],
+          "english": "and said to him",
+          "literal": "'and-said to-him'"
+        },
+        {
+          "tokens": [
+            "27:39.6"
+          ],
+          "english": "See",
+          "literal": "'see'; the particle points to what follows"
+        },
+        {
+          "tokens": [
+            "27:39.7",
+            "27:39.8",
+            "27:39.9",
+            "27:39.10"
+          ],
+          "english": "your dwelling shall be of the fatness of the land",
+          "literal": "'from-fatnesses-of the-land shall-be dwelling-yours'"
+        },
+        {
+          "tokens": [
+            "27:39.11",
+            "27:39.12",
+            "27:39.13"
+          ],
+          "english": "and of the dew of the heavens from above",
+          "literal": "'and-from-dew-of the-heavens from-above'; the second clause has no verb and takes the verb of the first"
+        }
+      ],
+      "grammar": [
+        "The wayyiqtol verbs wayya'an and wayyomer open the blessing; the speech runs on into the next verse.",
+        "Mishmanei ha-aretz is mem plus a plural construct: 'of the fatnesses of the land', a partitive use of mem.",
+        "Yihyeh moshavekha is a yiqtol of hayah with a second-person suffix: 'your dwelling shall be'.",
+        "The second half, 'and of the dew of the heavens from above', has no verb and is set in parallel to the first half."
+      ],
+      "note": "The English takes mem as partitive. The translation keeps 'the land' and does not identify it as Italy, as Rashi does.",
+      "commentary": [
+        {
+          "anchor": "rashi:27:39:1",
+          "relation": "declines",
+          "summary": "Rashi identifies the fat land as Italy of Greece. That is an identification, not the plain sense; the English keeps 'the land'."
+        },
+        {
+          "anchor": "ramban:27:39:1",
+          "relation": "records",
+          "summary": "Ramban reads hinneh as 'I shall be able to give you', so the blessing is a gift of fat land and dew, with dominion over the brother held back for later."
+        },
+        {
+          "anchor": "radak:27:39:1",
+          "relation": "records",
+          "summary": "Radak: the land Esau inherits and dwells in will be the fat of the land, and that is Seir. The identification is not in the words."
+        },
+        {
+          "anchor": "radak:27:39:2",
+          "relation": "follows",
+          "summary": "Radak: the land below will be fat, and above there will be the dew of the heavens. This is the English reading of 'from above'."
+        },
+        {
+          "anchor": "onkelos:27:39:1",
+          "relation": "records",
+          "summary": "Targum Onkelos renders 'of the goodness of the land' and 'of the dew of the heavens above'. The English keeps 'fatness' for shemanei and takes the same order."
+        },
+        {
+          "anchor": "sforno:27:39:1",
+          "relation": "records",
+          "summary": "Sforno: 'with this I can bless you', so that your dwelling is in a fat land with some subjection to your brother. The subjection is his gloss; the English does not add it."
+        }
+      ],
+      "readings": [
+        {
+          "tokens": [
+            "27:39.6"
+          ],
+          "english": "I can give you",
+          "source": "ramban:27:39:1",
+          "note": "Ramban: hinneh here means 'I shall be able to give you'."
+        },
+        {
+          "tokens": [
+            "27:39.7",
+            "27:39.8"
+          ],
+          "english": "the fatness of Italy of Greece",
+          "source": "rashi:27:39:1",
+          "note": "Rashi: the fat land is Italy of Yavan."
+        },
+        {
+          "tokens": [
+            "27:39.9",
+            "27:39.10"
+          ],
+          "english": "your dwelling shall be in a fat land, under subjection to your brother",
+          "source": "sforno:27:39:1",
+          "note": "Sforno's gloss on the blessing; the subjection is not in the words."
+        }
+      ]
+    },
+    {
+      "ref": "27:40",
+      "english": "By your sword you shall live, and your brother you shall serve. And it shall come to pass, when you grow restless, you shall break his yoke from your neck.\"",
+      "literal": "and-upon sword-yours you-shall-live; and-obj brother-yours you-shall-serve; and-it-shall-be as you-shall-show-restlessness, and-you-shall-break yoke-his from-upon neck-yours",
+      "tokens": [
+        {
+          "id": "27:40.1",
+          "gloss": "by"
+        },
+        {
+          "id": "27:40.2",
+          "gloss": "your sword"
+        },
+        {
+          "id": "27:40.3",
+          "gloss": "you shall live",
+          "sense": "Qal 1"
+        },
+        {
+          "id": "27:40.4",
+          "gloss": "and"
+        },
+        {
+          "id": "27:40.5",
+          "gloss": "your brother",
+          "sense": "1"
+        },
+        {
+          "id": "27:40.6",
+          "gloss": "you shall serve",
+          "sense": "Qal 4"
+        },
+        {
+          "id": "27:40.7",
+          "gloss": "and it shall come to pass",
+          "sense": "Qal I.2.b"
+        },
+        {
+          "id": "27:40.8",
+          "gloss": "when"
+        },
+        {
+          "id": "27:40.9",
+          "gloss": "you grow restless",
+          "sense": "Hiph",
+          "note": "Hiph of the root that gives 'show restlessness'; the other readings are in readings"
+        },
+        {
+          "id": "27:40.10",
+          "gloss": "and you shall break",
+          "sense": "Qal",
+          "note": "consecutive future with waw"
+        },
+        {
+          "id": "27:40.11",
+          "gloss": "his yoke"
+        },
+        {
+          "id": "27:40.12",
+          "gloss": "from"
+        },
+        {
+          "id": "27:40.13",
+          "gloss": "your neck"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "27:40.1",
+            "27:40.2",
+            "27:40.3"
+          ],
+          "english": "By your sword you shall live",
+          "literal": "'upon sword-yours you-shall-live'; the preposition with the verb of living gives 'by'"
+        },
+        {
+          "tokens": [
+            "27:40.4",
+            "27:40.5",
+            "27:40.6"
+          ],
+          "english": "and your brother you shall serve",
+          "literal": "'and-obj brother-yours you-shall-serve'; the marker has no English"
+        },
+        {
+          "tokens": [
+            "27:40.7",
+            "27:40.8",
+            "27:40.9"
+          ],
+          "english": "And it shall come to pass when you grow restless",
+          "literal": "'and-it-shall-be as you-shall-show-restlessness'; the verb is disputed (see readings)"
+        },
+        {
+          "tokens": [
+            "27:40.10",
+            "27:40.11",
+            "27:40.12",
+            "27:40.13"
+          ],
+          "english": "you shall break his yoke from your neck",
+          "literal": "'and-you-shall-break yoke-his from-upon neck-yours'; the root is 'break in pieces'"
+        }
+      ],
+      "grammar": [
+        "The yiqtol 'you shall live' and 'you shall serve' is a plain future in a blessing.",
+        "The weqatal and the yiqtol after 'when' form the conditional: when the restlessness comes, the yoke is broken.",
+        "The verb tarid is the Hiph of rud, and the lexicon gives 'show restlessness'. Ibn Ezra's second root is the same.",
+        "The yoke is his brother's; 'his' refers to the brother, as the object of the breaking."
+      ],
+      "note": "The English takes the Hiph of rud (restlessness) on Ibn Ezra's ruling and the root paraq as 'break'. The verb tarid and the yoke are disputed; the others are in readings.",
+      "commentary": [
+        {
+          "anchor": "rashi:27:40:1",
+          "relation": "follows",
+          "summary": "Rashi: 'upon your sword' means 'by your sword', as 'they stood upon their sword' means 'by their sword'. The English follows."
+        },
+        {
+          "anchor": "rashi:27:40:2",
+          "relation": "records",
+          "summary": "Rashi reads tarid as a term of grief, like 'I wail in my complaint': when Israel transgress and you have cause to grieve over the blessings he took."
+        },
+        {
+          "anchor": "ibn-ezra:27:40:1",
+          "relation": "follows",
+          "summary": "Ibn Ezra (normative): the verb is one of two roots, 'go down' (like tardeh) and 'wander' (like the psalm's 'I wander in my complaint'). He takes 'when you wander', and gives the purpose as his mercy; the English follows the second root, and the first is in readings."
+        },
+        {
+          "anchor": "ibn-ezra:27:40:2",
+          "relation": "follows",
+          "summary": "Ibn Ezra (normative): ufarakta is from the root paraq, 'break in pieces', as in 'the breaking of mountains', so the English says 'break'. The rest of his comment asks how the blessing could be prophecy and how it was fulfilled (Edom under Judah, later Edom with the Kittim and the kingdom of Greece). That is an account of events and goes in the notes."
+        },
+        {
+          "anchor": "ramban:27:40:2",
+          "relation": "records",
+          "summary": "Ramban: the blessing is not that his living comes from plunder, but that he will live in his battles, winning and not falling to an enemy's sword."
+        },
+        {
+          "anchor": "ramban:27:40:3",
+          "relation": "records",
+          "summary": "Ramban reads tarid as 'your complaint about the quarrel of his hand', and draws from it that Israel should not provoke Edom."
+        },
+        {
+          "anchor": "radak:27:40:1",
+          "relation": "records",
+          "summary": "Radak: you will live by your sword, and they will fear you because of your sword. The reading of 'by' as 'because of' is not in the English."
+        },
+        {
+          "anchor": "radak:27:40:2",
+          "relation": "not-applicable",
+          "summary": "Radak: it is a blessing that your brother should serve you rather than others. This is an evaluation, not a reading of the words."
+        },
+        {
+          "anchor": "radak:27:40:3",
+          "relation": "records",
+          "summary": "Radak reads 'when' as 'when the time comes that you rule'. The reading is in readings."
+        },
+        {
+          "anchor": "radak:27:40:4",
+          "relation": "follows",
+          "summary": "Radak: 'you shall break his yoke' means that you shall not serve him. The English agrees."
+        },
+        {
+          "anchor": "onkelos:27:40:1",
+          "relation": "declines",
+          "summary": "Targum Onkelos adds a condition: when his sons transgress the words of the Torah, you will remove his yoke. The condition is not in the words, so the English does not take it."
+        },
+        {
+          "anchor": "sforno:27:40:1",
+          "relation": "not-applicable",
+          "summary": "Sforno: you will be trained in war, but if you turn to farming in your subjection you will never be free of the subjection to your brother. This is an explanation of events."
+        },
+        {
+          "anchor": "sforno:27:39:6",
+          "relation": "records",
+          "summary": "Sforno reads tarid as 'that you cry out violence' over the brother enslaving you more than is due. The reading is in readings."
+        }
+      ],
+      "readings": [
+        {
+          "tokens": [
+            "27:40.1",
+            "27:40.2",
+            "27:40.3"
+          ],
+          "english": "you shall live in your wars",
+          "source": "ramban:27:40:2",
+          "note": "Ramban: the living is through battle, not through plunder."
+        },
+        {
+          "tokens": [
+            "27:40.9"
+          ],
+          "english": "when you go down",
+          "source": "ibn-ezra:27:40:1",
+          "note": "Ibn Ezra's first root, tardeh: go down."
+        },
+        {
+          "tokens": [
+            "27:40.9"
+          ],
+          "english": "when you grieve",
+          "source": "rashi:27:40:2",
+          "note": "Rashi: a term of grief, as in 'I wail in my complaint'."
+        },
+        {
+          "tokens": [
+            "27:40.9"
+          ],
+          "english": "when you complain",
+          "source": "ramban:27:40:3",
+          "note": "Ramban: 'in your complaint about his quarrel'."
+        },
+        {
+          "tokens": [
+            "27:40.9"
+          ],
+          "english": "when you rule",
+          "source": "radak:27:40:3",
+          "note": "Radak: when the time comes that you rule."
+        },
+        {
+          "tokens": [
+            "27:40.9"
+          ],
+          "english": "when you cry out",
+          "source": "sforno:27:39:6",
+          "note": "Sforno: that you cry out violence over being enslaved more than is due."
+        }
+      ]
+    },
+    {
+      "ref": "27:41",
+      "english": "Esau bore a grudge against Jacob over the blessing with which his father had blessed him. And Esau said in his heart, 'The days of mourning for my father are near, and I will kill Jacob my brother.'",
+      "literal": "and-bore-a-grudge Esau obj Jacob upon the-blessing which blessed-him father-his; and-said Esau in-heart-his: they-shall-draw-near days-of mourning-of father-my, and-I-shall-kill obj Jacob brother-my",
+      "tokens": [
+        {
+          "id": "27:41.1",
+          "gloss": "bore a grudge",
+          "note": "wayyiqtol; the lexicon gives 'bear a grudge, cherish animosity against'"
+        },
+        {
+          "id": "27:41.2",
+          "gloss": "Esau"
+        },
+        {
+          "id": "27:41.3",
+          "gloss": "-"
+        },
+        {
+          "id": "27:41.4",
+          "gloss": "Jacob",
+          "sense": "1"
+        },
+        {
+          "id": "27:41.5",
+          "gloss": "over"
+        },
+        {
+          "id": "27:41.6",
+          "gloss": "the blessing",
+          "sense": "1"
+        },
+        {
+          "id": "27:41.7",
+          "gloss": "with which"
+        },
+        {
+          "id": "27:41.8",
+          "gloss": "had blessed him",
+          "sense": "Pi 3"
+        },
+        {
+          "id": "27:41.9",
+          "gloss": "his father",
+          "sense": "1"
+        },
+        {
+          "id": "27:41.10",
+          "gloss": "and said",
+          "sense": "Qal 2",
+          "note": "say in the heart"
+        },
+        {
+          "id": "27:41.11",
+          "gloss": "Esau"
+        },
+        {
+          "id": "27:41.12",
+          "gloss": "in his heart",
+          "sense": "II.3"
+        },
+        {
+          "id": "27:41.13",
+          "gloss": "are near",
+          "sense": "Qal"
+        },
+        {
+          "id": "27:41.14",
+          "gloss": "the days",
+          "sense": "4"
+        },
+        {
+          "id": "27:41.15",
+          "gloss": "of mourning"
+        },
+        {
+          "id": "27:41.16",
+          "gloss": "my father",
+          "sense": "1"
+        },
+        {
+          "id": "27:41.17",
+          "gloss": "and I will kill",
+          "sense": "Qal 1.a",
+          "note": "cohortative"
+        },
+        {
+          "id": "27:41.18",
+          "gloss": "-"
+        },
+        {
+          "id": "27:41.19",
+          "gloss": "Jacob",
+          "sense": "1"
+        },
+        {
+          "id": "27:41.20",
+          "gloss": "my brother",
+          "sense": "1"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "27:41.1",
+            "27:41.2",
+            "27:41.3",
+            "27:41.4"
+          ],
+          "english": "Esau bore a grudge against Jacob",
+          "literal": "'and-bore-a-grudge Esau obj Jacob'"
+        },
+        {
+          "tokens": [
+            "27:41.5",
+            "27:41.6",
+            "27:41.7",
+            "27:41.8",
+            "27:41.9"
+          ],
+          "english": "over the blessing with which his father had blessed him",
+          "literal": "'upon the-blessing which blessed-him father-his'"
+        },
+        {
+          "tokens": [
+            "27:41.10",
+            "27:41.11",
+            "27:41.12"
+          ],
+          "english": "And Esau said in his heart",
+          "literal": "'and-said Esau in-heart-his'; the saying is inward, so it is in single quotes"
+        },
+        {
+          "tokens": [
+            "27:41.13",
+            "27:41.14",
+            "27:41.15",
+            "27:41.16"
+          ],
+          "english": "The days of mourning for my father are near",
+          "literal": "'they-shall-draw-near days-of mourning-of father-my'"
+        },
+        {
+          "tokens": [
+            "27:41.17",
+            "27:41.18",
+            "27:41.19",
+            "27:41.20"
+          ],
+          "english": "and I will kill Jacob my brother",
+          "literal": "'and-I-shall-kill obj Jacob brother-my'"
+        }
+      ],
+      "grammar": [
+        "The wayyiqtol verbs narrate; the first one, with its object marker, names the cause of the grudge.",
+        "Bi-levavo, 'in his heart', marks the saying as inward (the Qal 2 sense 'say in the heart'); the speech is therefore in single quotes.",
+        "Yiqrevu is a yiqtol: 'are near' is its near-future sense, since the days are still to come.",
+        "The cohortative with waw, 'and I will kill', gives Esau's resolve in the form of a wish."
+      ],
+      "note": "Ibn Ezra's 'keep enmity' is the sense of shatam; the inner speech is in single quotes.",
+      "commentary": [
+        {
+          "anchor": "ibn-ezra:27:41:1",
+          "relation": "follows",
+          "summary": "Ibn Ezra (normative): shatam means to keep enmity, as the Hebrew of the blessing of Jacob's sons uses it. The English 'bore a grudge' follows."
+        },
+        {
+          "anchor": "ibn-ezra:27:41:2",
+          "relation": "not-applicable",
+          "summary": "Ibn Ezra: either Esau told his thought to one of his friends, or it was by prophecy, and the first is near. This explains how Rebekah learned it (27:42) and goes in the notes."
+        },
+        {
+          "anchor": "ramban:27:41:1",
+          "relation": "follows",
+          "summary": "Ramban: 'said in his heart' is inner speech, since agreement of the mind is called speech with the heart. Ibn Ezra's friend is unnecessary. The English keeps the inward saying."
+        },
+        {
+          "anchor": "radak:27:41:1",
+          "relation": "records",
+          "summary": "Radak: 'the days of my father's mourning' means that my father will die; Esau will mourn him and then kill Jacob, and not while his father is alive. The English does not say the father dies."
+        },
+        {
+          "anchor": "rashi:27:41:1",
+          "relation": "records",
+          "summary": "Rashi: the plain sense is 'that I shall not grieve my father'; there are many midrashic readings. The midrash is not the plain sense."
+        },
+        {
+          "anchor": "onkelos:27:41:1",
+          "relation": "follows",
+          "summary": "Targum Onkelos: 'Esau kept his enmity against Jacob', and the days of his father's mourning. The English follows the sense."
+        }
+      ]
+    },
+    {
+      "ref": "27:42",
+      "english": "Rebekah was told the words of Esau her elder son, and she sent and called Jacob her younger son, and said to him, \"Look, Esau your brother is consoling himself about you, to kill you.",
+      "literal": "and-was-told to-Rebekah obj the-words-of Esau her-son the-elder, and-she-sent and-she-called to-Jacob her-son the-younger, and-she-said to-him: see Esau your-brother consoling-himself for-you, to-kill-you",
+      "tokens": [
+        {
+          "id": "27:42.1",
+          "gloss": "was told",
+          "sense": "Hoph",
+          "note": "wayyiqtol, hofal: no agent is named"
+        },
+        {
+          "id": "27:42.2",
+          "gloss": "Rebekah"
+        },
+        {
+          "id": "27:42.3",
+          "gloss": "-"
+        },
+        {
+          "id": "27:42.4",
+          "gloss": "the words of",
+          "sense": "III"
+        },
+        {
+          "id": "27:42.5",
+          "gloss": "Esau"
+        },
+        {
+          "id": "27:42.6",
+          "gloss": "her son",
+          "sense": "1"
+        },
+        {
+          "id": "27:42.7",
+          "gloss": "the elder",
+          "sense": "5"
+        },
+        {
+          "id": "27:42.8",
+          "gloss": "and she sent",
+          "sense": "Qal 1",
+          "note": "wayyiqtol"
+        },
+        {
+          "id": "27:42.9",
+          "gloss": "and she called",
+          "sense": "Qal 5",
+          "note": "wayyiqtol"
+        },
+        {
+          "id": "27:42.10",
+          "gloss": "Jacob",
+          "sense": "1"
+        },
+        {
+          "id": "27:42.11",
+          "gloss": "her son",
+          "sense": "1"
+        },
+        {
+          "id": "27:42.12",
+          "gloss": "the younger"
+        },
+        {
+          "id": "27:42.13",
+          "gloss": "and said",
+          "sense": "Qal 1",
+          "note": "wayyiqtol"
+        },
+        {
+          "id": "27:42.14",
+          "gloss": "to him"
+        },
+        {
+          "id": "27:42.15",
+          "gloss": "look"
+        },
+        {
+          "id": "27:42.16",
+          "gloss": "Esau"
+        },
+        {
+          "id": "27:42.17",
+          "gloss": "your brother",
+          "sense": "1"
+        },
+        {
+          "id": "27:42.18",
+          "gloss": "is consoling himself",
+          "sense": "Hithpa 3",
+          "note": "hitpael participle; Ibn Ezra's root nacham; the Gaon's other root is set aside"
+        },
+        {
+          "id": "27:42.19",
+          "gloss": "about you"
+        },
+        {
+          "id": "27:42.20",
+          "gloss": "to kill",
+          "sense": "Qal 1.a"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "27:42.1",
+            "27:42.2"
+          ],
+          "english": "Rebekah was told",
+          "literal": "'and-was-told to-Rebekah'"
+        },
+        {
+          "tokens": [
+            "27:42.3"
+          ],
+          "english": "-",
+          "literal": "'obj'; the object marker has no English"
+        },
+        {
+          "tokens": [
+            "27:42.4",
+            "27:42.5",
+            "27:42.6",
+            "27:42.7"
+          ],
+          "english": "the words of Esau her elder son",
+          "literal": "'the-words-of Esau her-son the-elder'"
+        },
+        {
+          "tokens": [
+            "27:42.8",
+            "27:42.9",
+            "27:42.10",
+            "27:42.11",
+            "27:42.12"
+          ],
+          "english": "and she sent and called Jacob her younger son",
+          "literal": "'and-she-sent and-she-called to-Jacob her-son the-younger'"
+        },
+        {
+          "tokens": [
+            "27:42.13",
+            "27:42.14"
+          ],
+          "english": "and said to him",
+          "literal": "'and-she-said to-him'"
+        },
+        {
+          "tokens": [
+            "27:42.15",
+            "27:42.16",
+            "27:42.17",
+            "27:42.18",
+            "27:42.19",
+            "27:42.20"
+          ],
+          "english": "Look, Esau your brother is consoling himself about you, to kill you",
+          "literal": "'see Esau your-brother consoling-himself for-you, to-kill-you'; the speech continues to the end of 27:45"
+        }
+      ],
+      "grammar": [
+        "The hofal wayyiqtol vayyuggad has no agent; the Hebrew does not say who told her.",
+        "The lamed of lekha with the hitpael is 'about you': the consolation is directed at Jacob.",
+        "The hitpael participle is a continuing state: 'is consoling himself'.",
+        "Lehargekha gives the purpose of the consolation: 'to kill you'. Rebekah's speech begins here and runs to 27:45."
+      ],
+      "note": "The English keeps the root nacham on Ibn Ezra's ruling. The Gaon's root and Onkelos' 'lying in wait' are in readings.",
+      "commentary": [
+        {
+          "anchor": "ibn-ezra:27:42:1",
+          "relation": "follows",
+          "summary": "Ibn Ezra (normative): nechamah is from the root nacham, and the sense is that this is his consolation, that he can kill you. The English follows the root; the Gaon's Arabic root is set aside."
+        },
+        {
+          "anchor": "rashi:27:42:1",
+          "relation": "not-applicable",
+          "summary": "Rashi: by the holy spirit it was told to her what Esau was pondering in his heart. This is an account of how she knew."
+        },
+        {
+          "anchor": "rashi:27:42:2",
+          "relation": "records",
+          "summary": "Rashi: Esau repents of the brotherhood to plan another thing, to disown you and kill you; as a midrash he has drunk the cup of consolation as if you were dead. The plain sense, Rashi says, is a term of consolation: he consoles himself about the blessings by killing you. The English does not take 'about the blessings'."
+        },
+        {
+          "anchor": "ramban:27:42:2",
+          "relation": "not-applicable",
+          "summary": "Ramban: Jacob was in another place, hiding from Esau, so she had to send for him. This explains the action."
+        },
+        {
+          "anchor": "ramban:27:42:3",
+          "relation": "follows",
+          "summary": "Ramban: the plain sense is 'consoling himself about you' (in you), as in other places; the English follows him here. He also notes that Onkelos renders it as lying in wait, which is in readings."
+        },
+        {
+          "anchor": "radak:27:42:1",
+          "relation": "not-applicable",
+          "summary": "Radak: how was it told to her, since he spoke only in his heart? Perhaps by prophecy, or he spoke without meaning to. This concerns how she knew."
+        },
+        {
+          "anchor": "radak:27:42:2",
+          "relation": "records",
+          "summary": "Radak: as if he had received consolation for your death, since he plans to kill you. The reading is in readings."
+        },
+        {
+          "anchor": "onkelos:27:42:1",
+          "relation": "records",
+          "summary": "Targum Onkelos renders 'is lying in wait to kill you'. The English keeps the consolation; the lying in wait is in readings."
+        }
+      ],
+      "readings": [
+        {
+          "tokens": [
+            "27:42.18",
+            "27:42.19"
+          ],
+          "english": "is lying in wait for you",
+          "source": "onkelos:27:42:1",
+          "note": "Onkelos: 'is lying in wait for you' (kemin lakh), as Ramban reports."
+        },
+        {
+          "tokens": [
+            "27:42.18",
+            "27:42.19"
+          ],
+          "english": "as if he received consolation for your death",
+          "source": "radak:27:42:2",
+          "note": "Radak: he takes consolation as if you were dead, while plotting."
+        },
+        {
+          "tokens": [
+            "27:42.18",
+            "27:42.19",
+            "27:42.20"
+          ],
+          "english": "is consoling himself about the blessings, by killing you",
+          "source": "rashi:27:42:2",
+          "note": "Rashi's plain sense: the consolation is about the blessings, through killing."
+        }
+      ]
+    },
+    {
+      "ref": "27:43",
+      "english": "Now, my son, listen to my voice, and get up, flee to Laban my brother, to Haran.",
+      "literal": "and-now my-son listen to-my-voice and-arise, flee (for-yourself) to Laban my-brother to-Haran",
+      "tokens": [
+        {
+          "id": "27:43.1",
+          "gloss": "now"
+        },
+        {
+          "id": "27:43.2",
+          "gloss": "my son",
+          "sense": "1"
+        },
+        {
+          "id": "27:43.3",
+          "gloss": "listen",
+          "sense": "Qal 1",
+          "note": "imperative"
+        },
+        {
+          "id": "27:43.4",
+          "gloss": "to my voice"
+        },
+        {
+          "id": "27:43.5",
+          "gloss": "and get up",
+          "sense": "Qal 1",
+          "note": "imperative"
+        },
+        {
+          "id": "27:43.6",
+          "gloss": "flee",
+          "sense": "Qal 2",
+          "note": "imperative"
+        },
+        {
+          "id": "27:43.7",
+          "gloss": "-",
+          "note": "the lamed is an ethic dative: it adds the speaker's urging and has no English"
+        },
+        {
+          "id": "27:43.8",
+          "gloss": "to"
+        },
+        {
+          "id": "27:43.9",
+          "gloss": "Laban"
+        },
+        {
+          "id": "27:43.10",
+          "gloss": "my brother",
+          "sense": "1"
+        },
+        {
+          "id": "27:43.11",
+          "gloss": "to Haran",
+          "note": "directional he on the name"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "27:43.1",
+            "27:43.2"
+          ],
+          "english": "Now, my son",
+          "literal": "'and-now my-son'"
+        },
+        {
+          "tokens": [
+            "27:43.3",
+            "27:43.4"
+          ],
+          "english": "listen to my voice",
+          "literal": "'listen to-my-voice'"
+        },
+        {
+          "tokens": [
+            "27:43.5"
+          ],
+          "english": "and get up",
+          "literal": "'and-arise'"
+        },
+        {
+          "tokens": [
+            "27:43.6"
+          ],
+          "english": "flee",
+          "literal": "'flee'"
+        },
+        {
+          "tokens": [
+            "27:43.7"
+          ],
+          "english": "-",
+          "literal": "'for-yourself' (ethic dative)"
+        },
+        {
+          "tokens": [
+            "27:43.8",
+            "27:43.9",
+            "27:43.10",
+            "27:43.11"
+          ],
+          "english": "to Laban my brother, to Haran",
+          "literal": "'to Laban my-brother to-Haran'"
+        }
+      ],
+      "grammar": [
+        "Three imperatives follow one another: listen, get up, flee.",
+        "Lekha after the imperative is an ethic dative: the speaker's urging, with no English word.",
+        "The directional he on Haran gives motion 'to Haran'; Laban is the brother, and Haran the place where he is."
+      ],
+      "note": "Rebekah's speech continues from 27:42.",
+      "commentary": [
+        {
+          "anchor": "radak:27:43:1",
+          "relation": "not-applicable",
+          "summary": "Radak: she heard that he had gone out of Ur of the Chaldeans to dwell in Haran. This is an account of Laban's movements, not of the words."
+        },
+        {
+          "anchor": "onkelos:27:43:1",
+          "relation": "follows",
+          "summary": "Targum Onkelos: 'go to Laban my brother in Haran', which the English follows in sense."
+        }
+      ],
+      "context": [
+        "Haran: a city in north Mesopotamia, where the text places Laban. Its location is firm; Radak's account of Laban's earlier route is not in the text and is not given here."
+      ]
+    },
+    {
+      "ref": "27:44",
+      "english": "and you shall stay with him a few days, until your brother's anger turns back.",
+      "literal": "and-you-shall-sit with-him days few until which shall-turn-back heat-of your-brother",
+      "tokens": [
+        {
+          "id": "27:44.1",
+          "gloss": "and you shall stay",
+          "sense": "Qal 2.a",
+          "note": "weqatal"
+        },
+        {
+          "id": "27:44.2",
+          "gloss": "with him"
+        },
+        {
+          "id": "27:44.3",
+          "gloss": "days",
+          "sense": "4"
+        },
+        {
+          "id": "27:44.4",
+          "gloss": "few",
+          "sense": "1",
+          "note": "the plural of 'one' in the sense 'a few'"
+        },
+        {
+          "id": "27:44.5",
+          "gloss": "until"
+        },
+        {
+          "id": "27:44.6",
+          "gloss": "-",
+          "note": "the relative after 'until' has no English"
+        },
+        {
+          "id": "27:44.7",
+          "gloss": "turns back",
+          "sense": "Qal 7"
+        },
+        {
+          "id": "27:44.8",
+          "gloss": "anger",
+          "sense": "2.a"
+        },
+        {
+          "id": "27:44.9",
+          "gloss": "your brother",
+          "sense": "1"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "27:44.1",
+            "27:44.2"
+          ],
+          "english": "and you shall stay with him",
+          "literal": "'and-you-shall-sit with-him'"
+        },
+        {
+          "tokens": [
+            "27:44.3",
+            "27:44.4"
+          ],
+          "english": "a few days",
+          "literal": "'days few'"
+        },
+        {
+          "tokens": [
+            "27:44.5"
+          ],
+          "english": "until",
+          "literal": "'until'"
+        },
+        {
+          "tokens": [
+            "27:44.6"
+          ],
+          "english": "-",
+          "literal": "'which' (relative)"
+        },
+        {
+          "tokens": [
+            "27:44.7",
+            "27:44.8",
+            "27:44.9"
+          ],
+          "english": "your brother's anger turns back",
+          "literal": "'shall-turn-back heat-of your-brother'"
+        }
+      ],
+      "grammar": [
+        "The weqatal of yashavta continues the instruction: 'and you shall stay'.",
+        "Ad asher is 'until' with a relative clause, which gives the end of the stay.",
+        "The yiqtol tashuv takes the feminine form of anger, the subject."
+      ],
+      "note": "The stay is brief, and the end of it is the turning of the anger. Ibn Ezra's reading of 'days' as years is in readings.",
+      "commentary": [
+        {
+          "anchor": "rashi:27:44:1",
+          "relation": "follows",
+          "summary": "Rashi: 'a few' means 'few in number'. The English follows."
+        },
+        {
+          "anchor": "ibn-ezra:27:44:1",
+          "relation": "records",
+          "summary": "Ibn Ezra (normative): 'days' here means years, as in a parallel law on redemption, and 'a few' means fewer than ten. The English keeps 'days'; the reading is in readings."
+        },
+        {
+          "anchor": "radak:27:44:1",
+          "relation": "follows",
+          "summary": "Radak: 'a few' means few, and the one is the least of the numbers. The English 'a few' follows."
+        },
+        {
+          "anchor": "onkelos:27:44:1",
+          "relation": "follows",
+          "summary": "Targum Onkelos: 'a few small days', which the English follows in sense."
+        }
+      ],
+      "readings": [
+        {
+          "tokens": [
+            "27:44.3",
+            "27:44.4"
+          ],
+          "english": "a few years",
+          "source": "ibn-ezra:27:44:1",
+          "note": "Ibn Ezra: days here are years, fewer than ten."
+        }
+      ]
+    },
+    {
+      "ref": "27:45",
+      "english": "until your brother's anger turns away from you, and he forgets what you did to him; then I will send and fetch you from there. Why should I lose both of you in one day?\"",
+      "literal": "until turn-back anger your-brother from-you, and-he-forgets obj which you-did to-him; and-I-will-send and-I-will-fetch-you from-there; why shall-I-be-bereaved, also both-of-you day one",
+      "tokens": [
+        {
+          "id": "27:45.1",
+          "gloss": "until"
+        },
+        {
+          "id": "27:45.2",
+          "gloss": "turns away",
+          "sense": "Qal 7",
+          "note": "infinitive construct"
+        },
+        {
+          "id": "27:45.3",
+          "gloss": "anger",
+          "note": "the morphology labels this a particle; the word is the noun 'anger'"
+        },
+        {
+          "id": "27:45.4",
+          "gloss": "your brother's",
+          "sense": "1"
+        },
+        {
+          "id": "27:45.5",
+          "gloss": "from you"
+        },
+        {
+          "id": "27:45.6",
+          "gloss": "and he forgets",
+          "sense": "Qal",
+          "note": "weqatal"
+        },
+        {
+          "id": "27:45.7",
+          "gloss": "-"
+        },
+        {
+          "id": "27:45.8",
+          "gloss": "what"
+        },
+        {
+          "id": "27:45.9",
+          "gloss": "you did",
+          "sense": "Qal I.1"
+        },
+        {
+          "id": "27:45.10",
+          "gloss": "to him"
+        },
+        {
+          "id": "27:45.11",
+          "gloss": "then I will send",
+          "sense": "Qal 1",
+          "note": "weqatal"
+        },
+        {
+          "id": "27:45.12",
+          "gloss": "and I will fetch you",
+          "sense": "Qal 6",
+          "note": "weqatal"
+        },
+        {
+          "id": "27:45.13",
+          "gloss": "from there"
+        },
+        {
+          "id": "27:45.14",
+          "gloss": "why"
+        },
+        {
+          "id": "27:45.15",
+          "gloss": "should I lose",
+          "sense": "Qal",
+          "note": "the verb is 'be bereaved'"
+        },
+        {
+          "id": "27:45.16",
+          "gloss": "also"
+        },
+        {
+          "id": "27:45.17",
+          "gloss": "both of you"
+        },
+        {
+          "id": "27:45.18",
+          "gloss": "day",
+          "sense": "1"
+        },
+        {
+          "id": "27:45.19",
+          "gloss": "one",
+          "sense": "1"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "27:45.1",
+            "27:45.2",
+            "27:45.3",
+            "27:45.4",
+            "27:45.5"
+          ],
+          "english": "until your brother's anger turns away from you",
+          "literal": "'until turn-back anger your-brother from-you'"
+        },
+        {
+          "tokens": [
+            "27:45.6"
+          ],
+          "english": "and he forgets",
+          "literal": "'and-he-forgets'"
+        },
+        {
+          "tokens": [
+            "27:45.7"
+          ],
+          "english": "-",
+          "literal": "'obj'"
+        },
+        {
+          "tokens": [
+            "27:45.8",
+            "27:45.9",
+            "27:45.10"
+          ],
+          "english": "what you did to him",
+          "literal": "'which you-did to-him'"
+        },
+        {
+          "tokens": [
+            "27:45.11",
+            "27:45.12",
+            "27:45.13"
+          ],
+          "english": "then I will send and fetch you from there",
+          "literal": "'and-I-will-send and-I-will-fetch-you from-there'"
+        },
+        {
+          "tokens": [
+            "27:45.14",
+            "27:45.15"
+          ],
+          "english": "Why should I lose",
+          "literal": "'why shall-I-be-bereaved'"
+        },
+        {
+          "tokens": [
+            "27:45.16",
+            "27:45.17",
+            "27:45.18",
+            "27:45.19"
+          ],
+          "english": "both of you in one day",
+          "literal": "'also both-of-you day one'; 'in' is English for the bare noun"
+        }
+      ],
+      "grammar": [
+        "The infinitive construct shuv with the anger as its subject gives the time: 'until the anger turns away'.",
+        "The weqatal verbs (and he forgets; then I will send; and I will fetch) form the sequence of future acts.",
+        "Lamah ... eshkal is a question, 'why shall I be bereaved', rendered 'why should I lose'.",
+        "Gam shneikhem yom echad: 'both of you in one day', with the day as a bare adverbial noun."
+      ],
+      "note": "The English keeps 'lose' for 'be bereaved'. Ibn Ezra's 'fear' is her motive and stays in the commentary.",
+      "commentary": [
+        {
+          "anchor": "ibn-ezra:27:45:1",
+          "relation": "records",
+          "summary": "Ibn Ezra (normative): she fears that one will kill the other, or that they will kill him if he kills you; some midrash says both died on one day. The fear is her motive, not the sense of the verb; the English keeps 'lose', and the motive goes in the notes."
+        },
+        {
+          "anchor": "rashi:27:45:1",
+          "relation": "follows",
+          "summary": "Rashi: 'I shall be bereaved of you both'; one who buries his sons is called shakkul. The English 'lose' follows."
+        },
+        {
+          "anchor": "rashi:27:45:2",
+          "relation": "not-applicable",
+          "summary": "Rashi: if he stands against you and kills him, his sons will rise and kill you, and the holy spirit foretold that both would die on one day. This is a midrashic account of events."
+        },
+        {
+          "anchor": "radak:27:45:1",
+          "relation": "follows",
+          "summary": "Radak: gam adds the one to the other: if they kill you, he will also be killed. The English 'both of you' follows."
+        },
+        {
+          "anchor": "radak:27:45:3",
+          "relation": "not-applicable",
+          "summary": "Radak: why will you cause this? If you do not flee, it will happen. This is a gloss on the motive."
+        },
+        {
+          "anchor": "onkelos:27:45:1",
+          "relation": "follows",
+          "summary": "Targum Onkelos: 'I shall be bereaved, both of you in one day'. The English follows."
+        }
+      ],
+      "apparatus": [
+        "27:45.3: the morphology labels aph a particle (affirmation); the sense used is the noun 'anger' (lexicon sense 3). The data is kept as it is."
+      ]
+    }
+  ]
+}
