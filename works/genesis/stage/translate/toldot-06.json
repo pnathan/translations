@@ -1,0 +1,994 @@
+{
+ "unit": "toldot-06",
+ "model": "haiku",
+ "segments": [
+  {
+   "ref": "26:25",
+   "english": "There he built an altar and called on the name of the LORD. He pitched his tent there, and Isaac's servants dug a well there.",
+   "literal": "and-built there altar and-called in-name the-LORD and-pitched there his-tent and-dug there servants-of Isaac a-well",
+   "tokens": [
+    {
+     "id": "26:25.1",
+     "gloss": "and he built",
+     "sense": "Qal",
+     "note": "wayyiqtol: the narrative series 26:25.1, .4, .7, .10 runs one act after another"
+    },
+    {
+     "id": "26:25.2",
+     "gloss": "there"
+    },
+    {
+     "id": "26:25.3",
+     "gloss": "an altar"
+    },
+    {
+     "id": "26:25.4",
+     "gloss": "and he called",
+     "sense": "Qal 2.a",
+     "note": "Qal of קרא with בְּשֵׁם: call on the name, the idiom of invoking the LORD"
+    },
+    {
+     "id": "26:25.5",
+     "gloss": "on the name of",
+     "sense": "1"
+    },
+    {
+     "id": "26:25.6",
+     "gloss": "the LORD",
+     "sense": "I"
+    },
+    {
+     "id": "26:25.7",
+     "gloss": "and he pitched",
+     "sense": "Qal 2"
+    },
+    {
+     "id": "26:25.8",
+     "gloss": "there"
+    },
+    {
+     "id": "26:25.9",
+     "gloss": "his tent",
+     "sense": "1"
+    },
+    {
+     "id": "26:25.10",
+     "gloss": "and they dug",
+     "sense": "Qal"
+    },
+    {
+     "id": "26:25.11",
+     "gloss": "there"
+    },
+    {
+     "id": "26:25.12",
+     "gloss": "the servants of",
+     "sense": "1"
+    },
+    {
+     "id": "26:25.13",
+     "gloss": "Isaac"
+    },
+    {
+     "id": "26:25.14",
+     "gloss": "a well",
+     "sense": "1"
+    }
+   ],
+   "phrases": [
+    {
+     "tokens": [
+      "26:25.1",
+      "26:25.2",
+      "26:25.3"
+     ],
+     "english": "There he built an altar",
+     "literal": "'and-built there altar': the adverb is fronted in English"
+    },
+    {
+     "tokens": [
+      "26:25.4",
+      "26:25.5",
+      "26:25.6"
+     ],
+     "english": "and called on the name of the LORD",
+     "literal": "'and-called in-name the-LORD': calling on the name"
+    },
+    {
+     "tokens": [
+      "26:25.7",
+      "26:25.8",
+      "26:25.9"
+     ],
+     "english": "He pitched his tent there",
+     "literal": "'and-pitched there his-tent'"
+    },
+    {
+     "tokens": [
+      "26:25.10",
+      "26:25.11",
+      "26:25.12",
+      "26:25.13",
+      "26:25.14"
+     ],
+     "english": "and Isaac's servants dug a well there",
+     "literal": "'and-dug there servants-of Isaac a-well': a second clause, the subject after the verb"
+    }
+   ],
+   "grammar": [
+    "Four wayyiqtol verbs (26:25.1, .4, .7, .10) carry the sequence of the acts; the English uses the simple past for each.",
+    "The etnaḥta on אׇהֳלוֹ (26:25.9) divides the verse before the second clause; the silluq on בְּאֵר (26:25.14) closes it.",
+    "עַבְדֵי יִצְחָק is a construct chain, 'the servants of Isaac', rendered 'Isaac's servants'."
+   ],
+   "commentary": [
+    {
+     "anchor": "ibn-ezra:26:25:1",
+     "relation": "follows",
+     "summary": "Ibn Ezra glosses וַיִּכְרוּ as חָפְרוּ, 'they dug', and cites the same verb for digging in Exodus 21:33 (כִּי יִכְרֶה) and Proverbs 26:27 (כָּרָה שַׁחַת). The English follows him."
+    }
+   ],
+   "context": [
+    "A well in the dry south was the water on which a herding camp depended; disputes over wells run through the Isaac narrative (26:15–22), and here the matter is settled by treaty."
+   ]
+  },
+  {
+   "ref": "26:26",
+   "english": "Abimelech went to him from Gerar, and Ahuzzath his friend, and Phicol the captain of his army.",
+   "literal": "and-Abimelech went to-him from-Gerar and-Ahuzzath his-friend and-Phicol captain-of his-army",
+   "tokens": [
+    {
+     "id": "26:26.1",
+     "gloss": "and Abimelech",
+     "sense": "1"
+    },
+    {
+     "id": "26:26.2",
+     "gloss": "went",
+     "sense": "Qal I.1",
+     "note": "qatal after its subject: a past clause, not a wayyiqtol; the sequence resumes at 26:27"
+    },
+    {
+     "id": "26:26.3",
+     "gloss": "to him"
+    },
+    {
+     "id": "26:26.4",
+     "gloss": "from Gerar"
+    },
+    {
+     "id": "26:26.5",
+     "gloss": "and Ahuzzath"
+    },
+    {
+     "id": "26:26.6",
+     "gloss": "his friend"
+    },
+    {
+     "id": "26:26.7",
+     "gloss": "and Phicol"
+    },
+    {
+     "id": "26:26.8",
+     "gloss": "captain"
+    },
+    {
+     "id": "26:26.9",
+     "gloss": "his army",
+     "sense": "1"
+    }
+   ],
+   "phrases": [
+    {
+     "tokens": [
+      "26:26.1",
+      "26:26.2",
+      "26:26.3",
+      "26:26.4"
+     ],
+     "english": "Abimelech went to him from Gerar",
+     "literal": "'and-Abimelech went to-him from-Gerar': the subject leads the clause"
+    },
+    {
+     "tokens": [
+      "26:26.5",
+      "26:26.6"
+     ],
+     "english": "and Ahuzzath his friend",
+     "literal": "'and-Ahuzzath his-friend': read as a name, as Radak and the English take it"
+    },
+    {
+     "tokens": [
+      "26:26.7",
+      "26:26.8",
+      "26:26.9"
+     ],
+     "english": "and Phicol the captain of his army",
+     "literal": "'and-Phicol captain-of his-army'"
+    }
+   ],
+   "grammar": [
+    "The verse is a list of three men with no verb after the names: Abimelech, Ahuzzath 'his friend', and Phicol the captain of his army.",
+    "מֵרֵעֵהוּ is 'from his friend' with a suffix; the text gives Ahuzzath no office beyond this.",
+    "The English list uses 'and' before each name, as the Hebrew does with its ו prefixes."
+   ],
+   "commentary": [
+    {
+     "anchor": "rashi:26:26:1",
+     "relation": "records",
+     "summary": "Rashi, like the Targum, reads וַאֲחֻזַּת as a company gathered together (סִיעָה), 'a company of his beloved ones', not as a name, and reads מֵרֵעֵהוּ as 'his friends'. The English keeps Ahuzzath as a name; the reading is in readings."
+    }
+   ],
+   "readings": [
+    {
+     "tokens": [
+      "26:26.5",
+      "26:26.6"
+     ],
+     "english": "and the company of his friends",
+     "source": "onkelos:26:26:1",
+     "note": "Onkelos and Rashi read אחזת as a company, not as a name; Radak takes it as a name, as the English does."
+    }
+   ],
+   "note": "Ahuzzath is read as a name (the English; Radak). The company reading of Onkelos and Rashi is kept in readings."
+  },
+  {
+   "ref": "26:27",
+   "english": "Isaac said to them, \"Why have you come to me, you who hate me and sent me away from you?\"",
+   "literal": "and-said to-them Isaac why you-came to-me and-you hated-you me and-sent-you-me from-you",
+   "tokens": [
+    {
+     "id": "26:27.1",
+     "gloss": "and he said",
+     "sense": "Qal 1"
+    },
+    {
+     "id": "26:27.2",
+     "gloss": "to them"
+    },
+    {
+     "id": "26:27.3",
+     "gloss": "Isaac"
+    },
+    {
+     "id": "26:27.4",
+     "gloss": "why"
+    },
+    {
+     "id": "26:27.5",
+     "gloss": "you came",
+     "sense": "Qal 2",
+     "note": "qatal of בּוֹא: the English present perfect 'have you come'"
+    },
+    {
+     "id": "26:27.6",
+     "gloss": "to me"
+    },
+    {
+     "id": "26:27.7",
+     "gloss": "and you"
+    },
+    {
+     "id": "26:27.8",
+     "gloss": "you hate",
+     "sense": "Qal"
+    },
+    {
+     "id": "26:27.9",
+     "gloss": "me"
+    },
+    {
+     "id": "26:27.10",
+     "gloss": "and you sent me away",
+     "sense": "Pi 2.a",
+     "note": "wayyiqtol of שָׁלַח: the second charge, in the same sequence"
+    },
+    {
+     "id": "26:27.11",
+     "gloss": "from you"
+    }
+   ],
+   "phrases": [
+    {
+     "tokens": [
+      "26:27.1",
+      "26:27.2",
+      "26:27.3"
+     ],
+     "english": "Isaac said to them",
+     "literal": "'and-said to-them Isaac': the verb leads"
+    },
+    {
+     "tokens": [
+      "26:27.4",
+      "26:27.5",
+      "26:27.6"
+     ],
+     "english": "Why have you come to me",
+     "literal": "'why you-came to-me': a question of reproach with מַדּוּעַ"
+    },
+    {
+     "tokens": [
+      "26:27.7",
+      "26:27.8",
+      "26:27.9",
+      "26:27.10",
+      "26:27.11"
+     ],
+     "english": "you who hate me and sent me away from you",
+     "literal": "'and-you hated-you me and-sent-you-me from-you': 'who' is English grammar for the subject אַתֶּם"
+    }
+   ],
+   "grammar": [
+    "מַדּוּעַ with the qatal בָּאתֶם makes the first sentence a question of reproach: why have you come to me.",
+    "וְאַתֶּם שְׂנֵאתֶם is a circumstantial clause, 'you who hate me', joined to the question by ו.",
+    "וַתְּשַׁלְּחוּנִי is a wayyiqtol: the second charge, that they sent Isaac away.",
+    "The speech is Isaac's; it opens at the comma after 'them' and closes at the question mark in this verse."
+   ],
+   "commentary": [],
+   "note": "Isaac's question is the speech of this verse. The reply of the Abimelech party begins at 26:28."
+  },
+  {
+   "ref": "26:28",
+   "english": "They said, \"We have surely seen that the LORD was with you, and we said, 'Let there now be an oath between us, between us and you, and let us make a covenant with you.'",
+   "literal": "and-said they see-indeed we-saw that was the-LORD with-you and-said-we let-be now oath between-us between-us and-between-you and-let-us-cut covenant with-you",
+   "tokens": [
+    {
+     "id": "26:28.1",
+     "gloss": "and they said",
+     "sense": "Qal 1"
+    },
+    {
+     "id": "26:28.2",
+     "gloss": "surely see",
+     "sense": "Qal 1.a",
+     "note": "infinitive absolute before the finite verb: emphasis, 'we have indeed seen'"
+    },
+    {
+     "id": "26:28.3",
+     "gloss": "we have seen",
+     "sense": "Qal 1.a"
+    },
+    {
+     "id": "26:28.4",
+     "gloss": "that"
+    },
+    {
+     "id": "26:28.5",
+     "gloss": "was",
+     "sense": "Qal III.4",
+     "note": "the copula: 'was with you' states the LORD's presence with Isaac"
+    },
+    {
+     "id": "26:28.6",
+     "gloss": "the LORD",
+     "sense": "I"
+    },
+    {
+     "id": "26:28.7",
+     "gloss": "with you"
+    },
+    {
+     "id": "26:28.8",
+     "gloss": "and we said",
+     "sense": "Qal 1"
+    },
+    {
+     "id": "26:28.9",
+     "gloss": "let there be",
+     "sense": "Qal III.1",
+     "note": "jussive"
+    },
+    {
+     "id": "26:28.10",
+     "gloss": "now",
+     "note": "נָא: a particle of entreaty"
+    },
+    {
+     "id": "26:28.11",
+     "gloss": "an oath",
+     "sense": "1"
+    },
+    {
+     "id": "26:28.12",
+     "gloss": "between us"
+    },
+    {
+     "id": "26:28.13",
+     "gloss": "between us"
+    },
+    {
+     "id": "26:28.14",
+     "gloss": "and between you"
+    },
+    {
+     "id": "26:28.15",
+     "gloss": "and let us make",
+     "sense": "Qal 4",
+     "note": "cohortative: 'let us cut (make) a covenant'"
+    },
+    {
+     "id": "26:28.16",
+     "gloss": "a covenant",
+     "sense": "I"
+    },
+    {
+     "id": "26:28.17",
+     "gloss": "with you"
+    }
+   ],
+   "phrases": [
+    {
+     "tokens": [
+      "26:28.1"
+     ],
+     "english": "They said",
+     "literal": "'and-said': the speech introduced by a comma"
+    },
+    {
+     "tokens": [
+      "26:28.2",
+      "26:28.3"
+     ],
+     "english": "We have surely seen",
+     "literal": "'see-indeed we-saw': the infinitive absolute gives the emphasis"
+    },
+    {
+     "tokens": [
+      "26:28.4",
+      "26:28.5",
+      "26:28.6",
+      "26:28.7"
+     ],
+     "english": "that the LORD was with you",
+     "literal": "'that was the-LORD with-you'"
+    },
+    {
+     "tokens": [
+      "26:28.8"
+     ],
+     "english": "and we said",
+     "literal": "'and-said-we': the inner speech is introduced here"
+    },
+    {
+     "tokens": [
+      "26:28.9",
+      "26:28.10",
+      "26:28.11"
+     ],
+     "english": "Let there now be an oath",
+     "literal": "'let-be now oath': the jussive with נָא as a plea"
+    },
+    {
+     "tokens": [
+      "26:28.12",
+      "26:28.13",
+      "26:28.14"
+     ],
+     "english": "between us, between us and you",
+     "literal": "'between-us between-us and-between-you': the repeated 'between' gives the two sides"
+    },
+    {
+     "tokens": [
+      "26:28.15",
+      "26:28.16",
+      "26:28.17"
+     ],
+     "english": "and let us make a covenant with you",
+     "literal": "'and-let-us-cut covenant with-you': the cohortative of כָּרַת"
+    }
+   ],
+   "grammar": [
+    "The infinitive absolute רָאוֹ before the perfect רָאִינוּ gives emphasis; the zarqa with zinor on רָאִינוּ (26:28.3) divides the first clause.",
+    "כִּי הָיָה יְהוָה עִמָּךְ is the content of what they saw: that the LORD was with him.",
+    "The speech of the Abimelech party opens here and continues into 26:29. The inner words 'Let there now be an oath' are in single quotation marks and close in this verse.",
+    "The silluq on עִמָּךְ (26:28.17) closes the verse."
+   ],
+   "commentary": [
+    {
+     "anchor": "ibn-ezra:26:28:1",
+     "relation": "records",
+     "summary": "Ibn Ezra reads the plural בֵּינוֹתֵינוּ as intensified, 'multiplicity after multiplicity' (רִבּוּי אַחַר רִבּוּי). The English 'between us' keeps the sense; the intensity is not rendered."
+    }
+   ],
+   "readings": [
+    {
+     "tokens": [
+      "26:28.9",
+      "26:28.10",
+      "26:28.11"
+     ],
+     "english": "let the oath that was between us in your father's days be now too",
+     "source": "rashi:26:28:2",
+     "note": "Rashi reads תְּהִי נָא אָלָה as a request that the oath of the fathers' days hold now; the English takes it as an oath made now."
+    }
+   ],
+   "context": [
+    "A sworn agreement between men (בְּרִית with an oath) is the form the text gives this treaty; the oath is the bond, and the meal that follows it (26:30) marks it."
+   ]
+  },
+  {
+   "ref": "26:29",
+   "english": "If you do us harm, as we did not touch you, and as we did to you only good and sent you away in peace; you are now blessed by the LORD.\"",
+   "literal": "if you-do with-us harm as-which not we-touched-you and-as-which we-did with-you only good and-we-sent-you in-peace you now blessed the-LORD",
+   "tokens": [
+    {
+     "id": "26:29.1",
+     "gloss": "if"
+    },
+    {
+     "id": "26:29.2",
+     "gloss": "you do",
+     "sense": "Qal I.1",
+     "note": "yiqtol after אִם: the condition lies in the future"
+    },
+    {
+     "id": "26:29.3",
+     "gloss": "to us"
+    },
+    {
+     "id": "26:29.4",
+     "gloss": "harm",
+     "sense": "2"
+    },
+    {
+     "id": "26:29.5",
+     "gloss": "as"
+    },
+    {
+     "id": "26:29.6",
+     "gloss": "not"
+    },
+    {
+     "id": "26:29.7",
+     "gloss": "we touched you",
+     "sense": "Qal 1.a"
+    },
+    {
+     "id": "26:29.8",
+     "gloss": "and as"
+    },
+    {
+     "id": "26:29.9",
+     "gloss": "we did",
+     "sense": "Qal I.1"
+    },
+    {
+     "id": "26:29.10",
+     "gloss": "to you"
+    },
+    {
+     "id": "26:29.11",
+     "gloss": "only",
+     "sense": "2"
+    },
+    {
+     "id": "26:29.12",
+     "gloss": "good",
+     "sense": "3"
+    },
+    {
+     "id": "26:29.13",
+     "gloss": "and we sent you away",
+     "sense": "Pi 2.a"
+    },
+    {
+     "id": "26:29.14",
+     "gloss": "in peace",
+     "sense": "6"
+    },
+    {
+     "id": "26:29.15",
+     "gloss": "you"
+    },
+    {
+     "id": "26:29.16",
+     "gloss": "now"
+    },
+    {
+     "id": "26:29.17",
+     "gloss": "blessed",
+     "sense": "Qal 2",
+     "note": "qal passive participle, read as 'blessed'; the lexicon's sense is the active 'bless', the passive is English grammar"
+    },
+    {
+     "id": "26:29.18",
+     "gloss": "the LORD",
+     "sense": "I"
+    }
+   ],
+   "phrases": [
+    {
+     "tokens": [
+      "26:29.1",
+      "26:29.2",
+      "26:29.3",
+      "26:29.4"
+     ],
+     "english": "If you do us harm",
+     "literal": "'if you-do with-us harm'"
+    },
+    {
+     "tokens": [
+      "26:29.5",
+      "26:29.6",
+      "26:29.7"
+     ],
+     "english": "as we did not touch you",
+     "literal": "'as-which not we-touched-you': the comparison; Radak reads it as 'in return for' (readings)"
+    },
+    {
+     "tokens": [
+      "26:29.8",
+      "26:29.9",
+      "26:29.10",
+      "26:29.11",
+      "26:29.12"
+     ],
+     "english": "and as we did to you only good",
+     "literal": "'and-as-which we-did with-you only good'"
+    },
+    {
+     "tokens": [
+      "26:29.13",
+      "26:29.14"
+     ],
+     "english": "and sent you away in peace",
+     "literal": "'and-we-sent-you in-peace'"
+    },
+    {
+     "tokens": [
+      "26:29.15",
+      "26:29.16",
+      "26:29.17",
+      "26:29.18"
+     ],
+     "english": "you are now blessed by the LORD",
+     "literal": "'you now blessed the-LORD': 'are' supplies the copula; 'by' the agent of the passive"
+    }
+   ],
+   "grammar": [
+    "The conditional אִם with the yiqtol תַּעֲשֵׂה (26:29.2) makes the first clause a future condition: if you do us harm.",
+    "Two comparisons follow: כַּאֲשֶׁר לֹא נְגַעֲנוּךָ and וְכַאֲשֶׁר עָשִׂינוּ, the second joined by ו and set against the first.",
+    "The revia on רָעָה (26:29.4) closes the first clause; the silluq on יְהוָה (26:29.18) ends the verse.",
+    "The closing quotation mark of the Abimelech party's speech comes at the end of this verse."
+   ],
+   "commentary": [
+    {
+     "anchor": "radak:26:29:2",
+     "relation": "records",
+     "summary": "Radak reads כַּאֲשֶׁר in לֹא נְגַעֲנוּךָ as 'in return for' (בַּעֲבוּר): the harm the speakers ask about would be a return for the restraint shown by not touching him. The English keeps the comparison 'as'."
+    }
+   ],
+   "readings": [
+    {
+     "tokens": [
+      "26:29.5",
+      "26:29.6",
+      "26:29.7"
+     ],
+     "english": "in return for our not touching you",
+     "source": "radak:26:29:2",
+     "note": "Radak takes אֲשֶׁר as 'because' (בַּעֲבוּר); the English keeps the comparison."
+    }
+   ],
+   "apparatus": [
+    "26:29.2 תַּעֲשֵׂה: the form is kept as the Leningrad Codex has it, as BHS prints it (the WLC note)."
+   ],
+   "note": "The speech of the Abimelech party, begun at 26:28, closes here."
+  },
+  {
+   "ref": "26:30",
+   "english": "He made a feast for them, and they ate and drank.",
+   "literal": "and-made to-them feast and-ate and-drank",
+   "tokens": [
+    {
+     "id": "26:30.1",
+     "gloss": "and he made",
+     "sense": "Qal II.4"
+    },
+    {
+     "id": "26:30.2",
+     "gloss": "for them"
+    },
+    {
+     "id": "26:30.3",
+     "gloss": "a feast"
+    },
+    {
+     "id": "26:30.4",
+     "gloss": "and they ate",
+     "sense": "Qal 1"
+    },
+    {
+     "id": "26:30.5",
+     "gloss": "and they drank",
+     "sense": "Qal"
+    }
+   ],
+   "phrases": [
+    {
+     "tokens": [
+      "26:30.1",
+      "26:30.2",
+      "26:30.3"
+     ],
+     "english": "He made a feast for them",
+     "literal": "'and-made to-them feast'"
+    },
+    {
+     "tokens": [
+      "26:30.4",
+      "26:30.5"
+     ],
+     "english": "and they ate and drank",
+     "literal": "'and-ate and-drank'"
+    }
+   ],
+   "grammar": [
+    "לָהֶם, 'for them', is the dative of benefit: the feast is given to the guests.",
+    "The two wayyiqtol verbs (26:30.4, .5) follow the feast as its consequence.",
+    "The zaqef qaton on מִשְׁתֶּה and the silluq on וַיִּשְׁתּוּ close the verse."
+   ],
+   "commentary": [
+    {
+     "anchor": "radak:26:30:1",
+     "relation": "not-applicable",
+     "summary": "Radak says the feast was made to confirm the love between the parties; this is a gloss on the purpose, not on the words."
+    }
+   ],
+   "context": [
+    "In the text itself the shared meal follows the sworn agreement as its sign; no other source is needed for the sense."
+   ]
+  },
+  {
+   "ref": "26:31",
+   "english": "They rose early in the morning and each swore to his brother; Isaac sent them away, and they went from him in peace.",
+   "literal": "and-rose-early in-the-morning and-swore man to-his-brother and-sent-them Isaac and-went from-him in-peace",
+   "tokens": [
+    {
+     "id": "26:31.1",
+     "gloss": "and they rose early",
+     "note": "hifil of שָׁכַם: the idiom for rising early"
+    },
+    {
+     "id": "26:31.2",
+     "gloss": "in the morning",
+     "sense": "1"
+    },
+    {
+     "id": "26:31.3",
+     "gloss": "and they swore",
+     "sense": "Niph",
+     "note": "nifal: take an oath"
+    },
+    {
+     "id": "26:31.4",
+     "gloss": "each"
+    },
+    {
+     "id": "26:31.5",
+     "gloss": "to his brother",
+     "sense": "4",
+     "note": "the lexicon's sense 4, 'one … another': each swears to the other"
+    },
+    {
+     "id": "26:31.6",
+     "gloss": "and he sent them away",
+     "sense": "Pi 2.a"
+    },
+    {
+     "id": "26:31.7",
+     "gloss": "Isaac"
+    },
+    {
+     "id": "26:31.8",
+     "gloss": "and they went",
+     "sense": "Qal I.1"
+    },
+    {
+     "id": "26:31.9",
+     "gloss": "from him"
+    },
+    {
+     "id": "26:31.10",
+     "gloss": "in peace",
+     "sense": "6"
+    }
+   ],
+   "phrases": [
+    {
+     "tokens": [
+      "26:31.1",
+      "26:31.2"
+     ],
+     "english": "They rose early in the morning",
+     "literal": "'and-rose-early in-the-morning'"
+    },
+    {
+     "tokens": [
+      "26:31.3",
+      "26:31.4",
+      "26:31.5"
+     ],
+     "english": "and each swore to his brother",
+     "literal": "'and-swore man to-his-brother': the oath is mutual"
+    },
+    {
+     "tokens": [
+      "26:31.6",
+      "26:31.7"
+     ],
+     "english": "Isaac sent them away",
+     "literal": "'and-sent-them Isaac'"
+    },
+    {
+     "tokens": [
+      "26:31.8",
+      "26:31.9",
+      "26:31.10"
+     ],
+     "english": "and they went from him in peace",
+     "literal": "'and-went from-him in-peace'"
+    }
+   ],
+   "grammar": [
+    "The wayyiqtol run goes on (26:31.1, .3, .6, .8): rose, swore, sent, went.",
+    "אִישׁ לְאָחִיו, 'each to his brother' (26:31.4–5): the oath is sworn each to the other.",
+    "The munaḥ on the first verb and the silluq on בְּשָׁלוֹם (26:31.10) mark the verse's end."
+   ],
+   "commentary": [
+    {
+     "anchor": "radak:26:31:1",
+     "relation": "not-applicable",
+     "summary": "Radak takes the sending off as an escort for a set distance. This is a gloss on custom; the verb itself is 'send'."
+    }
+   ]
+  },
+  {
+   "ref": "26:32",
+   "english": "On that day it happened that Isaac's servants came and told him about the well they had dug, and they said to him, \"We have found water.\"",
+   "literal": "and-it-was in-the-day that and-came servants-of Isaac and-told to-him upon concerning the-well which dug and-said to-him found-we water",
+   "tokens": [
+    {
+     "id": "26:32.1",
+     "gloss": "and it happened",
+     "sense": "Qal I.2.a.(1)",
+     "note": "wayyiqtol of היה with 'that day': a set opening of an episode"
+    },
+    {
+     "id": "26:32.2",
+     "gloss": "on the day",
+     "sense": "1"
+    },
+    {
+     "id": "26:32.3",
+     "gloss": "that"
+    },
+    {
+     "id": "26:32.4",
+     "gloss": "and they came",
+     "sense": "Qal 2"
+    },
+    {
+     "id": "26:32.5",
+     "gloss": "the servants of",
+     "sense": "1"
+    },
+    {
+     "id": "26:32.6",
+     "gloss": "Isaac"
+    },
+    {
+     "id": "26:32.7",
+     "gloss": "and they told",
+     "sense": "Hiph"
+    },
+    {
+     "id": "26:32.8",
+     "gloss": "him"
+    },
+    {
+     "id": "26:32.9",
+     "gloss": "about"
+    },
+    {
+     "id": "26:32.10",
+     "gloss": "concerning"
+    },
+    {
+     "id": "26:32.11",
+     "gloss": "the well",
+     "sense": "1"
+    },
+    {
+     "id": "26:32.12",
+     "gloss": "which"
+    },
+    {
+     "id": "26:32.13",
+     "gloss": "they dug"
+    },
+    {
+     "id": "26:32.14",
+     "gloss": "and they said",
+     "sense": "Qal 1"
+    },
+    {
+     "id": "26:32.15",
+     "gloss": "to him"
+    },
+    {
+     "id": "26:32.16",
+     "gloss": "we have found",
+     "sense": "Qal 1"
+    },
+    {
+     "id": "26:32.17",
+     "gloss": "water"
+    }
+   ],
+   "phrases": [
+    {
+     "tokens": [
+      "26:32.1",
+      "26:32.2",
+      "26:32.3"
+     ],
+     "english": "On that day it happened",
+     "literal": "'and-it-was in-the-day that': the time is fronted"
+    },
+    {
+     "tokens": [
+      "26:32.4",
+      "26:32.5",
+      "26:32.6"
+     ],
+     "english": "that Isaac's servants came",
+     "literal": "'and-came servants-of Isaac'"
+    },
+    {
+     "tokens": [
+      "26:32.7",
+      "26:32.8",
+      "26:32.9",
+      "26:32.10",
+      "26:32.11",
+      "26:32.12",
+      "26:32.13"
+     ],
+     "english": "and told him about the well they had dug",
+     "literal": "'and-told to-him upon concerning the-well which dug': the relative clause is earlier action"
+    },
+    {
+     "tokens": [
+      "26:32.14",
+      "26:32.15"
+     ],
+     "english": "and they said to him",
+     "literal": "'and-said to-him'"
+    },
+    {
+     "tokens": [
+      "26:32.16",
+      "26:32.17"
+     ],
+     "english": "We have found water",
+     "literal": "'found-we water': the qatal of a report"
+    }
+   ],
+   "grammar": [
+    "The relative clause אֲשֶׁר חָפָרוּ, 'which they had dug', is qatal and expresses earlier action: the well had been dug before the report.",
+    "Two wayyiqtol verbs (26:32.4, .7) bring the servants in, and the report that follows is their speech.",
+    "The silluq on מָיִם (26:32.17) closes the verse and the servants' report."
+   ],
+   "commentary": [
+    {
+     "anchor": "radak:26:32:1",
+     "relation": "not-applicable",
+     "summary": "Radak says the find was a cause from God, so that the parties would see his prosperity and fear him. This is a gloss on the event, not on the words."
+    }
+   ],
+   "note": "The servants' report is the speech of this verse; it opens at the comma and closes at the full stop after 'water'."
+  }
+ ]
+}
