@@ -1,0 +1,407 @@
+{
+ "unit": "toldot-03",
+ "model": "sonnet",
+ "summary": "The unit is sound in its glosses and literal lines. The main fault is 26:7, where Isaac's fear 'my wife' (first person after לֵאמֹר) was turned into indirect speech and unquoted; it is now quoted, with Ibn Ezra's syntax in readings and a corrected summary of his comment. Other faults: Ibn Ezra's summary at 26:5 (statutes, Torah as circumcision) and Rashi's at 26:4 (Isaac's offspring, not Abraham's); 'heaven' became 'sky'; readings and context were completed (Gerar, Radak at 26:2, the passive at 26:4, Rashi at 26:8).",
+ "patches": [
+  {
+   "ref": "26:1",
+   "path": "readings",
+   "value": [
+    {
+     "tokens": [
+      "26:1.5",
+      "26:1.6"
+     ],
+     "english": "the first famine (the first there ever was)",
+     "source": "ramban:26:1:1",
+     "note": "Ramban: perhaps there was no famine in the world before Abraham's days, so the verse counts 'the first' from it; the English takes 'the first' as the earlier famine of Abraham's days (12:10)."
+    }
+   ],
+   "severity": "error",
+   "reason": "The span lay on 'in the days of Abraham', which both readings share; the point of Ramban's reading is הָרִאשׁוֹן."
+  },
+  {
+   "ref": "26:1",
+   "path": "context",
+   "value": [
+    "Philistines: the text names them already in the patriarchal period. Scholars disagree whether the name is anachronistic here or a correct early usage; the English keeps 'Philistines' and takes no side.",
+    "Abimelech: the name reads as 'my father is king', a royal title as much as a personal name. Ramban doubts that this is the king of Abraham's time and suggests every Philistine king was so called; the verse does not decide.",
+    "Gerar: a town in the south-west of the land, in the region of Gaza and Beersheba by the text's own geography (10:19, 20:1). Its site is disputed, and the English names the place only."
+   ],
+   "severity": "style",
+   "reason": "Gerar is disputed evidence per the decisions and had no note."
+  },
+  {
+   "ref": "26:2",
+   "path": "readings",
+   "value": [
+    {
+     "tokens": [
+      "26:2.8",
+      "26:2.9",
+      "26:2.10",
+      "26:2.11",
+      "26:2.12"
+     ],
+     "english": "dwell all your days in the land that I shall tell you, each time I tell you",
+     "source": "ramban:26:2:1",
+     "note": "Ramban reads the command as repeated, a standing order, not a single instruction."
+    },
+    {
+     "tokens": [
+      "26:2.10",
+      "26:2.11",
+      "26:2.12"
+     ],
+     "english": "the land that I am telling you (as I told your father)",
+     "source": "radak:26:2:5",
+     "note": "Radak takes אֹמַר as the present of the speech, this land, as God said to Abraham; the English keeps the future the form gives."
+    }
+   ],
+   "severity": "style",
+   "reason": "Radak's reading of אֹמַר (the imperfect as present, 'this land') was missing."
+  },
+  {
+   "ref": "26:4",
+   "path": "english",
+   "value": "I will make your offspring as numerous as the stars of the sky, and I will give your offspring all these lands; and all the nations of the earth shall bless themselves by your offspring.",
+   "severity": "style",
+   "reason": "הַשָּׁמַיִם with כּוֹכְבֵי is the visible sky (BDB 1.a); 'heaven' carries a later sense of a place."
+  },
+  {
+   "ref": "26:4",
+   "path": "phrases",
+   "value": [
+    {
+     "tokens": [
+      "26:4.1",
+      "26:4.2",
+      "26:4.3"
+     ],
+     "english": "I will make your offspring as numerous",
+     "literal": "and-I-will-make-many [obj] offspring-your"
+    },
+    {
+     "tokens": [
+      "26:4.4",
+      "26:4.5"
+     ],
+     "english": "as the stars of the sky",
+     "literal": "as-stars-of heavens"
+    },
+    {
+     "tokens": [
+      "26:4.6",
+      "26:4.7"
+     ],
+     "english": "and I will give your offspring",
+     "literal": "and-I-will-give to-offspring-your"
+    },
+    {
+     "tokens": [
+      "26:4.8",
+      "26:4.9",
+      "26:4.10",
+      "26:4.11"
+     ],
+     "english": "all these lands",
+     "literal": "[obj] all lands these"
+    },
+    {
+     "tokens": [
+      "26:4.12",
+      "26:4.13"
+     ],
+     "english": "shall bless themselves by your offspring",
+     "literal": "they-shall-bless-themselves in-offspring-your"
+    },
+    {
+     "tokens": [
+      "26:4.14",
+      "26:4.15",
+      "26:4.16"
+     ],
+     "english": "all the nations of the earth",
+     "literal": "all nations-of the-earth"
+    }
+   ],
+   "severity": "style",
+   "reason": "follows the new English"
+  },
+  {
+   "ref": "26:4",
+   "path": "token:26:4.5.gloss",
+   "value": "the sky",
+   "severity": "style",
+   "reason": "same"
+  },
+  {
+   "ref": "26:4",
+   "path": "commentary:rashi:26:4:1.summary",
+   "value": "Rashi reads the verb as a blessing formula: a man says to his son, 'may your offspring be like Isaac's offspring', and the nations will use Isaac's offspring (the 'your' of the verse) in that way. The English adopts the plain reflexive; the formula is kept in readings.",
+   "severity": "error",
+   "reason": "The summary says Abraham's offspring; God is speaking to Isaac, and Rashi's formula names Isaac's."
+  },
+  {
+   "ref": "26:4",
+   "path": "readings",
+   "value": [
+    {
+     "tokens": [
+      "26:4.12",
+      "26:4.13"
+     ],
+     "english": "shall use your offspring as a blessing formula",
+     "source": "rashi:26:4:1",
+     "note": "Rashi: 'they shall bless themselves by your offspring' is a formula said by a father to a son, 'may your offspring be like Isaac's'."
+    },
+    {
+     "tokens": [
+      "26:4.12",
+      "26:4.13"
+     ],
+     "english": "shall be blessed through your offspring",
+     "source": "grammar",
+     "note": "The hitpaʿel may be a passive, as the niphal in 12:3, or reflexive ('bless themselves') or passive; the token note points here."
+    }
+   ],
+   "severity": "question",
+   "reason": "The note on 26:4.12 sends the reader to readings, and the passive reading the grammar allows was missing."
+  },
+  {
+   "ref": "26:5",
+   "path": "token:26:5.6.sense",
+   "value": "Qal 3.c",
+   "severity": "question",
+   "reason": "מִשְׁמֶרֶת is a duty, not a thing in one's charge; 3.c (keep, of other obligations) fits the object better than 1.a (have charge of)."
+  },
+  {
+   "ref": "26:5",
+   "path": "commentary:ibn-ezra:26:5:2.summary",
+   "value": "Ibn Ezra: the statutes (חוקים) are God's ordinances, that a man walk after God's works, as he will explain at the verse on shatnez (Lev 19:19); these statutes are planted in the heart. The 'laws' (תורות) are that he circumcised himself, his sons and his servants. The words 'the law and the commandment' (Ex 24:12) he will explain there.",
+   "severity": "error",
+   "reason": "The summary said the statutes are what a man follows 'in his deeds' (the Hebrew: after God's deeds) and made the Torah the whole instruction; Ibn Ezra names circumcision."
+  },
+  {
+   "ref": "26:7",
+   "path": "english",
+   "value": "The men of the place asked about his wife. He said, \"She is my sister,\" for he was afraid to say, \"My wife,\" lest the men of the place kill him on account of Rebekah, for she was beautiful to look at.",
+   "severity": "error",
+   "reason": "לֵאמֹר introduces words, and אִשְׁתִּי is first person ('my wife'); the English changed the person and unquoted what Isaac feared to say. 'Him' is kept for the lest-clause only, where Rebekah is named by the narrator."
+  },
+  {
+   "ref": "26:7",
+   "path": "phrases",
+   "value": [
+    {
+     "tokens": [
+      "26:7.1",
+      "26:7.2",
+      "26:7.3",
+      "26:7.4"
+     ],
+     "english": "The men of the place asked about his wife.",
+     "literal": "and-asked the-men-of the-place about-wife-his"
+    },
+    {
+     "tokens": [
+      "26:7.5",
+      "26:7.6",
+      "26:7.7"
+     ],
+     "english": "He said, \"She is my sister,\"",
+     "literal": "and-said sister-my she"
+    },
+    {
+     "tokens": [
+      "26:7.8",
+      "26:7.9",
+      "26:7.10",
+      "26:7.11"
+     ],
+     "english": "for he was afraid to say, \"My wife,\"",
+     "literal": "for feared to-say wife-my"
+    },
+    {
+     "tokens": [
+      "26:7.12",
+      "26:7.13",
+      "26:7.14",
+      "26:7.15"
+     ],
+     "english": "lest the men of the place kill him",
+     "literal": "lest they-kill-me the-men-of the-place"
+    },
+    {
+     "tokens": [
+      "26:7.16",
+      "26:7.17"
+     ],
+     "english": "on account of Rebekah,",
+     "literal": "concerning Rebekah"
+    },
+    {
+     "tokens": [
+      "26:7.18",
+      "26:7.19",
+      "26:7.20",
+      "26:7.21"
+     ],
+     "english": "for she was beautiful to look at.",
+     "literal": "for good-of appearance she"
+    }
+   ],
+   "severity": "error",
+   "reason": "follows the new English"
+  },
+  {
+   "ref": "26:7",
+   "path": "token:26:7.11.gloss",
+   "value": "my wife",
+   "severity": "error",
+   "reason": "The suffix is first person; the gloss must say so."
+  },
+  {
+   "ref": "26:7",
+   "path": "token:26:7.13.note",
+   "value": "first-person suffix, 'me': Isaac's own words; the English narration says 'him'",
+   "severity": "style",
+   "reason": "the person was not marked"
+  },
+  {
+   "ref": "26:7",
+   "path": "grammar",
+   "value": [
+    "וַיִּשְׁאֲלוּ ... לְאִשְׁתּוֹ: a plural subject, 'the men of the place', and a verb with a preposition, 'asked about his wife'.",
+    "וַיֹּאמֶר אֲחֹתִי הִוא: a nominal line, 'my sister, she'; the English supplies the copula 'is' and keeps the quotation.",
+    "כִּי יָרֵא לֵאמֹר אִשְׁתִּי: כִּי is 'for' with a past verb (Ibn Ezra, as in 27:1); לֵאמֹר introduces the words he feared to say, and אִשְׁתִּי is first person, 'my wife', so it is quoted.",
+    "פֶּן־יַהַרְגֻנִי: 'lest' with the imperfect and the suffix 'me', Isaac's own words, which Ibn Ezra completes with 'for he said'; the English puts this clause in the narration ('kill him'), since Rebekah is named in it by the narrator.",
+    "The zaqef qaton on רִבְקָה and the silluq on הִוא divide the clauses."
+   ],
+   "severity": "error",
+   "reason": "The grammar note did not say that אִשְׁתִּי is direct speech."
+  },
+  {
+   "ref": "26:7",
+   "path": "note",
+   "value": "'My wife' is quoted: it is what Isaac feared to say, in his own first person after לֵאמֹר. The lest-clause is his fear in his own words ('kill me'), completed by Ibn Ezra with 'for he said'; because the narrator names Rebekah in it, the English gives it in the narration ('him'), and the direct form is kept in readings.",
+   "severity": "error",
+   "reason": "The old note called 'my wife' an unspoken thought to be given in indirect speech; the Hebrew gives it as words."
+  },
+  {
+   "ref": "26:7",
+   "path": "readings",
+   "value": [
+    {
+     "tokens": [
+      "26:7.8",
+      "26:7.9",
+      "26:7.10",
+      "26:7.11",
+      "26:7.12",
+      "26:7.13"
+     ],
+     "english": "for he had feared to say, \"My wife,\" [for he said,] \"Lest the men of the place kill me\"",
+     "source": "ibn-ezra:26:7:2",
+     "note": "Ibn Ezra: יָרֵא is a past verb and the words 'for he said' are omitted before 'lest they kill me', so the lest-clause is Isaac's own speech or thought."
+    }
+   ],
+   "severity": "error",
+   "reason": "Ibn Ezra's reading of the syntax was not in readings."
+  },
+  {
+   "ref": "26:7",
+   "path": "context",
+   "value": [
+    "A wife described as a sister: scholars differ on whether this reflects a recognized custom of the time or a device of the story. The English gives the words without a verdict.",
+    "This is the third wife-and-sister story of Genesis (Abraham in Egypt, 12:10-20; Abraham at Gerar, ch. 20). Scholars dispute whether they are separate events or versions of one tradition; the text itself (26:1) links this one to Abraham's time."
+   ],
+   "severity": "style",
+   "reason": "A reader needs the parallels and the dispute named."
+  },
+  {
+   "ref": "26:7",
+   "path": "commentary:ibn-ezra:26:7:2.summary",
+   "value": "Ibn Ezra: כִּי יָרֵא is a past verb, 'for he had feared', as in 'when Isaac was old' (27:1), and the words 'for he said' are left out before 'lest they kill me'. The English renders 'was afraid' and does not supply 'for he said'; the reading is in readings.",
+   "severity": "error",
+   "reason": "The old summary said the English supplies the missing verb; it does not (the verb 'to say' it names is in the Hebrew)."
+  },
+  {
+   "ref": "26:7",
+   "path": "commentary:ibn-ezra:26:7:2.relation",
+   "value": "records",
+   "severity": "error",
+   "reason": "The English takes the past tense but not the ellipsis."
+  },
+  {
+   "ref": "26:8",
+   "path": "readings",
+   "value": [
+    {
+     "tokens": [
+      "26:8.11",
+      "26:8.12"
+     ],
+     "english": "from the lattice",
+     "source": "onkelos:26:8:1",
+     "note": "Onkelos reads the window as a lattice (ḥarakha)."
+    },
+    {
+     "tokens": [
+      "26:8.16",
+      "26:8.17",
+      "26:8.18"
+     ],
+     "english": "smiling with Rebekah",
+     "source": "onkelos:26:8:1",
+     "note": "Onkelos reads צָחַק as smiling (the qal sense), not as sport or play (the piel sense the English takes).",
+     "senses": [
+      {
+       "id": "26:8.16",
+       "sense": "Qal"
+      }
+     ]
+    },
+    {
+     "tokens": [
+      "26:8.16",
+      "26:8.17",
+      "26:8.18"
+     ],
+     "english": "being intimate with Rebekah (a sexual sense)",
+     "source": "rashi:26:8:2",
+     "note": "Rashi: Abimelech saw him in intimacy with her; the piel of צחק is used so in 39:14, 17, and it answers the wife-sister question: a man does not so with a sister."
+    }
+   ],
+   "severity": "style",
+   "reason": "Rashi's reading of the verb's sense was not recorded; the English 'playing' is the neutral rendering."
+  }
+ ],
+ "verdicts": [
+  {
+   "anchor": "ibn-ezra:26:5:1",
+   "verdict": "consistent",
+   "comment": "'My charge' is kept as the first of four nouns, a general term; nothing in the English narrows it."
+  },
+  {
+   "anchor": "ibn-ezra:26:5:2",
+   "verdict": "consistent",
+   "comment": "'My laws' is neutral between the circumcision and the wider Torah of Ibn Ezra's gloss."
+  },
+  {
+   "anchor": "ibn-ezra:26:6:1",
+   "verdict": "consistent",
+   "comment": "The English gives the act; his reason is a note."
+  },
+  {
+   "anchor": "ibn-ezra:26:7:1",
+   "verdict": "consistent",
+   "comment": "'Asked about his wife' keeps the concerning sense he gives to לְאִשְׁתּוֹ."
+  },
+  {
+   "anchor": "ibn-ezra:26:7:2",
+   "verdict": "consistent",
+   "comment": "The English takes the past 'was afraid'; the omitted 'for he said' is in readings."
+  }
+ ]
+}
