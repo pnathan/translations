@@ -1,0 +1,304 @@
+{
+  "unit": "toldot-14",
+  "model": "haiku",
+  "segments": [
+    {
+      "ref": "28:8",
+      "english": "Esau saw that the Canaanite women were displeasing in the eyes of his father Isaac.",
+      "literal": "and-saw Esau that bad daughters-of Canaan in-eyes-of Isaac father-his",
+      "tokens": [
+        {
+          "id": "28:8.1",
+          "gloss": "and saw",
+          "sense": "Qal 1.a",
+          "note": "wayyiqtol (vav-consecutive): the narrative past, carrying on from the clause before"
+        },
+        {
+          "id": "28:8.2",
+          "gloss": "Esau"
+        },
+        {
+          "id": "28:8.3",
+          "gloss": "that",
+          "sense": "1"
+        },
+        {
+          "id": "28:8.4",
+          "gloss": "displeasing",
+          "sense": "3",
+          "note": "predicate adjective after כִּי; 'were' is the English copula"
+        },
+        {
+          "id": "28:8.5",
+          "gloss": "daughters of",
+          "sense": "3",
+          "note": "construct with a people's name: 'daughters of Canaan' is the women of that land"
+        },
+        {
+          "id": "28:8.6",
+          "gloss": "Canaan",
+          "sense": "2.a",
+          "note": "the land, named for its people"
+        },
+        {
+          "id": "28:8.7",
+          "gloss": "in the eyes of",
+          "sense": "5",
+          "note": "idiom of judgement: how a thing stands in someone's view"
+        },
+        {
+          "id": "28:8.8",
+          "gloss": "Isaac"
+        },
+        {
+          "id": "28:8.9",
+          "gloss": "his father",
+          "sense": "1",
+          "note": "noun with the pronominal suffix 'his'; the name comes before it in English"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "28:8.1",
+            "28:8.2"
+          ],
+          "english": "Esau saw",
+          "literal": "'and-saw Esau': wayyiqtol, subject after the verb"
+        },
+        {
+          "tokens": [
+            "28:8.3"
+          ],
+          "english": "that",
+          "literal": "'that', introducing what Esau saw"
+        },
+        {
+          "tokens": [
+            "28:8.4",
+            "28:8.5",
+            "28:8.6"
+          ],
+          "english": "the Canaanite women were displeasing",
+          "literal": "'bad daughters-of Canaan': the adjective is predicate, so the English adds 'were'"
+        },
+        {
+          "tokens": [
+            "28:8.7",
+            "28:8.8",
+            "28:8.9"
+          ],
+          "english": "in the eyes of his father Isaac",
+          "literal": "'in-eyes-of Isaac father-his'"
+        }
+      ],
+      "grammar": [
+        "וַיַּרְא is a wayyiqtol: the vav-consecutive past that carries the narrative on from the clause before.",
+        "כִּי introduces the content of what Esau saw; רָעוֹת is its predicate, and the English 'were' is its copula.",
+        "בְּנוֹת כְּנָעַן is a construct chain: 'daughters of Canaan', the idiom for the women of that land.",
+        "בְּעֵינֵי יִצְחָק: עֵינֵי is dual in form with the construct ending, and the prefix ב gives 'in the eyes of'.",
+        "The etnaḥta on כְּנָעַן divides the clause before Isaac is named; silluq on אָבִיו ends the verse."
+      ],
+      "note": "The English keeps the Hebrew order of the clause and puts 'his father' before the name, as the reader needs the relation at once.",
+      "commentary": [],
+      "apparatus": [],
+      "context": [],
+      "readings": []
+    },
+    {
+      "ref": "28:9",
+      "english": "Esau went to Ishmael and took Mahalath daughter of Ishmael son of Abraham, sister of Nebaioth, in addition to his wives, as his wife.",
+      "literal": "and-went Esau to Ishmael and-took object-marker Mahalath daughter-of Ishmael son-of Abraham sister-of Nebaioth upon wives-his to-him for-wife",
+      "tokens": [
+        {
+          "id": "28:9.1",
+          "gloss": "went",
+          "sense": "Qal I.1",
+          "note": "wayyiqtol: the second sequential past, after the verb of 28:8"
+        },
+        {
+          "id": "28:9.2",
+          "gloss": "Esau"
+        },
+        {
+          "id": "28:9.3",
+          "gloss": "to",
+          "sense": "1"
+        },
+        {
+          "id": "28:9.4",
+          "gloss": "Ishmael",
+          "sense": "1",
+          "note": "son of Abraham and Hagar; Isaac's older half-brother, so Esau's uncle"
+        },
+        {
+          "id": "28:9.5",
+          "gloss": "and took",
+          "sense": "Qal 3.a",
+          "note": "wayyiqtol; the object shows the sense 'take as a wife'"
+        },
+        {
+          "id": "28:9.6",
+          "gloss": "(object marker)",
+          "note": "no English counterpart"
+        },
+        {
+          "id": "28:9.7",
+          "gloss": "Mahalath",
+          "sense": "1",
+          "note": "named as Ishmael's daughter"
+        },
+        {
+          "id": "28:9.8",
+          "gloss": "daughter of",
+          "sense": "1",
+          "note": "construct: the first link of the chain"
+        },
+        {
+          "id": "28:9.9",
+          "gloss": "Ishmael",
+          "sense": "1"
+        },
+        {
+          "id": "28:9.10",
+          "gloss": "son of",
+          "sense": "1",
+          "note": "construct: the second link of the chain"
+        },
+        {
+          "id": "28:9.11",
+          "gloss": "Abraham"
+        },
+        {
+          "id": "28:9.12",
+          "gloss": "sister of",
+          "sense": "1",
+          "note": "construct: the last link, the relation to Nebaioth"
+        },
+        {
+          "id": "28:9.13",
+          "gloss": "Nebaioth"
+        },
+        {
+          "id": "28:9.14",
+          "gloss": "in addition to",
+          "sense": "II.4",
+          "note": "עַל of addition: she is taken besides the wives he has"
+        },
+        {
+          "id": "28:9.15",
+          "gloss": "his wives",
+          "sense": "2",
+          "note": "plural construct with the suffix 'his'"
+        },
+        {
+          "id": "28:9.16",
+          "gloss": "to him",
+          "note": "ל with the suffix: the purpose of the taking"
+        },
+        {
+          "id": "28:9.17",
+          "gloss": "as wife",
+          "sense": "2",
+          "note": "לְ + אִשָּׁה, 'for a wife'; the English 'as his wife' joins it to 28:9.16"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "28:9.1",
+            "28:9.2",
+            "28:9.3",
+            "28:9.4"
+          ],
+          "english": "Esau went to Ishmael",
+          "literal": "'and-went Esau to Ishmael'; the ו is the English 'and' before the next verb"
+        },
+        {
+          "tokens": [
+            "28:9.5"
+          ],
+          "english": "and took",
+          "literal": "'and-took': wayyiqtol"
+        },
+        {
+          "tokens": [
+            "28:9.6"
+          ],
+          "english": "-",
+          "literal": "object marker: no English word"
+        },
+        {
+          "tokens": [
+            "28:9.7",
+            "28:9.8",
+            "28:9.9",
+            "28:9.10",
+            "28:9.11",
+            "28:9.12",
+            "28:9.13"
+          ],
+          "english": "Mahalath daughter of Ishmael son of Abraham, sister of Nebaioth",
+          "literal": "'Mahalath daughter-of Ishmael son-of Abraham sister-of Nebaioth': a chain of construct nouns rendered as an apposition"
+        },
+        {
+          "tokens": [
+            "28:9.14",
+            "28:9.15"
+          ],
+          "english": "in addition to his wives",
+          "literal": "'upon wives-his': עַל in the sense of addition"
+        },
+        {
+          "tokens": [
+            "28:9.16",
+            "28:9.17"
+          ],
+          "english": "as his wife",
+          "literal": "'to-him for-wife': the purpose of the taking"
+        }
+      ],
+      "grammar": [
+        "וַיֵּלֶךְ and וַיִּקַּח are wayyiqtols: two sequential past actions, Esau's going and his taking.",
+        "The etnaḥta on יִשְׁמָעֵ֑אל ends the first clause, 'Esau went to Ishmael'; silluq on לְאִשָּׁה ends the verse.",
+        "אֶת־מָחֲלַת בַּת־יִשְׁמָעֵאל בֶּן־אַבְרָהָם אֲחוֹת נְבָיוֹת is a chain of construct nouns, each 'of' the next.",
+        "עַל־נָשָׁיו gives the addition, and לוֹ לְאִשָּׁה gives the purpose; the English keeps both as separate phrases."
+      ],
+      "note": "'Sister of Nebaioth' is read as the construct relation of the last link, not as an apposition to Ishmael.",
+      "commentary": [
+        {
+          "anchor": "ibn-ezra:28:9:1",
+          "relation": "records",
+          "summary": "Ibn Ezra: when Esau heard that Isaac had again blessed Jacob and had charged him not to take a wife from the daughters of Canaan, he went to his uncle and took his daughter, and named her Basemath as well as Mahalath, as Jethro is in his view also Hobab. The English keeps Mahalath alone; the name Basemath is in the readings."
+        },
+        {
+          "anchor": "ibn-ezra:28:9:2",
+          "relation": "follows",
+          "summary": "Ibn Ezra gives two explanations of 'sister of Nebaioth': that the phrase marks the one honoured above all his brothers, or that Ishmael had many wives and this one was Nebaioth's sister. The English takes the second: she is Nebaioth's sister."
+        }
+      ],
+      "apparatus": [
+        "Ibn Ezra's first reading of 'sister of Nebaioth' (one honoured above all his brothers) is not taken; the English follows the relation of sister."
+      ],
+      "context": [
+        "Ishmael, Abraham's son by Hagar, was Isaac's older half-brother, so for Esau he was an uncle."
+      ],
+      "readings": [
+        {
+          "tokens": [
+            "28:9.7"
+          ],
+          "english": "Basemath, also called Mahalath",
+          "source": "ibn-ezra:28:9:1",
+          "senses": [
+            {
+              "id": "28:9.7",
+              "sense": "1"
+            }
+          ],
+          "note": "Ibn Ezra names her Basemath as well; this verse gives only Mahalath."
+        }
+      ]
+    }
+  ]
+}
