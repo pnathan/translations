@@ -1,0 +1,1147 @@
+{
+  "unit": "toldot-08",
+  "model": "haiku",
+  "segments": [
+    {
+      "ref": "27:6",
+      "english": "Rebekah said to Jacob her son, saying, \"Look, I heard your father speaking to Esau your brother, saying,",
+      "literal": "and-Rebekah said to-Jacob her-son, saying: look, I-heard (object-marker) your-father speaking to-Esau your-brother, saying",
+      "tokens": [
+        {
+          "id": "27:6.1",
+          "gloss": "and Rebekah"
+        },
+        {
+          "id": "27:6.2",
+          "gloss": "said",
+          "sense": "Qal 1"
+        },
+        {
+          "id": "27:6.3",
+          "gloss": "to"
+        },
+        {
+          "id": "27:6.4",
+          "gloss": "Jacob",
+          "sense": "1"
+        },
+        {
+          "id": "27:6.5",
+          "gloss": "her son",
+          "sense": "1"
+        },
+        {
+          "id": "27:6.6",
+          "gloss": "saying",
+          "sense": "Qal 1",
+          "note": "infinitive construct of אמר introducing the speech"
+        },
+        {
+          "id": "27:6.7",
+          "gloss": "look"
+        },
+        {
+          "id": "27:6.8",
+          "gloss": "I heard",
+          "sense": "Qal 1"
+        },
+        {
+          "id": "27:6.9",
+          "gloss": "(object marker)",
+          "note": "the marker has no English counterpart"
+        },
+        {
+          "id": "27:6.10",
+          "gloss": "your father",
+          "sense": "1"
+        },
+        {
+          "id": "27:6.11",
+          "gloss": "speaking",
+          "sense": "Pi"
+        },
+        {
+          "id": "27:6.12",
+          "gloss": "to"
+        },
+        {
+          "id": "27:6.13",
+          "gloss": "Esau"
+        },
+        {
+          "id": "27:6.14",
+          "gloss": "your brother",
+          "sense": "1"
+        },
+        {
+          "id": "27:6.15",
+          "gloss": "saying",
+          "sense": "Qal 1",
+          "note": "second infinitive: saying, introducing the words of Isaac in 27:7"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "27:6.1",
+            "27:6.2"
+          ],
+          "english": "Rebekah said",
+          "literal": "and-Rebekah said; the ו is rendered by nothing"
+        },
+        {
+          "tokens": [
+            "27:6.3",
+            "27:6.4",
+            "27:6.5"
+          ],
+          "english": "to Jacob her son",
+          "literal": "to-Jacob her-son"
+        },
+        {
+          "tokens": [
+            "27:6.6"
+          ],
+          "english": "saying",
+          "literal": "saying, the infinitive that introduces the speech"
+        },
+        {
+          "tokens": [
+            "27:6.7",
+            "27:6.8"
+          ],
+          "english": "Look, I heard",
+          "literal": "look, I-heard; הִנֵּה is the call to attend"
+        },
+        {
+          "tokens": [
+            "27:6.9",
+            "27:6.10"
+          ],
+          "english": "your father",
+          "literal": "(object-marker) your-father"
+        },
+        {
+          "tokens": [
+            "27:6.11",
+            "27:6.12",
+            "27:6.13",
+            "27:6.14"
+          ],
+          "english": "speaking to Esau your brother",
+          "literal": "speaking to-Esau your-brother"
+        },
+        {
+          "tokens": [
+            "27:6.15"
+          ],
+          "english": "saying",
+          "literal": "saying, the second infinitive, which opens Isaac's words in 27:7"
+        }
+      ],
+      "grammar": [
+        "The verb אמר with לֵאמֹר is the Hebrew way of opening a quotation; Rebekah's speech (27:6 to 27:10) opens here with its double quotation marks.",
+        "Isaac's words are quoted inside Rebekah's: the infinitive לֵאמֹר at 27:6.15 leads into 27:7, where the inner quotation begins.",
+        "The etnaḥta on לֵאמֹ֑ר (27:6.6) divides the verse between the introduction and the speech; the silluq on the second לֵאמֹר closes the verse.",
+        "The subject of שָׁמַעְתִּי is Rebekah, so the verb is the Qal of hearing with a human subject (Qal 1)."
+      ],
+      "note": "The English keeps the Hebrew order of the introduction. The participle מְדַבֵּר is Piel, 'speaking', with Isaac as its subject.",
+      "commentary": [
+        {
+          "anchor": "radak:27:6:1",
+          "relation": "not-applicable",
+          "summary": "Radak: Rebekah was speaking with Jacob and reports what was said, that Isaac was speaking to Esau. A gloss on the verb, not a reading that changes the English."
+        }
+      ],
+      "apparatus": [],
+      "readings": []
+    },
+    {
+      "ref": "27:7",
+      "english": "'Bring me game, and make me savoury food, and I will eat, and I will bless you before the LORD before my death.'",
+      "literal": "bring to-me game, and-make to-me savoury-food, and-I-will-eat, and-I-will-bless-you to-faces-of the-LORD to-faces-of my-death",
+      "tokens": [
+        {
+          "id": "27:7.1",
+          "gloss": "bring",
+          "sense": "Hiph 2",
+          "note": "imperative with paragogic he (-ah)"
+        },
+        {
+          "id": "27:7.2",
+          "gloss": "me"
+        },
+        {
+          "id": "27:7.3",
+          "gloss": "game"
+        },
+        {
+          "id": "27:7.4",
+          "gloss": "and make",
+          "sense": "Qal II.1"
+        },
+        {
+          "id": "27:7.5",
+          "gloss": "me"
+        },
+        {
+          "id": "27:7.6",
+          "gloss": "savoury food"
+        },
+        {
+          "id": "27:7.7",
+          "gloss": "and I will eat",
+          "sense": "Qal 1",
+          "note": "cohortative, first person singular"
+        },
+        {
+          "id": "27:7.8",
+          "gloss": "and I will bless you",
+          "sense": "Pi 3",
+          "note": "cohortative with the second person masculine suffix"
+        },
+        {
+          "id": "27:7.9",
+          "gloss": "before",
+          "sense": "I.6"
+        },
+        {
+          "id": "27:7.10",
+          "gloss": "the LORD",
+          "sense": "I"
+        },
+        {
+          "id": "27:7.11",
+          "gloss": "before",
+          "sense": "I.6"
+        },
+        {
+          "id": "27:7.12",
+          "gloss": "my death",
+          "sense": "1"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "27:7.1",
+            "27:7.2",
+            "27:7.3"
+          ],
+          "english": "Bring me game",
+          "literal": "bring to-me game"
+        },
+        {
+          "tokens": [
+            "27:7.4",
+            "27:7.5",
+            "27:7.6"
+          ],
+          "english": "and make me savoury food",
+          "literal": "and-make to-me savoury-food"
+        },
+        {
+          "tokens": [
+            "27:7.7"
+          ],
+          "english": "and I will eat",
+          "literal": "and-I-will-eat"
+        },
+        {
+          "tokens": [
+            "27:7.8"
+          ],
+          "english": "and I will bless you",
+          "literal": "and-I-will-bless-you"
+        },
+        {
+          "tokens": [
+            "27:7.9",
+            "27:7.10"
+          ],
+          "english": "before the LORD",
+          "literal": "to-faces-of the-LORD"
+        },
+        {
+          "tokens": [
+            "27:7.11",
+            "27:7.12"
+          ],
+          "english": "before my death",
+          "literal": "to-faces-of my-death"
+        }
+      ],
+      "grammar": [
+        "The imperative הָבִיאָה carries the paragogic he, a final vowel that does not change the sense.",
+        "The cohortatives וְאֹכֵלָה and וַאֲבָרֶכְכָה state Isaac's intention: 'I will eat' and 'I will bless you'.",
+        "The tevir on צַיִד (27:7.3) divides 'bring me game' from the second command.",
+        "The phrase לִפְנֵי מוֹתִי, 'before my death', is a time clause; the same preposition recurs in 27:7.9 and 27:7.11."
+      ],
+      "note": "Isaac's speech closes at the end of this verse; the single quotation marks close with it and Rebekah's speech resumes in 27:8.",
+      "commentary": [
+        {
+          "anchor": "ibn-ezra:27:7:1",
+          "relation": "follows",
+          "summary": "Ibn Ezra glosses לִפְנֵי מוֹתִי as כמו בטרם אמות, 'like, before I die': the phrase means 'before my death', as the English has it."
+        },
+        {
+          "anchor": "rashi:27:7:1",
+          "relation": "records",
+          "summary": "Rashi reads לִפְנֵי יְהוָה as בִּרְשׁוּתוֹ, 'in his authority', so that God will agree through Isaac's hand. The English keeps the phrase as the words of Isaac; Rashi's reading is recorded in readings."
+        },
+        {
+          "anchor": "radak:27:7:1",
+          "relation": "declines",
+          "summary": "Radak says Rebekah added 'before the LORD', which Isaac did not say, to make Jacob feel the blessing is great. The English keeps the words inside Isaac's quotation as the text gives them; Radak's account of her motive goes in the notes."
+        }
+      ],
+      "apparatus": [],
+      "readings": [
+        {
+          "tokens": [
+            "27:7.9",
+            "27:7.10"
+          ],
+          "english": "in the LORD's authority",
+          "source": "rashi:27:7:1",
+          "note": "Rashi: 'in his authority' (ברשותו), so that God agrees through Isaac; the English takes the phrase as the blessing given before the LORD."
+        }
+      ]
+    },
+    {
+      "ref": "27:8",
+      "english": "Now, my son, listen to my voice in what I command you.",
+      "literal": "and-now my-son, listen to-my-voice in-what I (am) commanding you",
+      "tokens": [
+        {
+          "id": "27:8.1",
+          "gloss": "and now"
+        },
+        {
+          "id": "27:8.2",
+          "gloss": "my son",
+          "sense": "1"
+        },
+        {
+          "id": "27:8.3",
+          "gloss": "listen",
+          "sense": "Qal 1"
+        },
+        {
+          "id": "27:8.4",
+          "gloss": "to my voice"
+        },
+        {
+          "id": "27:8.5",
+          "gloss": "in what"
+        },
+        {
+          "id": "27:8.6",
+          "gloss": "I"
+        },
+        {
+          "id": "27:8.7",
+          "gloss": "am commanding"
+        },
+        {
+          "id": "27:8.8",
+          "gloss": "you",
+          "note": "the object marker with the second person feminine suffix; the English names the object, as the Hebrew does"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "27:8.1"
+          ],
+          "english": "Now",
+          "literal": "and-now"
+        },
+        {
+          "tokens": [
+            "27:8.2"
+          ],
+          "english": "my son",
+          "literal": "my-son"
+        },
+        {
+          "tokens": [
+            "27:8.3",
+            "27:8.4"
+          ],
+          "english": "listen to my voice",
+          "literal": "listen to-my-voice"
+        },
+        {
+          "tokens": [
+            "27:8.5",
+            "27:8.6",
+            "27:8.7",
+            "27:8.8"
+          ],
+          "english": "in what I command you",
+          "literal": "in-what I (am) commanding you"
+        }
+      ],
+      "grammar": [
+        "The imperative שְׁמַע with בְּ takes the voice as its object: 'listen to my voice' means obey.",
+        "The participle מְצַוָּה in the relative clause gives the present action: 'what I am commanding you'.",
+        "The tipḥa on בְּנִי and the silluq on אֹתָֽךְ divide the verse into the address and the command."
+      ],
+      "note": "Rebekah's speech continues here without quotation marks, inside the double quotation that opened in 27:6.",
+      "commentary": [],
+      "apparatus": [],
+      "readings": []
+    },
+    {
+      "ref": "27:9",
+      "english": "Go now to the flock and fetch me two good kids of goats from there, and I will make them savoury food for your father, as he loves.",
+      "literal": "go now to the-flock, and-fetch to-me from-there two kids-of goats good, and-I-will-make them savoury-food to your-father as he-loved",
+      "tokens": [
+        {
+          "id": "27:9.1",
+          "gloss": "go",
+          "sense": "Qal I.1"
+        },
+        {
+          "id": "27:9.2",
+          "gloss": "now",
+          "note": "the particle נָא of entreaty; the lexicon gives 'I pray, now', and the English keeps 'now'"
+        },
+        {
+          "id": "27:9.3",
+          "gloss": "to"
+        },
+        {
+          "id": "27:9.4",
+          "gloss": "the flock"
+        },
+        {
+          "id": "27:9.5",
+          "gloss": "and fetch",
+          "sense": "Qal 6",
+          "note": "the verb 'take' used with לִי: 'take for me', rendered 'fetch'"
+        },
+        {
+          "id": "27:9.6",
+          "gloss": "me"
+        },
+        {
+          "id": "27:9.7",
+          "gloss": "from there"
+        },
+        {
+          "id": "27:9.8",
+          "gloss": "two"
+        },
+        {
+          "id": "27:9.9",
+          "gloss": "kids"
+        },
+        {
+          "id": "27:9.10",
+          "gloss": "of goats"
+        },
+        {
+          "id": "27:9.11",
+          "gloss": "good",
+          "sense": "3"
+        },
+        {
+          "id": "27:9.12",
+          "gloss": "and I will make",
+          "sense": "Qal II.1",
+          "note": "yiqtol, first person singular: the intention of the speaker"
+        },
+        {
+          "id": "27:9.13",
+          "gloss": "them"
+        },
+        {
+          "id": "27:9.14",
+          "gloss": "savoury food"
+        },
+        {
+          "id": "27:9.15",
+          "gloss": "for your father",
+          "sense": "1"
+        },
+        {
+          "id": "27:9.16",
+          "gloss": "as"
+        },
+        {
+          "id": "27:9.17",
+          "gloss": "loves",
+          "sense": "Qal 2",
+          "note": "appetite: the Hebrew names no object; the sense is of food Isaac relishes"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "27:9.1",
+            "27:9.2",
+            "27:9.3",
+            "27:9.4"
+          ],
+          "english": "Go now to the flock",
+          "literal": "go now to the-flock"
+        },
+        {
+          "tokens": [
+            "27:9.5",
+            "27:9.6"
+          ],
+          "english": "and fetch me",
+          "literal": "and-fetch to-me"
+        },
+        {
+          "tokens": [
+            "27:9.7"
+          ],
+          "english": "from there",
+          "literal": "from-there"
+        },
+        {
+          "tokens": [
+            "27:9.8",
+            "27:9.9",
+            "27:9.10",
+            "27:9.11"
+          ],
+          "english": "two good kids of goats",
+          "literal": "two kids-of goats good"
+        },
+        {
+          "tokens": [
+            "27:9.12",
+            "27:9.13",
+            "27:9.14"
+          ],
+          "english": "and I will make them savoury food",
+          "literal": "and-I-will-make them savoury-food"
+        },
+        {
+          "tokens": [
+            "27:9.15",
+            "27:9.16",
+            "27:9.17"
+          ],
+          "english": "for your father, as he loves",
+          "literal": "to your-father as he-loved"
+        }
+      ],
+      "grammar": [
+        "Two imperatives, לֶךְ and וְקַח, are joined by the ו: 'go, and fetch'. The English makes the second a verb of its own.",
+        "The verb אָהֵב is the perfect (qatal) in a relative clause: a state, 'as he loves'. The Hebrew names no object; the English does not supply one.",
+        "The etnaḥta on טֹבִים (27:9.11) closes the first half of the verse, after 'two good kids of goats'.",
+        "The yiqtol וְאֶעֱשֶׂה expresses Rebekah's intention, the same as the cohortatives of 27:7."
+      ],
+      "note": "The two kids are the food Rebekah prepares; עִזִּים is the plural of עֵז, 'of goats'. The commentary on the number and the taste is in the notes.",
+      "commentary": [
+        {
+          "anchor": "rashi:27:9:1",
+          "relation": "not-applicable",
+          "summary": "Rashi: the kids are Rebekah's own, not stolen, since Isaac wrote in her marriage contract that she could take two kids each day. A midrash, not the plain sense."
+        },
+        {
+          "anchor": "rashi:27:9:2",
+          "relation": "not-applicable",
+          "summary": "Rashi asks why two kids were needed, and answers that one was offered as a Passover sacrifice and one made into savoury food. A midrash."
+        },
+        {
+          "anchor": "rashi:27:9:3",
+          "relation": "not-applicable",
+          "summary": "Rashi: the taste of the kid is like the taste of the gazelle, which is why Isaac loves it. An explanation of his motive, which goes in the notes."
+        },
+        {
+          "anchor": "radak:27:9:1",
+          "relation": "records",
+          "summary": "Radak reads טֹבִים as שְׁמֵנִים, fat. The English keeps 'good', and the reading is given in readings."
+        }
+      ],
+      "apparatus": [],
+      "readings": [
+        {
+          "tokens": [
+            "27:9.11"
+          ],
+          "english": "fat",
+          "source": "radak:27:9:1",
+          "note": "Radak: fat (שְׁמֵנִים); the English keeps the general sense good."
+        }
+      ]
+    },
+    {
+      "ref": "27:10",
+      "english": "Then bring to your father, and he will eat, so that he may bless you before his death.\"",
+      "literal": "and-you-will-bring to your-father, and-he-will-eat, in-the-matter-of that he-will-bless-you to-faces-of his-death",
+      "tokens": [
+        {
+          "id": "27:10.1",
+          "gloss": "then bring",
+          "sense": "Hiph 2",
+          "note": "weqatal continuing the commands of 27:9; no object is stated"
+        },
+        {
+          "id": "27:10.2",
+          "gloss": "to your father",
+          "sense": "1"
+        },
+        {
+          "id": "27:10.3",
+          "gloss": "and he will eat",
+          "sense": "Qal 1"
+        },
+        {
+          "id": "27:10.4",
+          "gloss": "so that"
+        },
+        {
+          "id": "27:10.5",
+          "gloss": "that"
+        },
+        {
+          "id": "27:10.6",
+          "gloss": "he may bless you",
+          "sense": "Pi 3",
+          "note": "yiqtol in a purpose clause"
+        },
+        {
+          "id": "27:10.7",
+          "gloss": "before",
+          "sense": "I.6"
+        },
+        {
+          "id": "27:10.8",
+          "gloss": "his death",
+          "sense": "1"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "27:10.1",
+            "27:10.2"
+          ],
+          "english": "Then bring to your father",
+          "literal": "and-you-will-bring to your-father"
+        },
+        {
+          "tokens": [
+            "27:10.3"
+          ],
+          "english": "and he will eat",
+          "literal": "and-he-will-eat"
+        },
+        {
+          "tokens": [
+            "27:10.4",
+            "27:10.5",
+            "27:10.6",
+            "27:10.7",
+            "27:10.8"
+          ],
+          "english": "so that he may bless you before his death",
+          "literal": "in-the-matter-of that he-will-bless-you to-faces-of his-death"
+        }
+      ],
+      "grammar": [
+        "The weqatal forms וְהֵבֵאתָ and וְאָכָל continue the sequence of the command: 'bring, and he will eat'.",
+        "The verb has no object in the Hebrew; the English keeps it unstated, as 'bring to your father'.",
+        "The purpose clause בַּעֲבוּר אֲשֶׁר with the yiqtol gives the end of the eating: so that he may bless.",
+        "The etnaḥta on וְאָכָל divides the verse at the eating; the silluq on מוֹתוֹ ends it."
+      ],
+      "note": "Rebekah's speech closes at the end of this verse, with the closing double quotation mark.",
+      "commentary": [],
+      "apparatus": [
+        "Targum Onkelos on 27:10 has a variant in another manuscript, וְתָעֵל, 'and go up', for וְתַיְתֵי, 'and bring'."
+      ],
+      "readings": []
+    },
+    {
+      "ref": "27:11",
+      "english": "Jacob said to Rebekah his mother, \"Look, Esau my brother is a hairy man, and I am a smooth man.",
+      "literal": "and-said Jacob to Rebekah his-mother: look, Esau my-brother man hairy, and-I man smooth",
+      "tokens": [
+        {
+          "id": "27:11.1",
+          "gloss": "and said",
+          "sense": "Qal 1",
+          "note": "wayyiqtol: the narrative past"
+        },
+        {
+          "id": "27:11.2",
+          "gloss": "Jacob",
+          "sense": "1"
+        },
+        {
+          "id": "27:11.3",
+          "gloss": "to"
+        },
+        {
+          "id": "27:11.4",
+          "gloss": "Rebekah"
+        },
+        {
+          "id": "27:11.5",
+          "gloss": "his mother",
+          "sense": "1"
+        },
+        {
+          "id": "27:11.6",
+          "gloss": "look"
+        },
+        {
+          "id": "27:11.7",
+          "gloss": "Esau"
+        },
+        {
+          "id": "27:11.8",
+          "gloss": "my brother",
+          "sense": "1"
+        },
+        {
+          "id": "27:11.9",
+          "gloss": "man"
+        },
+        {
+          "id": "27:11.10",
+          "gloss": "hairy",
+          "note": "adjective following its noun: 'a man, hairy'"
+        },
+        {
+          "id": "27:11.11",
+          "gloss": "and I",
+          "note": "the emphatic first person pronoun"
+        },
+        {
+          "id": "27:11.12",
+          "gloss": "man"
+        },
+        {
+          "id": "27:11.13",
+          "gloss": "smooth",
+          "sense": "1"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "27:11.1",
+            "27:11.2",
+            "27:11.3",
+            "27:11.4",
+            "27:11.5"
+          ],
+          "english": "Jacob said to Rebekah his mother",
+          "literal": "and-said Jacob to Rebekah his-mother"
+        },
+        {
+          "tokens": [
+            "27:11.6"
+          ],
+          "english": "Look",
+          "literal": "look"
+        },
+        {
+          "tokens": [
+            "27:11.7",
+            "27:11.8",
+            "27:11.9",
+            "27:11.10"
+          ],
+          "english": "Esau my brother is a hairy man",
+          "literal": "Esau my-brother man hairy"
+        },
+        {
+          "tokens": [
+            "27:11.11",
+            "27:11.12",
+            "27:11.13"
+          ],
+          "english": "and I am a smooth man",
+          "literal": "and-I man smooth"
+        }
+      ],
+      "grammar": [
+        "The two clauses have no verb: the English supplies the copula 'is' and 'am', as a verbless clause needs.",
+        "The adjective שָׂעִיר follows its noun, 'a man, hairy'; the parallel חָלָק is in the same order.",
+        "The wayyiqtol וַיֹּאמֶר is the narrative past, the same form as in 27:13.",
+        "The etnaḥta on אִמּוֹ (27:11.5) divides the introduction from the speech; the silluq on חָלָק ends the verse."
+      ],
+      "note": "Jacob's speech opens with its double quotation mark here; it closes at the end of 27:12.",
+      "commentary": [
+        {
+          "anchor": "ibn-ezra:27:11:1",
+          "relation": "follows",
+          "summary": "Ibn Ezra: שָׂעִר is בעל שער, 'possessor of hair', and its opposite is חָלָק, smooth. He adds that Jacob may be called smooth because his limbs are even; that reason goes in the notes."
+        },
+        {
+          "anchor": "rashi:27:11:1",
+          "relation": "follows",
+          "summary": "Rashi: איש שעיר is בַּעַל שֵׂעָר, 'a man possessed of hair': the English takes this sense."
+        },
+        {
+          "anchor": "radak:27:11:1",
+          "relation": "not-applicable",
+          "summary": "Radak: all of him was covered with hair, even his hands and neck. An account of the extent, which the notes carry."
+        }
+      ],
+      "apparatus": [],
+      "readings": []
+    },
+    {
+      "ref": "27:12",
+      "english": "Perhaps my father will feel me, and I shall be in his eyes as one who deceives, and I shall bring a curse upon me and not a blessing.\"",
+      "literal": "perhaps he-will-feel-me my-father, and-I-will-be in-his-eyes as-one-who-deceives, and-I-will-bring upon-me curse and-not blessing",
+      "tokens": [
+        {
+          "id": "27:12.1",
+          "gloss": "perhaps",
+          "sense": "1"
+        },
+        {
+          "id": "27:12.2",
+          "gloss": "will feel",
+          "sense": "Qal",
+          "note": "yiqtol after perhaps: the fear of being found out"
+        },
+        {
+          "id": "27:12.3",
+          "gloss": "my father",
+          "sense": "1"
+        },
+        {
+          "id": "27:12.4",
+          "gloss": "and I shall be",
+          "sense": "Qal III.4",
+          "note": "weqatal, continuing the same clause"
+        },
+        {
+          "id": "27:12.5",
+          "gloss": "in his eyes",
+          "sense": "2.a"
+        },
+        {
+          "id": "27:12.6",
+          "gloss": "as one who deceives",
+          "sense": "Pilp",
+          "note": "Pilpel participle with the comparative כְּ"
+        },
+        {
+          "id": "27:12.7",
+          "gloss": "and I shall bring",
+          "sense": "Hiph 2",
+          "note": "weqatal"
+        },
+        {
+          "id": "27:12.8",
+          "gloss": "upon me",
+          "sense": "II.1"
+        },
+        {
+          "id": "27:12.9",
+          "gloss": "a curse"
+        },
+        {
+          "id": "27:12.10",
+          "gloss": "and not"
+        },
+        {
+          "id": "27:12.11",
+          "gloss": "a blessing",
+          "sense": "1"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "27:12.1",
+            "27:12.2",
+            "27:12.3"
+          ],
+          "english": "Perhaps my father will feel me",
+          "literal": "perhaps he-will-feel-me my-father"
+        },
+        {
+          "tokens": [
+            "27:12.4",
+            "27:12.5",
+            "27:12.6"
+          ],
+          "english": "and I shall be in his eyes as one who deceives",
+          "literal": "and-I-will-be in-his-eyes as-one-who-deceives"
+        },
+        {
+          "tokens": [
+            "27:12.7",
+            "27:12.8",
+            "27:12.9"
+          ],
+          "english": "and I shall bring a curse upon me",
+          "literal": "and-I-will-bring upon-me curse"
+        },
+        {
+          "tokens": [
+            "27:12.10",
+            "27:12.11"
+          ],
+          "english": "and not a blessing",
+          "literal": "and-not blessing"
+        }
+      ],
+      "grammar": [
+        "The clause after אוּלַי is a yiqtol, 'perhaps he will feel me': the possibility Jacob fears.",
+        "The weqatal forms וְהָיִיתִי and וְהֵבֵאתִי are a chain of consequences: 'I shall be ... and I shall bring'.",
+        "The Pilpel participle כִּמְתַעְתֵּעַ takes the comparative כְּ, 'as one who deceives'; the lexicon's root is תעע, 'mock'.",
+        "The clause וְלֹא בְרָכָה has no verb: 'and not a blessing', and the English adds none."
+      ],
+      "note": "Jacob's speech closes at the end of this verse, with the closing double quotation mark.",
+      "commentary": [
+        {
+          "anchor": "ibn-ezra:27:12:1",
+          "relation": "follows",
+          "summary": "Ibn Ezra: יְמֻשֵּׁנִי is like יְסֻבֵּנִי, a verb with doubled letters; he gives no other sense, and the English 'feel me' stands."
+        },
+        {
+          "anchor": "ibn-ezra:27:12:2",
+          "relation": "follows",
+          "summary": "Ibn Ezra: כמתעתע is doubled and comes from the root of תועה, to wander, like a man who misleads another. The English takes 'deceives' on his reading; the lexicon's 'mock' is recorded in readings."
+        },
+        {
+          "anchor": "radak:27:12:1",
+          "relation": "follows",
+          "summary": "Radak: Jacob will deceive Isaac that he is Esau, so the participle is read as deceiving. The English agrees with him."
+        },
+        {
+          "anchor": "radak:27:12:2",
+          "relation": "follows",
+          "summary": "Radak: the root of יְמֻשֵּׁנִי is משש, with its shin doubled; the English 'feel' takes that root."
+        },
+        {
+          "anchor": "radak:27:12:3",
+          "relation": "records",
+          "summary": "Radak derives כִּמְתַעְתֵּעַ from תעה, to wander, with the pe and ayin doubled, not from the lexicon's root תעע. Recorded; the English follows Ibn Ezra on the sense."
+        },
+        {
+          "anchor": "radak:27:12:4",
+          "relation": "follows",
+          "summary": "Radak: 'upon me' means that I cause a curse to come upon me. The English says the same in its own words."
+        },
+        {
+          "anchor": "rashi:27:12:1",
+          "relation": "not-applicable",
+          "summary": "Rashi gives a simile: as one who gropes at noon. The simile is not a reading of the words."
+        },
+        {
+          "anchor": "ramban:27:12:1",
+          "relation": "not-applicable",
+          "summary": "Ramban: Jacob hoped Isaac would draw him near and touch him, and he asks why Isaac did not know his voice, answering that the voices were alike or that Jacob changed his voice. An account of how the plan worked, which goes in the notes."
+        },
+        {
+          "anchor": "sforno:27:12:1",
+          "relation": "records",
+          "summary": "Sforno: 'and not a blessing' means that he will not bless me if I mislead him. Recorded in readings; the English keeps the Hebrew's bare clause."
+        }
+      ],
+      "apparatus": [
+        "The root of יְמֻשֵּׁנִי is משש in the lexicon; Ibn Ezra and Radak give the same root with a doubled letter.",
+        "The root of כִּמְתַעְתֵּעַ is תעע in the lexicon (mock); Ibn Ezra and Radak derive it from תעה (wander), which gives 'deceive'."
+      ],
+      "readings": [
+        {
+          "tokens": [
+            "27:12.6"
+          ],
+          "english": "as a mocker",
+          "source": "BDB mock",
+          "note": "The lexicon's sense of the Pilpel participle, 'mock'; Ibn Ezra and Radak read 'one who misleads'."
+        },
+        {
+          "tokens": [
+            "27:12.10",
+            "27:12.11"
+          ],
+          "english": "and he will not bless me",
+          "source": "sforno:27:12:1",
+          "note": "Sforno: the clause is a consequence, 'he will not bless me' if I mislead him."
+        }
+      ]
+    },
+    {
+      "ref": "27:13",
+      "english": "His mother said to him, \"On me be your curse, my son. Only listen to my voice, and go, fetch me.\"",
+      "literal": "and-said to-him his-mother: upon-me your-curse, my-son; surely listen to-my-voice, and-go, fetch to-me",
+      "tokens": [
+        {
+          "id": "27:13.1",
+          "gloss": "and said",
+          "sense": "Qal 1",
+          "note": "wayyiqtol"
+        },
+        {
+          "id": "27:13.2",
+          "gloss": "to him"
+        },
+        {
+          "id": "27:13.3",
+          "gloss": "his mother",
+          "sense": "1"
+        },
+        {
+          "id": "27:13.4",
+          "gloss": "on me",
+          "sense": "II.1",
+          "note": "the preposition with the suffix: on me, or upon me"
+        },
+        {
+          "id": "27:13.5",
+          "gloss": "your curse"
+        },
+        {
+          "id": "27:13.6",
+          "gloss": "my son",
+          "sense": "1"
+        },
+        {
+          "id": "27:13.7",
+          "gloss": "only",
+          "note": "the particle אַךְ before an imperative: restrictive 'only'; the lexicon gives 'surely'"
+        },
+        {
+          "id": "27:13.8",
+          "gloss": "listen",
+          "sense": "Qal 1"
+        },
+        {
+          "id": "27:13.9",
+          "gloss": "to my voice"
+        },
+        {
+          "id": "27:13.10",
+          "gloss": "and go",
+          "sense": "Qal I.1"
+        },
+        {
+          "id": "27:13.11",
+          "gloss": "fetch",
+          "sense": "Qal 6"
+        },
+        {
+          "id": "27:13.12",
+          "gloss": "me"
+        }
+      ],
+      "phrases": [
+        {
+          "tokens": [
+            "27:13.1",
+            "27:13.2",
+            "27:13.3"
+          ],
+          "english": "His mother said to him",
+          "literal": "and-said to-him his-mother"
+        },
+        {
+          "tokens": [
+            "27:13.4",
+            "27:13.5"
+          ],
+          "english": "On me be your curse",
+          "literal": "upon-me your-curse; the copula 'be' is English grammar"
+        },
+        {
+          "tokens": [
+            "27:13.6"
+          ],
+          "english": "my son",
+          "literal": "my-son"
+        },
+        {
+          "tokens": [
+            "27:13.7",
+            "27:13.8",
+            "27:13.9"
+          ],
+          "english": "only listen to my voice",
+          "literal": "only listen to-my-voice"
+        },
+        {
+          "tokens": [
+            "27:13.10",
+            "27:13.11",
+            "27:13.12"
+          ],
+          "english": "and go, fetch me",
+          "literal": "and-go, fetch to-me"
+        }
+      ],
+      "grammar": [
+        "The clause עָלַי קִלְלָתְךָ is verbless: 'upon me your curse'. The English supplies the copula 'be', as English requires.",
+        "The etnaḥta on בְּנִי (27:13.6) divides the verse: his mother's words, then her command.",
+        "Two imperatives join: וְלֵךְ and קַח, 'and go, fetch me'; the second is the one that carries the object.",
+        "The wayyiqtol וַתֹּאמֶר is the narrative past; the same form opens the speech of 27:11."
+      ],
+      "note": "Rebekah's speech closes at the end of this verse, with the closing double quotation mark. Ibn Ezra's ruling on 'upon me' is in the commentary.",
+      "commentary": [
+        {
+          "anchor": "ibn-ezra:27:13:1",
+          "relation": "follows",
+          "summary": "Ibn Ezra: do not fear that he will be cursed; if he curses, let the curse be upon me and not upon you. He reports the Gaon's reading, 'upon me' as 'to remove your curse', which goes in readings."
+        },
+        {
+          "anchor": "radak:27:13:1",
+          "relation": "follows",
+          "summary": "Radak: if he curses, the curse rests not on you but on me, since I caused it; listen to my voice and go. The English 'On me be your curse' agrees."
+        },
+        {
+          "anchor": "sforno:27:13:1",
+          "relation": "records",
+          "summary": "Sforno: 'upon me' means I will enter under you, taking your place, if a curse befalls you, as the sages tell of Solomon. Recorded in readings."
+        }
+      ],
+      "apparatus": [],
+      "readings": [
+        {
+          "tokens": [
+            "27:13.4",
+            "27:13.5"
+          ],
+          "english": "on me, to remove your curse",
+          "source": "ibn-ezra:27:13:1",
+          "note": "The Gaon's reading of עלי as 'to remove your curse', reported by Ibn Ezra."
+        },
+        {
+          "tokens": [
+            "27:13.4",
+            "27:13.5"
+          ],
+          "english": "let me take your place under the curse",
+          "source": "sforno:27:13:1",
+          "note": "Sforno: 'upon me' is 'I enter under you', taking the curse in your place."
+        },
+        {
+          "tokens": [
+            "27:13.4",
+            "27:13.5"
+          ],
+          "english": "upon me it is said in prophecy",
+          "source": "onkelos:27:13:1",
+          "note": "Targum Onkelos: upon me it is said in prophecy that curses will not come upon you."
+        },
+        {
+          "tokens": [
+            "27:13.7",
+            "27:13.8",
+            "27:13.9"
+          ],
+          "english": "surely listen to my voice",
+          "source": "BDB surely",
+          "note": "The lexicon's sense of אַךְ: 'surely', not the restrictive 'only'."
+        }
+      ]
+    }
+  ]
+}
